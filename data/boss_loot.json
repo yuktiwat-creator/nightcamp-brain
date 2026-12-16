@@ -1,0 +1,3268 @@
+{
+ "bat_king": [
+  {
+   "id": "gs_batking",
+   "n": "ดาบใหญ่ราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sw_batfangs",
+   "n": "ดาบเขี้ยวคู่ราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sp_batking",
+   "n": "หอกหูราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ln_batking",
+   "n": "หอกยาวคลื่นเสียงราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ax_batcape",
+   "n": "ขวานผ้าคลุมราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ga_batears",
+   "n": "ขวานยักษ์หูราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hm_batball",
+   "n": "ค้อนยักษ์ราชาค้างคาวหลับ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mc_batscepter",
+   "n": "กระบองคทาราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "dg_batking",
+   "n": "มีดคู่หูราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "kt_batking",
+   "n": "คาทาร์คลื่นเสียงราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bw_batking",
+   "n": "ธนูราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "xb_batking",
+   "n": "หน้าไม้ราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "st_batking",
+   "n": "คทาราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ob_batking",
+   "n": "ออร์บราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "lt_batking",
+   "n": "ตะเกียงราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bk_batking",
+   "n": "คัมภีร์ราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "kn_batking",
+   "n": "สนับมือราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "qs_batking",
+   "n": "ไม้พลองราชาค้างคาวห้อยหัว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hu_batking",
+   "n": "ดาวยักษ์ปีกราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ds_batking",
+   "n": "ดาบคู่ราชาค้างคาวห้อยหัว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bl_batking",
+   "n": "กระดิ่งวิญญาณราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "in_batking",
+   "n": "เครื่องดนตรีราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "wp_batking",
+   "n": "แส้ราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ps_batking",
+   "n": "ปืนพกคู่ราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sg_batking",
+   "n": "ลูกซองราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sc_batking",
+   "n": "เคียวใหญ่ราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sk_batking",
+   "n": "เคียวคู่เล็บราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "pp_batking",
+   "n": "ไม้เชิดหุ่นราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "wr_batking",
+   "n": "ด้ายเหล็กราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "tc_batking",
+   "n": "คบเพลิงราชาค้างคาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hat_hc_boss_batking",
+   "n": "มงกุฎราชาค้างคาว",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "acc_crown_bat_king",
+   "n": "มงกุฎราชาค้างคาว (สวม)",
+   "slot": "acc",
+   "rate": 1
+  },
+  {
+   "id": "mat_bat_fang",
+   "n": "เขี้ยวราชาค้างคาว",
+   "slot": "mat",
+   "rate": 1
+  },
+  {
+   "id": "mat_bat_crown",
+   "n": "มงกุฎราชาค้างคาว",
+   "slot": "mat",
+   "rate": 0.25
+  }
+ ],
+ "mushking": [
+  {
+   "id": "gs_mushking",
+   "n": "ดาบใหญ่ราชาเห็ด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sw_mushcap",
+   "n": "ดาบหมวกเห็ดราชา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sp_mushking",
+   "n": "หอกหมวกราชาเห็ด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ln_mushking",
+   "n": "หอกยาวราชาเห็ดชั้น",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ax_shelf",
+   "n": "ขวานเห็ดหิ้งเรืองแสง",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ga_mushgill",
+   "n": "ขวานยักษ์ครีบเห็ดเรืองแสง",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hm_mushking",
+   "n": "ค้อนยักษ์ราชาเห็ดเรืองแสง",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mc_mushcap",
+   "n": "กระบองหมวกเห็ดราชา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "dg_mushking",
+   "n": "มีดคู่ครีบราชาเห็ด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "kt_mushking",
+   "n": "คาทาร์หมวกราชาเห็ด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bw_mushking",
+   "n": "ธนูราชาเห็ด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "xb_mushking",
+   "n": "หน้าไม้ราชาเห็ด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "st_mushking",
+   "n": "คทาราชาเห็ดเรืองแสง",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ob_mushking",
+   "n": "ออร์บราชาเห็ดเรืองแสง",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "lt_mushking",
+   "n": "ตะเกียงราชาเห็ดเรืองแสง",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bk_mushking",
+   "n": "คัมภีร์ราชาเห็ดเรืองแสง",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "kn_mushking",
+   "n": "สนับมือราชาเห็ดเรืองแสง",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hu_mushking",
+   "n": "ดาวยักษ์ครีบเห็ดราชา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bl_mushking",
+   "n": "กระดิ่งวิญญาณราชาเห็ดเรืองแสง",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "in_mushking",
+   "n": "เครื่องดนตรีราชาเห็ด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "wp_mushking",
+   "n": "แส้ราชาเห็ด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ps_mushking",
+   "n": "ปืนพกคู่ราชาเห็ดเรืองแสง",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sg_mushking",
+   "n": "ลูกซองราชาเห็ดเรืองแสง",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sc_mushking",
+   "n": "เคียวใหญ่ราชาเห็ดเรืองแสง",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sk_mushking",
+   "n": "เคียวคู่เห็ดชั้นราชา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "pp_mushking",
+   "n": "ไม้เชิดหุ่นราชาเห็ดเรืองแสง",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "wr_mushking",
+   "n": "ด้ายเหล็กราชาเห็ดเรืองแสง",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "tc_mushking",
+   "n": "คบเพลิงราชาเห็ดเรืองแสง",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hat_hc_boss_mushking",
+   "n": "มงกุฎราชาเห็ดเรืองแสง",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "acc_crown_mushking",
+   "n": "มงกุฎราชาเห็ด (สวม)",
+   "slot": "acc",
+   "rate": 1
+  },
+  {
+   "id": "mat_king_spore",
+   "n": "สปอร์ราชาเห็ด",
+   "slot": "mat",
+   "rate": 1
+  },
+  {
+   "id": "mat_king_crown",
+   "n": "มงกุฎราชาเห็ด",
+   "slot": "mat",
+   "rate": 0.25
+  }
+ ],
+ "ant_queen": [
+  {
+   "id": "gs_antqueen",
+   "n": "ดาบใหญ่นางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sw_amber",
+   "n": "ดาบอำพันนางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sp_antqueen",
+   "n": "หอกนางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ln_antqueen",
+   "n": "หอกยาวปีกนางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ax_antwing",
+   "n": "ขวานปีกนางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ga_antqueen",
+   "n": "ขวานยักษ์นางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hm_antnest",
+   "n": "ค้อนยักษ์รังนางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mc_antqueen",
+   "n": "กระบองหัวนางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "dg_antqueen",
+   "n": "มีดคู่อำพันนางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "kt_antqueen",
+   "n": "คาทาร์ท้องนางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bw_antqueen",
+   "n": "ธนูนางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "xb_antqueen",
+   "n": "หน้าไม้นางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "st_antqueen",
+   "n": "คทานางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ob_antqueen",
+   "n": "ออร์บอำพันนางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "lt_antqueen",
+   "n": "ตะเกียงรังนางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bk_antqueen",
+   "n": "คัมภีร์นางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "kn_antqueen",
+   "n": "สนับมือนางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "qs_antqueen",
+   "n": "ไม้พลองอำพันนางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hu_antqueen",
+   "n": "ดาวยักษ์ขามดนางพญา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ds_antqueen",
+   "n": "ดาบคู่หนวดนางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bl_antqueen",
+   "n": "กระดิ่งวิญญาณนางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "in_antqueen",
+   "n": "เครื่องดนตรีนางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "wp_antqueen",
+   "n": "แส้นางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ps_antqueen",
+   "n": "ปืนพกคู่นางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sg_antqueen",
+   "n": "ลูกซองนางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sc_antqueen",
+   "n": "เคียวใหญ่นางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sk_antqueen",
+   "n": "เคียวคู่ปีกนางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "pp_antqueen",
+   "n": "ไม้เชิดหุ่นนางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "wr_antqueen",
+   "n": "ด้ายเหล็กนางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "tc_antqueen",
+   "n": "คบเพลิงนางพญามด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hat_hc_boss_antqueen",
+   "n": "มงกุฎนางพญามด",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "acc_crown_ant_queen",
+   "n": "มงกุฎนางพญามด (สวม)",
+   "slot": "acc",
+   "rate": 1
+  },
+  {
+   "id": "mat_royal_jelly",
+   "n": "รอยัลเยลลี่นางพญา",
+   "slot": "mat",
+   "rate": 1
+  },
+  {
+   "id": "mat_queen_tiara",
+   "n": "มงกุฎนางพญามด",
+   "slot": "mat",
+   "rate": 0.2
+  }
+ ],
+ "crypt_lord": [
+  {
+   "id": "gs_graveking",
+   "n": "ดาบใหญ่ราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sw_cryptcrown",
+   "n": "ดาบมงกุฎราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sp_cryptlord",
+   "n": "หอกคทาราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ln_cryptlord",
+   "n": "หอกยาวเสาหลุมราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ax_cryptkey",
+   "n": "ขวานกุญแจราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ga_bonewings",
+   "n": "ขวานยักษ์ปีกกระดูกราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hm_cryptstone",
+   "n": "ค้อนยักษ์ศิลาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mc_cryptskull",
+   "n": "กระบองกะโหลกราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "dg_cryptlord",
+   "n": "มีดคู่กุญแจราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "kt_cryptlord",
+   "n": "คาทาร์ตะปูราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bw_cryptlord",
+   "n": "ธนูราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "xb_cryptlord",
+   "n": "หน้าไม้ราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "st_cryptlord",
+   "n": "คทาราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ob_cryptlord",
+   "n": "ออร์บราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "lt_cryptlord",
+   "n": "ตะเกียงราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bk_cryptlord",
+   "n": "คัมภีร์ราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "kn_cryptlord",
+   "n": "สนับมือราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "qs_cryptlord",
+   "n": "ไม้พลองกะโหลกราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hu_cryptlord",
+   "n": "ดาวยักษ์นิ้วกระดูกราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ds_cryptlord",
+   "n": "ดาบคู่มงกุฎราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bl_cryptlord",
+   "n": "กระดิ่งวิญญาณราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "in_cryptlord",
+   "n": "เครื่องดนตรีราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "wp_cryptlord",
+   "n": "แส้ราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ps_cryptlord",
+   "n": "ปืนพกคู่ราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sg_cryptlord",
+   "n": "ลูกซองราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sc_cryptlord",
+   "n": "เคียวใหญ่ราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sk_cryptlord",
+   "n": "เคียวคู่ราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "pp_cryptlord",
+   "n": "ไม้เชิดหุ่นราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "wr_cryptlord",
+   "n": "ด้ายเหล็กราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "tc_cryptlord",
+   "n": "คบเพลิงราชาสุสาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hat_hc_boss_cryptlord",
+   "n": "มงกุฎเหล็กราชาสุสาน",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "acc_crown_crypt_lord",
+   "n": "มงกุฎเหล็กราชาสุสาน (สวม)",
+   "slot": "acc",
+   "rate": 1
+  },
+  {
+   "id": "mat_lord_flame",
+   "n": "เปลวไฟราชาสุสาน",
+   "slot": "mat",
+   "rate": 1
+  },
+  {
+   "id": "mat_lord_crown",
+   "n": "มงกุฎเหล็กราชาสุสาน",
+   "slot": "mat",
+   "rate": 0.2
+  }
+ ],
+ "lava_dragon": [
+  {
+   "id": "gs_lavadragon",
+   "n": "ดาบใหญ่มังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sw_dragonfang",
+   "n": "ดาบเขี้ยวมังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sp_lavadragon",
+   "n": "หอกเขามังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ln_lavadragon",
+   "n": "หอกยาวกระดูกมังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ax_dragonscale",
+   "n": "ขวานเกล็ดมังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ga_dragonhorns",
+   "n": "ขวานยักษ์เขามังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hm_dragonegg",
+   "n": "ค้อนยักษ์ไข่มังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mc_dragonclaw",
+   "n": "กระบองกรงเล็บมังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "dg_lavadragon",
+   "n": "มีดคู่เกล็ดมังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "kt_lavadragon",
+   "n": "คาทาร์เขามังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bw_lavadragon",
+   "n": "ธนูมังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "xb_lavadragon",
+   "n": "หน้าไม้มังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "st_lavadragon",
+   "n": "คทามังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ob_dragonegg",
+   "n": "ออร์บไข่มังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "lt_lavadragon",
+   "n": "ตะเกียงมังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bk_lavadragon",
+   "n": "คัมภีร์มังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "kn_lavadragon",
+   "n": "สนับมือมังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "qs_lavadragon",
+   "n": "ไม้พลองกรงเล็บมังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hu_lavadragon",
+   "n": "ดาวยักษ์ปีกมังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ds_lavadragon",
+   "n": "ดาบคู่ตามังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bl_lavadragon",
+   "n": "กระดิ่งวิญญาณมังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "in_lavadragon",
+   "n": "เครื่องดนตรีมังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "wp_lavadragon",
+   "n": "แส้มังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ps_lavadragon",
+   "n": "ปืนพกคู่มังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sg_lavadragon",
+   "n": "ลูกซองมังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sc_lavadragon",
+   "n": "เคียวใหญ่มังกรลาวา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sh_rampart",
+   "n": "โล่ปราการ",
+   "slot": "shield",
+   "rate": 0.5
+  },
+  {
+   "id": "top_rampart",
+   "n": "เกราะปราการ",
+   "slot": "top",
+   "rate": 0.5
+  },
+  {
+   "id": "hat_rampart",
+   "n": "หมวกปราการ",
+   "slot": "hat",
+   "rate": 0.5
+  },
+  {
+   "id": "cape_rampart",
+   "n": "ผ้าคลุมปราการ",
+   "slot": "cape",
+   "rate": 0.5
+  },
+  {
+   "id": "hat_hc_boss_lavadragon",
+   "n": "เขามังกรลาวา",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "acc_crown_lava_dragon",
+   "n": "หัวใจมังกรลาวา (สวม)",
+   "slot": "acc",
+   "rate": 1
+  },
+  {
+   "id": "mat_dragon_scale",
+   "n": "เกล็ดมังกรลาวา",
+   "slot": "mat",
+   "rate": 0.2
+  },
+  {
+   "id": "mat_dragon_heart",
+   "n": "หัวใจมังกรลาวา",
+   "slot": "mat",
+   "rate": 0.03
+  }
+ ],
+ "sb_ivy": [
+  {
+   "id": "robe_occult_priest",
+   "n": "ชุดคลุมนักบวชลัทธิมืด",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "hat_occult_priest",
+   "n": "ฮู้ดเขาแกะ",
+   "slot": "hat",
+   "rate": 1
+  }
+ ],
+ "sb_morrow": [
+  {
+   "id": "qs_mushking",
+   "n": "ไม้พลองเห็ดราชาคู่",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "robe_plague_shaman",
+   "n": "ชุดคลุมหมอผีโรคระบาด",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "cape_plague_shaman",
+   "n": "ผ้าคลุมหมอผี",
+   "slot": "cape",
+   "rate": 1
+  },
+  {
+   "id": "hat_plague_shaman",
+   "n": "หน้ากากกะโหลกแพะ",
+   "slot": "hat",
+   "rate": 1
+  }
+ ],
+ "sb_raven": [
+  {
+   "id": "hat_hc_boss_scarecrow",
+   "n": "หมวกหุ่นไล่กาเจ้าทุ่ง",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "robe_shadow_knight",
+   "n": "ชุดเกราะอัศวินเงา",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "cape_shadow_knight",
+   "n": "ผ้าคลุมอัศวินเงา",
+   "slot": "cape",
+   "rate": 1
+  },
+  {
+   "id": "hat_shadow_knight",
+   "n": "หมวกเกราะเขาดำ",
+   "slot": "hat",
+   "rate": 1
+  }
+ ],
+ "sb_halvard": [
+  {
+   "id": "ds_mushking",
+   "n": "ดาบคู่ร่มเห็ดราชา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hat_hc_cool_beret",
+   "n": "เบเร่ต์หน่วยพรานเงา",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "hat_hc_boss_bearchief",
+   "n": "หัวหมีหัวหน้าเผ่า",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "kiteshield",
+   "n": "โล่อัศวินกางเขนทอง",
+   "slot": "shield",
+   "rate": 1
+  }
+ ],
+ "sb_ignis": [
+  {
+   "id": "hat_hc_boss_bearchief",
+   "n": "หัวหมีหัวหน้าเผ่า",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "robe_infernal_warlock",
+   "n": "ชุดคลุมจอมเวทนรก",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "cape_infernal_warlock",
+   "n": "ผ้าคลุมจอมเวทนรก",
+   "slot": "cape",
+   "rate": 1
+  },
+  {
+   "id": "hat_infernal_warlock",
+   "n": "หมวกพ่อมดเขานรก",
+   "slot": "hat",
+   "rate": 1
+  }
+ ],
+ "sb_vosse": [
+  {
+   "id": "hat_hc_boss_kraken",
+   "n": "หมวกกัปตันผีปลาหมึก",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "hat_hc_cool_crest",
+   "n": "หมวกเกราะหงอนแดง",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "hat_hc_boss_cryptlord",
+   "n": "มงกุฎเหล็กราชาสุสาน",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "sh_owlstone",
+   "n": "โล่นกฮูกศิลา",
+   "slot": "shield",
+   "rate": 1
+  }
+ ],
+ "sb_gareth": [
+  {
+   "id": "hat_hc_boss_frostqueen",
+   "n": "มงกุฎราชินีหิมะ",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "hat_hc_boss_treelord",
+   "n": "มงกุฎราชาพงไพร",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "hat_hc_boss_golem",
+   "n": "หมวกเกราะโกเลมทอง",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "hat_hc_boss_spiderqueen",
+   "n": "มงกุฎนางพญาแมงมุม",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "robe_fallen_paladin",
+   "n": "ชุดเกราะพาลาดินผู้ร่วงหล่น",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "cape_fallen_paladin",
+   "n": "ผ้าคลุมพาลาดินผู้ร่วงหล่น",
+   "slot": "cape",
+   "rate": 1
+  },
+  {
+   "id": "hat_fallen_paladin",
+   "n": "มงกุฎกางเขนเขาอสูร",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "kiteshield",
+   "n": "โล่อัศวินกางเขนทอง",
+   "slot": "shield",
+   "rate": 1
+  }
+ ],
+ "sb_aldric": [
+  {
+   "id": "hat_hc_boss_stormlord",
+   "n": "มงกุฎจ้าวพายุ",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "hat_hc_boss_phoenix",
+   "n": "มงกุฎขนนกไฟ",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "hat_hc_boss_werewolf",
+   "n": "หัวหมาป่าจันทร์เลือด",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "hat_hc_boss_moonwitch",
+   "n": "หมวกแม่มดจันทร์เต็มดวง",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "kiteshield",
+   "n": "โล่อัศวินกางเขนทอง",
+   "slot": "shield",
+   "rate": 1
+  },
+  {
+   "id": "sh_hollowcrest",
+   "n": "โล่หอคอยเมืองร้าง",
+   "slot": "shield",
+   "rate": 1
+  }
+ ],
+ "sb_gorm": [
+  {
+   "id": "hat_hc_boss_moonwitch",
+   "n": "หมวกแม่มดจันทร์เต็มดวง",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "robe_horned_king",
+   "n": "ชุดเกราะราชาเขาอสูร",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "cape_horned_king",
+   "n": "ผ้าคลุมราชาเขาอสูร",
+   "slot": "cape",
+   "rate": 1
+  },
+  {
+   "id": "hat_horned_king",
+   "n": "มงกุฎเขาอสูร",
+   "slot": "hat",
+   "rate": 1
+  }
+ ],
+ "sb_candle": [
+  {
+   "id": "hat_hc_cool_archerhood",
+   "n": "ฮู้ดหนังพรานขนนก",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "hat_hc_boss_phoenix",
+   "n": "มงกุฎขนนกไฟ",
+   "slot": "hat",
+   "rate": 1
+  }
+ ],
+ "sb_quill": [
+  {
+   "id": "hat_hc_cool_slouch",
+   "n": "หมวกทหารพรานปีกพับ",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "hat_hc_boss_nightmare",
+   "n": "เขาม้าฝันร้าย",
+   "slot": "hat",
+   "rate": 1
+  }
+ ],
+ "sb_nocturne": [
+  {
+   "id": "hat_hc_cool_winghelm",
+   "n": "หมวกเกราะปีกเงิน",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "hat_hc_boss_hydra",
+   "n": "หมวกเกราะไฮดราสามหัว",
+   "slot": "hat",
+   "rate": 1
+  }
+ ],
+ "sb_puppet1": [
+  {
+   "id": "hat_hc_boss_demonlord",
+   "n": "เขาจอมมาร",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "hat_hc_boss_nightmare",
+   "n": "เขาม้าฝันร้าย",
+   "slot": "hat",
+   "rate": 1
+  }
+ ],
+ "sb_puppet6": [
+  {
+   "id": "hat_hc_boss_voidking",
+   "n": "มงกุฎราชามิติมืด",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "hat_hc_boss_hydra",
+   "n": "หมวกเกราะไฮดราสามหัว",
+   "slot": "hat",
+   "rate": 1
+  }
+ ],
+ "sb_severin": [
+  {
+   "id": "hat_hc_cool_shinobi",
+   "n": "ผ้าคลุมหัวนินจาดำ",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "hat_hc_boss_voidking",
+   "n": "มงกุฎราชามิติมืด",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "sh_midnight",
+   "n": "โล่หน้าปัดเที่ยงคืน",
+   "slot": "shield",
+   "rate": 1
+  }
+ ],
+ "hundred_string": [
+  {
+   "id": "top_of_mg_prism",
+   "n": "เสื้อปริซึมแสง",
+   "slot": "top",
+   "rate": 1
+  },
+  {
+   "id": "pants_of_mg_prism",
+   "n": "กางเกงปริซึมแสง",
+   "slot": "pants",
+   "rate": 1
+  },
+  {
+   "id": "acc_of_mg_prism",
+   "n": "ปริซึมสายรุ้ง",
+   "slot": "acc",
+   "rate": 1
+  },
+  {
+   "id": "top_of_rg_windwalk",
+   "n": "เสื้อผู้เดินตามลม",
+   "slot": "top",
+   "rate": 1
+  },
+  {
+   "id": "pants_of_rg_windwalk",
+   "n": "กางเกงผู้เดินตามลม",
+   "slot": "pants",
+   "rate": 1
+  },
+  {
+   "id": "acc_of_rg_windwalk",
+   "n": "ขนนกสายลม",
+   "slot": "acc",
+   "rate": 1
+  },
+  {
+   "id": "hat_hc_cool_shinobi",
+   "n": "ผ้าคลุมหัวนินจาดำ",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "hu_galaxy",
+   "n": "ดาวยักษ์กาแล็กซีหมุน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sc_nightbloom",
+   "n": "เคียวใหญ่ดอกไม้ราตรี",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "lt_moonmoth",
+   "n": "ตะเกียงผีเสื้อราตรี",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "wp_tornado",
+   "n": "แส้พายุหมุน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sc_tempest",
+   "n": "เคียวใหญ่พายุหมุน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ga_kraken",
+   "n": "ขวานยักษ์คราเคน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ln_storm",
+   "n": "หอกยาวยอดพายุ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "gs_meteorstorm",
+   "n": "ดาบใหญ่พายุดาวตก",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sw_dawn",
+   "n": "ดาบรุ่งอรุณ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sp_legend",
+   "n": "หอกจันทร์เพ็ญนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ln_legend",
+   "n": "หอกยาวดาวเหนือนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ax_moonforest",
+   "n": "ขวานตำนานพงไพรแสงจันทร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ga_starstag",
+   "n": "ขวานยักษ์ตำนานกวางดารา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hm_planet",
+   "n": "ค้อนยักษ์ตำนานดาวเคราะห์วงแหวน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mc_morningstar",
+   "n": "กระบองตำนานดาวรุ่งอรุณ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "dg_legend",
+   "n": "มีดคู่หิ่งห้อยแสงจันทร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "kt_legend",
+   "n": "คาทาร์ใจกองไฟนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bw_legend",
+   "n": "ธนูจันทร์เงินนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "xb_legend",
+   "n": "หน้าไม้ทางช้างเผือก",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "st_moontree",
+   "n": "คทาพฤกษาจันทร์เพ็ญ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ob_galaxy",
+   "n": "ออร์บดาราจักรนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "lt_everflame",
+   "n": "ตะเกียงไฟแรกแห่งแคมป์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bk_legend",
+   "n": "คัมภีร์แสงดาวนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "kn_legend",
+   "n": "สนับมือทางช้างเผือก",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "qs_legend",
+   "n": "ไม้พลองธารดาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hu_legend",
+   "n": "ดาวยักษ์หัวใจพงไพรราตรี",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ds_legend",
+   "n": "ดาบคู่แสงเหนือพงไพร",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bl_eternal",
+   "n": "กระดิ่งวิญญาณราตรีนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "in_legend",
+   "n": "เครื่องดนตรีเพลงกองไฟนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "wp_legend",
+   "n": "แส้ดาวหางนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ps_moonlight",
+   "n": "ปืนพกคู่แสงจันทร์นิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sg_starstream",
+   "n": "ลูกซองธารดารา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sc_aurora",
+   "n": "เคียวใหญ่แสงเหนือ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sh_rampart",
+   "n": "โล่ปราการ",
+   "slot": "shield",
+   "rate": 0.5
+  },
+  {
+   "id": "top_rampart",
+   "n": "เกราะปราการ",
+   "slot": "top",
+   "rate": 0.5
+  },
+  {
+   "id": "hat_rampart",
+   "n": "หมวกปราการ",
+   "slot": "hat",
+   "rate": 0.5
+  },
+  {
+   "id": "cape_rampart",
+   "n": "ผ้าคลุมปราการ",
+   "slot": "cape",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_red_thread",
+   "n": "ด้ายแดง",
+   "slot": "mat",
+   "rate": 1
+  },
+  {
+   "id": "mat_hundred_thread",
+   "n": "เชือกร้อยเส้นที่ขาด",
+   "slot": "mat",
+   "rate": 0.45
+  }
+ ],
+ "sb_lumen3": [
+  {
+   "id": "hat_hc_cool_shinobi",
+   "n": "ผ้าคลุมหัวนินจาดำ",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "hat_hc_boss_voidking",
+   "n": "มงกุฎราชามิติมืด",
+   "slot": "hat",
+   "rate": 1
+  }
+ ],
+ "aurelion": [
+  {
+   "id": "top_of_hv_guardian",
+   "n": "เกราะอกผู้พิทักษ์กองไฟ",
+   "slot": "top",
+   "rate": 1
+  },
+  {
+   "id": "pants_of_hv_guardian",
+   "n": "สนับขาผู้พิทักษ์กองไฟ",
+   "slot": "pants",
+   "rate": 1
+  },
+  {
+   "id": "acc_of_hv_guardian",
+   "n": "เหรียญผู้พิทักษ์กองไฟ",
+   "slot": "acc",
+   "rate": 1
+  },
+  {
+   "id": "top_of_lt_gold",
+   "n": "เสื้อจอมโจรทองคำ",
+   "slot": "top",
+   "rate": 1
+  },
+  {
+   "id": "pants_of_lt_gold",
+   "n": "กางเกงจอมโจรทองคำ",
+   "slot": "pants",
+   "rate": 1
+  },
+  {
+   "id": "acc_of_lt_gold",
+   "n": "เหรียญทองนำโชค",
+   "slot": "acc",
+   "rate": 1
+  },
+  {
+   "id": "top_of_mg_prism",
+   "n": "เสื้อปริซึมแสง",
+   "slot": "top",
+   "rate": 1
+  },
+  {
+   "id": "pants_of_mg_prism",
+   "n": "กางเกงปริซึมแสง",
+   "slot": "pants",
+   "rate": 1
+  },
+  {
+   "id": "acc_of_mg_prism",
+   "n": "ปริซึมสายรุ้ง",
+   "slot": "acc",
+   "rate": 1
+  },
+  {
+   "id": "top_of_rg_windwalk",
+   "n": "เสื้อผู้เดินตามลม",
+   "slot": "top",
+   "rate": 1
+  },
+  {
+   "id": "pants_of_rg_windwalk",
+   "n": "กางเกงผู้เดินตามลม",
+   "slot": "pants",
+   "rate": 1
+  },
+  {
+   "id": "acc_of_rg_windwalk",
+   "n": "ขนนกสายลม",
+   "slot": "acc",
+   "rate": 1
+  },
+  {
+   "id": "hat_hc_boss_voidking",
+   "n": "มงกุฎราชามิติมืด",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "ax_sunstone",
+   "n": "ขวานศิลาตะวัน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hm_sun",
+   "n": "ค้อนยักษ์ดวงอาทิตย์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ps_tide",
+   "n": "ปืนพกคู่คลื่นยักษ์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "gs_meteorstorm",
+   "n": "ดาบใหญ่พายุดาวตก",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sw_dawn",
+   "n": "ดาบรุ่งอรุณ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sp_legend",
+   "n": "หอกจันทร์เพ็ญนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ln_legend",
+   "n": "หอกยาวดาวเหนือนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ax_moonforest",
+   "n": "ขวานตำนานพงไพรแสงจันทร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ga_starstag",
+   "n": "ขวานยักษ์ตำนานกวางดารา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hm_planet",
+   "n": "ค้อนยักษ์ตำนานดาวเคราะห์วงแหวน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mc_morningstar",
+   "n": "กระบองตำนานดาวรุ่งอรุณ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "dg_legend",
+   "n": "มีดคู่หิ่งห้อยแสงจันทร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "kt_legend",
+   "n": "คาทาร์ใจกองไฟนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bw_legend",
+   "n": "ธนูจันทร์เงินนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "xb_legend",
+   "n": "หน้าไม้ทางช้างเผือก",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "st_moontree",
+   "n": "คทาพฤกษาจันทร์เพ็ญ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ob_galaxy",
+   "n": "ออร์บดาราจักรนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "lt_everflame",
+   "n": "ตะเกียงไฟแรกแห่งแคมป์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bk_legend",
+   "n": "คัมภีร์แสงดาวนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "kn_legend",
+   "n": "สนับมือทางช้างเผือก",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "qs_legend",
+   "n": "ไม้พลองธารดาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hu_legend",
+   "n": "ดาวยักษ์หัวใจพงไพรราตรี",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ds_legend",
+   "n": "ดาบคู่แสงเหนือพงไพร",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bl_eternal",
+   "n": "กระดิ่งวิญญาณราตรีนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "in_legend",
+   "n": "เครื่องดนตรีเพลงกองไฟนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "wp_legend",
+   "n": "แส้ดาวหางนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ps_moonlight",
+   "n": "ปืนพกคู่แสงจันทร์นิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sg_starstream",
+   "n": "ลูกซองธารดารา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sc_aurora",
+   "n": "เคียวใหญ่แสงเหนือ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sk_legend",
+   "n": "เคียวคู่จันทร์เสี้ยวราตรี",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "pp_fireflyqueen",
+   "n": "ไม้เชิดหุ่นราชินีหิ่งห้อย",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "wr_galaxy",
+   "n": "ด้ายเหล็กทางช้างเผือก",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "tc_legend",
+   "n": "คบเพลิงดวงใจกองไฟ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_star_crystal",
+   "n": "เศษผลึกดาว",
+   "slot": "mat",
+   "rate": 1
+  },
+  {
+   "id": "mat_aurelion_core",
+   "n": "แกนดาวออเรเลียน",
+   "slot": "mat",
+   "rate": 0.4
+  }
+ ],
+ "dragon_mother": [
+  {
+   "id": "top_of_hv_guardian",
+   "n": "เกราะอกผู้พิทักษ์กองไฟ",
+   "slot": "top",
+   "rate": 1
+  },
+  {
+   "id": "pants_of_hv_guardian",
+   "n": "สนับขาผู้พิทักษ์กองไฟ",
+   "slot": "pants",
+   "rate": 1
+  },
+  {
+   "id": "acc_of_hv_guardian",
+   "n": "เหรียญผู้พิทักษ์กองไฟ",
+   "slot": "acc",
+   "rate": 1
+  },
+  {
+   "id": "top_of_lt_gold",
+   "n": "เสื้อจอมโจรทองคำ",
+   "slot": "top",
+   "rate": 1
+  },
+  {
+   "id": "pants_of_lt_gold",
+   "n": "กางเกงจอมโจรทองคำ",
+   "slot": "pants",
+   "rate": 1
+  },
+  {
+   "id": "acc_of_lt_gold",
+   "n": "เหรียญทองนำโชค",
+   "slot": "acc",
+   "rate": 1
+  },
+  {
+   "id": "hat_hc_boss_hydra",
+   "n": "หมวกเกราะไฮดราสามหัว",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "dg_whirlpool",
+   "n": "มีดคู่น้ำวน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hm_wave",
+   "n": "ค้อนยักษ์คลื่นซัด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "kn_thunder",
+   "n": "สนับมือพายุฟ้าคำราม",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "tc_frost",
+   "n": "คบเพลิงไฟน้ำแข็ง",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sw_frostfang",
+   "n": "ดาบเขี้ยวน้ำแข็ง",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "st_aurora",
+   "n": "คทาแสงเหนือ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "wp_jellyfish",
+   "n": "แส้แมงกะพรุนราตรี",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "gs_meteorstorm",
+   "n": "ดาบใหญ่พายุดาวตก",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sw_dawn",
+   "n": "ดาบรุ่งอรุณ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sp_legend",
+   "n": "หอกจันทร์เพ็ญนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ln_legend",
+   "n": "หอกยาวดาวเหนือนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ax_moonforest",
+   "n": "ขวานตำนานพงไพรแสงจันทร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ga_starstag",
+   "n": "ขวานยักษ์ตำนานกวางดารา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hm_planet",
+   "n": "ค้อนยักษ์ตำนานดาวเคราะห์วงแหวน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mc_morningstar",
+   "n": "กระบองตำนานดาวรุ่งอรุณ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "dg_legend",
+   "n": "มีดคู่หิ่งห้อยแสงจันทร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "kt_legend",
+   "n": "คาทาร์ใจกองไฟนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bw_legend",
+   "n": "ธนูจันทร์เงินนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "xb_legend",
+   "n": "หน้าไม้ทางช้างเผือก",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "st_moontree",
+   "n": "คทาพฤกษาจันทร์เพ็ญ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ob_galaxy",
+   "n": "ออร์บดาราจักรนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "lt_everflame",
+   "n": "ตะเกียงไฟแรกแห่งแคมป์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bk_legend",
+   "n": "คัมภีร์แสงดาวนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "kn_legend",
+   "n": "สนับมือทางช้างเผือก",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "qs_legend",
+   "n": "ไม้พลองธารดาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hu_legend",
+   "n": "ดาวยักษ์หัวใจพงไพรราตรี",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ds_legend",
+   "n": "ดาบคู่แสงเหนือพงไพร",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bl_eternal",
+   "n": "กระดิ่งวิญญาณราตรีนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "in_legend",
+   "n": "เครื่องดนตรีเพลงกองไฟนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "wp_legend",
+   "n": "แส้ดาวหางนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ps_moonlight",
+   "n": "ปืนพกคู่แสงจันทร์นิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sg_starstream",
+   "n": "ลูกซองธารดารา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sc_aurora",
+   "n": "เคียวใหญ่แสงเหนือ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sh_rampart",
+   "n": "โล่ปราการ",
+   "slot": "shield",
+   "rate": 0.5
+  },
+  {
+   "id": "top_rampart",
+   "n": "เกราะปราการ",
+   "slot": "top",
+   "rate": 0.5
+  },
+  {
+   "id": "hat_rampart",
+   "n": "หมวกปราการ",
+   "slot": "hat",
+   "rate": 0.5
+  },
+  {
+   "id": "cape_rampart",
+   "n": "ผ้าคลุมปราการ",
+   "slot": "cape",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_dragon_leafheart",
+   "n": "หัวใจใบไม้มังกร",
+   "slot": "mat",
+   "rate": 0.45
+  },
+  {
+   "id": "mat_dragon_eggshell",
+   "n": "เปลือกไข่มังกรไพร",
+   "slot": "mat",
+   "rate": 1
+  }
+ ],
+ "sb_aurel": [
+  {
+   "id": "hat_hc_cool_winghelm",
+   "n": "หมวกเกราะปีกเงิน",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "ln_foxfire",
+   "n": "หอกยาวไฟจิ้งจอกวิญญาณ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "wp_veil",
+   "n": "แส้ผ้าคลุมวิญญาณ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mc_ghostorb",
+   "n": "กระบองลูกแก้ววิญญาณ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bk_fullmoon",
+   "n": "คัมภีร์จันทร์เพ็ญ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "gs_meteorstorm",
+   "n": "ดาบใหญ่พายุดาวตก",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sw_dawn",
+   "n": "ดาบรุ่งอรุณ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sp_legend",
+   "n": "หอกจันทร์เพ็ญนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ln_legend",
+   "n": "หอกยาวดาวเหนือนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ax_moonforest",
+   "n": "ขวานตำนานพงไพรแสงจันทร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ga_starstag",
+   "n": "ขวานยักษ์ตำนานกวางดารา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hm_planet",
+   "n": "ค้อนยักษ์ตำนานดาวเคราะห์วงแหวน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mc_morningstar",
+   "n": "กระบองตำนานดาวรุ่งอรุณ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "dg_legend",
+   "n": "มีดคู่หิ่งห้อยแสงจันทร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "kt_legend",
+   "n": "คาทาร์ใจกองไฟนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bw_legend",
+   "n": "ธนูจันทร์เงินนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "xb_legend",
+   "n": "หน้าไม้ทางช้างเผือก",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "st_moontree",
+   "n": "คทาพฤกษาจันทร์เพ็ญ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ob_galaxy",
+   "n": "ออร์บดาราจักรนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "lt_everflame",
+   "n": "ตะเกียงไฟแรกแห่งแคมป์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bk_legend",
+   "n": "คัมภีร์แสงดาวนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "kn_legend",
+   "n": "สนับมือทางช้างเผือก",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "qs_legend",
+   "n": "ไม้พลองธารดาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hu_legend",
+   "n": "ดาวยักษ์หัวใจพงไพรราตรี",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ds_legend",
+   "n": "ดาบคู่แสงเหนือพงไพร",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bl_eternal",
+   "n": "กระดิ่งวิญญาณราตรีนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "in_legend",
+   "n": "เครื่องดนตรีเพลงกองไฟนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "wp_legend",
+   "n": "แส้ดาวหางนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ps_moonlight",
+   "n": "ปืนพกคู่แสงจันทร์นิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sg_starstream",
+   "n": "ลูกซองธารดารา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sc_aurora",
+   "n": "เคียวใหญ่แสงเหนือ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sk_legend",
+   "n": "เคียวคู่จันทร์เสี้ยวราตรี",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "pp_fireflyqueen",
+   "n": "ไม้เชิดหุ่นราชินีหิ่งห้อย",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "wr_galaxy",
+   "n": "ด้ายเหล็กทางช้างเผือก",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "tc_legend",
+   "n": "คบเพลิงดวงใจกองไฟ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_star_ember",
+   "n": "ถ่านไฟดาว",
+   "slot": "mat",
+   "rate": 1
+  }
+ ],
+ "sb_aurel2": [
+  {
+   "id": "hat_hc_boss_demonlord",
+   "n": "เขาจอมมาร",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "qs_spiritglass",
+   "n": "ไม้พลองแก้ววิญญาณ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ps_spirit",
+   "n": "ปืนพกคู่ภูตพงไพร",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "qs_moonbow",
+   "n": "ไม้พลองรุ้งกลางคืน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "kn_constellation",
+   "n": "สนับมือกลุ่มดาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "tc_comet",
+   "n": "คบเพลิงดาวหาง",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "gs_meteorstorm",
+   "n": "ดาบใหญ่พายุดาวตก",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sw_dawn",
+   "n": "ดาบรุ่งอรุณ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sp_legend",
+   "n": "หอกจันทร์เพ็ญนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ln_legend",
+   "n": "หอกยาวดาวเหนือนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ax_moonforest",
+   "n": "ขวานตำนานพงไพรแสงจันทร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ga_starstag",
+   "n": "ขวานยักษ์ตำนานกวางดารา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hm_planet",
+   "n": "ค้อนยักษ์ตำนานดาวเคราะห์วงแหวน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mc_morningstar",
+   "n": "กระบองตำนานดาวรุ่งอรุณ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "dg_legend",
+   "n": "มีดคู่หิ่งห้อยแสงจันทร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "kt_legend",
+   "n": "คาทาร์ใจกองไฟนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bw_legend",
+   "n": "ธนูจันทร์เงินนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "xb_legend",
+   "n": "หน้าไม้ทางช้างเผือก",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "st_moontree",
+   "n": "คทาพฤกษาจันทร์เพ็ญ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ob_galaxy",
+   "n": "ออร์บดาราจักรนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "lt_everflame",
+   "n": "ตะเกียงไฟแรกแห่งแคมป์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bk_legend",
+   "n": "คัมภีร์แสงดาวนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "kn_legend",
+   "n": "สนับมือทางช้างเผือก",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "qs_legend",
+   "n": "ไม้พลองธารดาว",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hu_legend",
+   "n": "ดาวยักษ์หัวใจพงไพรราตรี",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ds_legend",
+   "n": "ดาบคู่แสงเหนือพงไพร",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "bl_eternal",
+   "n": "กระดิ่งวิญญาณราตรีนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "in_legend",
+   "n": "เครื่องดนตรีเพลงกองไฟนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "wp_legend",
+   "n": "แส้ดาวหางนิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "ps_moonlight",
+   "n": "ปืนพกคู่แสงจันทร์นิรันดร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sg_starstream",
+   "n": "ลูกซองธารดารา",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sc_aurora",
+   "n": "เคียวใหญ่แสงเหนือ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "sk_legend",
+   "n": "เคียวคู่จันทร์เสี้ยวราตรี",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "pp_fireflyqueen",
+   "n": "ไม้เชิดหุ่นราชินีหิ่งห้อย",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "wr_galaxy",
+   "n": "ด้ายเหล็กทางช้างเผือก",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "tc_legend",
+   "n": "คบเพลิงดวงใจกองไฟ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_star_crystal",
+   "n": "เศษผลึกดาว",
+   "slot": "mat",
+   "rate": 1
+  }
+ ],
+ "sb_puppet2": [
+  {
+   "id": "hat_hc_cool_slouch",
+   "n": "หมวกทหารพรานปีกพับ",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "hat_hc_boss_stormlord",
+   "n": "มงกุฎจ้าวพายุ",
+   "slot": "hat",
+   "rate": 1
+  }
+ ],
+ "sb_puppet3": [
+  {
+   "id": "hat_hc_cool_winghelm",
+   "n": "หมวกเกราะปีกเงิน",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "hat_hc_boss_werewolf",
+   "n": "หัวหมาป่าจันทร์เลือด",
+   "slot": "hat",
+   "rate": 1
+  }
+ ],
+ "sb_puppet4": [
+  {
+   "id": "hat_hc_cool_winghelm",
+   "n": "หมวกเกราะปีกเงิน",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "hat_hc_boss_moonwitch",
+   "n": "หมวกแม่มดจันทร์เต็มดวง",
+   "slot": "hat",
+   "rate": 1
+  }
+ ],
+ "sb_puppet5": [
+  {
+   "id": "hat_hc_cool_winghelm",
+   "n": "หมวกเกราะปีกเงิน",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "hat_hc_boss_demonlord",
+   "n": "เขาจอมมาร",
+   "slot": "hat",
+   "rate": 1
+  }
+ ],
+ "harlock": [
+  {
+   "id": "robe_harlock",
+   "n": "โค้ทผู้เก็บเกี่ยวยามดึก",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "hat_harlock",
+   "n": "หมวกปีกกว้างเถารากดำ",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "scythe_harlock",
+   "n": "เคียวรากดำของฮาร์เวน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_rootcore_harlock",
+   "n": "แก่นรากของฮาร์เวน",
+   "slot": "mat",
+   "rate": 0.3
+  }
+ ],
+ "selene": [
+  {
+   "id": "robe_selene",
+   "n": "โค้ทฮู้ดนักธนูเงาจันทร์",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "hat_selene",
+   "n": "ฮู้ดเขียวป่ารากดำ",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "bow_selene",
+   "n": "คันธนูรากใต้เงาจันทร์",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_rootcore_selene",
+   "n": "แก่นรากของเซลีน",
+   "slot": "mat",
+   "rate": 0.3
+  }
+ ],
+ "merrick": [
+  {
+   "id": "robe_merrick",
+   "n": "โค้ทเกราะเกล็ดแห่งบึงลึก",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "spear_merrick",
+   "n": "ทวนสามง่ามรากบึง",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_rootcore_merrick",
+   "n": "แก่นรากของเมอร์ริก",
+   "slot": "mat",
+   "rate": 0.3
+  }
+ ],
+ "victor": [
+  {
+   "id": "robe_victor",
+   "n": "โค้ทดำนักดาบหลุมศพ",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "sword_victor",
+   "n": "ดาบเรียวรากหลุมศพ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_rootcore_victor",
+   "n": "แก่นรากของวิกเตอร์",
+   "slot": "mat",
+   "rate": 0.3
+  }
+ ],
+ "silas": [
+  {
+   "id": "robe_silas",
+   "n": "เสื้อคลุมจอมเวทสปอร์",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "hat_silas",
+   "n": "ฮู้ดเห็ดม่วงรากดำ",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "staff_silas",
+   "n": "ไม้เท้าเห็ดราก",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_rootcore_silas",
+   "n": "แก่นรากของซิลาส",
+   "slot": "mat",
+   "rate": 0.3
+  }
+ ],
+ "nyx": [
+  {
+   "id": "robe_nyx",
+   "n": "เสื้อคลุมคนเลี้ยงภูตดวงไฟ",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "hat_nyx",
+   "n": "ฮู้ดแหลมคนเลี้ยงภูต",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "lantern_nyx",
+   "n": "ตะเกียงเลี้ยงภูต",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_rootcore_nyx",
+   "n": "แก่นรากของนิกซ์",
+   "slot": "mat",
+   "rate": 0.3
+  }
+ ],
+ "bartho": [
+  {
+   "id": "robe_bartho",
+   "n": "โค้ทแดงมือปืนเหมืองร้าง",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "hat_bartho",
+   "n": "หมวกเหมืองไฟฉายร้าว",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "pistol_bartho",
+   "n": "ปืนลูกโม่รากเหมือง",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_rootcore_bartho",
+   "n": "แก่นรากของบาร์โธ",
+   "slot": "mat",
+   "rate": 0.3
+  }
+ ],
+ "drakos": [
+  {
+   "id": "robe_drakos",
+   "n": "เกราะเหล็กดำนักรบลาวา",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "gaxe_drakos",
+   "n": "ขวานใหญ่ออบซิเดียนราก",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_rootcore_drakos",
+   "n": "แก่นรากของดราโกส",
+   "slot": "mat",
+   "rate": 0.3
+  }
+ ],
+ "oswin": [
+  {
+   "id": "robe_oswin",
+   "n": "โค้ทนักปรุงยาพิษ",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "hat_oswin",
+   "n": "หมวกหนังแว่นทองเหลือง",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "orb_oswin",
+   "n": "ขวดแก้วพิษรากดำ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_rootcore_oswin",
+   "n": "แก่นรากของออสวิน",
+   "slot": "mat",
+   "rate": 0.3
+  }
+ ],
+ "cassian": [
+  {
+   "id": "robe_cassian",
+   "n": "เกราะดำอัศวินถ่านคุ",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "hat_cassian",
+   "n": "หมวกเขาอัศวินถ่านคุ",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "gsword_cassian",
+   "n": "ดาบใหญ่ถ่านคุรากดำ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_rootcore_cassian",
+   "n": "แก่นรากของแคสเซียน",
+   "slot": "mat",
+   "rate": 0.3
+  }
+ ],
+ "falk": [
+  {
+   "id": "robe_falk",
+   "n": "โค้ทนักล่าลมหวีด",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "xbow_falk",
+   "n": "หน้าไม้รากลมหวีด",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_rootcore_falk",
+   "n": "แก่นรากของฟัลค์",
+   "slot": "mat",
+   "rate": 0.3
+  }
+ ],
+ "talon": [
+  {
+   "id": "robe_talon",
+   "n": "เกราะเกล็ดมังกรรากดำ",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "hat_talon",
+   "n": "หมวกหัวมังกรรากดำ",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "lance_talon",
+   "n": "ทวนยาวมังกรรากดำ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_rootcore_talon",
+   "n": "แก่นรากของทาลอน",
+   "slot": "mat",
+   "rate": 0.3
+  }
+ ],
+ "lyria": [
+  {
+   "id": "robe_lyria",
+   "n": "ชุดยาวนักร้องในหมอก",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "hat_lyria",
+   "n": "มงกุฎเงินเส้นบาง",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "instrument_lyria",
+   "n": "พิณรากในหมอก",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_rootcore_lyria",
+   "n": "แก่นรากของลิเรีย",
+   "slot": "mat",
+   "rate": 0.3
+  }
+ ],
+ "orla": [
+  {
+   "id": "robe_orla",
+   "n": "โค้ทกันฝนผู้จุดไฟ",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "hat_orla",
+   "n": "หมวกไหมพรมกะลาสี",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "torch_orla",
+   "n": "คบเพลิงไฟม่วงรากดำ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_rootcore_orla",
+   "n": "แก่นรากของออร์ลา",
+   "slot": "mat",
+   "rate": 0.3
+  }
+ ],
+ "rowan": [
+  {
+   "id": "robe_rowan",
+   "n": "เสื้อคลุมหนังคนนำทาง",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "dagger_rowan",
+   "n": "มีดโค้งคนนำทางรากดำ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_rootcore_rowan",
+   "n": "แก่นรากของโรวัน",
+   "slot": "mat",
+   "rate": 0.3
+  }
+ ],
+ "iris": [
+  {
+   "id": "robe_iris",
+   "n": "โค้ทกัปตันด่านเกลือ",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "hat_iris",
+   "n": "หมวกแก๊ปกัปตันด่าน",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "dsword_iris",
+   "n": "ดาบคู่กัปตันด่านเกลือ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_rootcore_iris",
+   "n": "แก่นรากของไอริส",
+   "slot": "mat",
+   "rate": 0.3
+  }
+ ],
+ "inga": [
+  {
+   "id": "robe_inga",
+   "n": "โค้ทขนสัตว์แม่มดน้ำแข็ง",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "hat_inga",
+   "n": "หมวกขนสัตว์ผลึกน้ำแข็ง",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "staff_inga",
+   "n": "คทาผลึกน้ำแข็งรากดำ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_rootcore_inga",
+   "n": "แก่นรากของอิงกา",
+   "slot": "mat",
+   "rate": 0.3
+  }
+ ],
+ "elwin": [
+  {
+   "id": "robe_elwin",
+   "n": "เสื้อคลุมหนังหมาป่า",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "hat_elwin",
+   "n": "ฮู้ดหัวหมาป่า",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "spear_elwin",
+   "n": "หอกล่าสัตว์รากดำ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_rootcore_elwin",
+   "n": "แก่นรากของเอลวิน",
+   "slot": "mat",
+   "rate": 0.3
+  }
+ ],
+ "rook": [
+  {
+   "id": "robe_rook",
+   "n": "เกราะยามประตูเมือง",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "hat_rook",
+   "n": "หมวกเหล็กยามประตู",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "mace_rook",
+   "n": "กระบองหนามรากดำ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_rootcore_rook",
+   "n": "แก่นรากของร็อค",
+   "slot": "mat",
+   "rate": 0.3
+  }
+ ],
+ "pip": [
+  {
+   "id": "robe_pip",
+   "n": "ชุดหัวขโมยเงาใต้สะพาน",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "hat_pip",
+   "n": "หมวกนิวส์บอยดำ",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "katar_pip",
+   "n": "คาตาร์เงาใต้สะพาน",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_rootcore_pip",
+   "n": "แก่นรากของพิพ",
+   "slot": "mat",
+   "rate": 0.3
+  }
+ ],
+ "casper": [
+  {
+   "id": "robe_casper",
+   "n": "ทักซิโดคนเชิดหุ่น",
+   "slot": "robe",
+   "rate": 1
+  },
+  {
+   "id": "hat_casper",
+   "n": "หมวกทรงสูงคนเชิดหุ่น",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "puppet_casper",
+   "n": "คันเชิดหุ่นรากดำ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "mat_rootcore_casper",
+   "n": "แก่นรากของแคสเปอร์",
+   "slot": "mat",
+   "rate": 0.3
+  }
+ ],
+ "baphomet_root": [
+  {
+   "id": "scythe_baph",
+   "n": "เคียวจ้าวแพะปีศาจ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "scythe_baphroot",
+   "n": "เคียวรากจ้าวแพะ",
+   "slot": "weapon",
+   "rate": 0.5
+  },
+  {
+   "id": "hat_baph",
+   "n": "เขาจ้าวแพะปีศาจ",
+   "slot": "hat",
+   "rate": 1
+  },
+  {
+   "id": "hat_baphroot",
+   "n": "เขารากจ้าวแพะ",
+   "slot": "hat",
+   "rate": 1
+  }
+ ]
+}

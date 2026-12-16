@@ -1,0 +1,1551 @@
+[
+ {
+  "k": "split",
+  "nTh": "รูนแยก",
+  "nEn": "Split Rune",
+  "kind": "skill",
+  "on": "proj",
+  "el": "",
+  "tTh": [
+   "ลูกยิง +1 · ดาเมจ −30%",
+   "ลูกยิง +2 · ดาเมจ −30%",
+   "ลูกยิง +2 · ดาเมจ −20%"
+  ],
+  "tEn": [
+   "Projectiles +1 · damage −30%",
+   "Projectiles +2 · damage −30%",
+   "Projectiles +2 · damage −20%"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "pierce",
+  "nTh": "รูนทะลุ",
+  "nEn": "Pierce Rune",
+  "kind": "skill",
+  "on": "proj",
+  "el": "",
+  "tTh": [
+   "ทะลุศัตรู · ดาเมจ −15%",
+   "ทะลุศัตรู · ดาเมจ −8%",
+   "ทะลุศัตรู เต็มแรง"
+  ],
+  "tEn": [
+   "Pierces enemies · damage −15%",
+   "Pierces enemies · damage −8%",
+   "Pierces enemies at full power"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "bounce",
+  "nTh": "รูนสะท้อน",
+  "nEn": "Reflect Rune",
+  "kind": "skill",
+  "on": "proj",
+  "el": "",
+  "tTh": [
+   "เด้งไปตัวถัดไป 1 ครั้ง 60%",
+   "เด้ง 2 ครั้ง 60%",
+   "เด้ง 3 ครั้ง 80%"
+  ],
+  "tEn": [
+   "Bounces to the next enemy once, 60%",
+   "Bounces 2 times 60%",
+   "Bounces 3 times 80%"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "echo",
+  "nTh": "รูนก้อง",
+  "nEn": "Echo Rune",
+  "kind": "skill",
+  "on": "attack",
+  "el": "",
+  "tTh": [
+   "ร่ายซ้ำเองหลัง 0.6 วิ ดาเมจ 30%",
+   "ร่ายซ้ำ 40%",
+   "ร่ายซ้ำ 55%"
+  ],
+  "tEn": [
+   "Recasts itself after 0.6 s for 30% damage",
+   "Recast 40%",
+   "Recast 55%"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "wide",
+  "nTh": "รูนขยาย",
+  "nEn": "Expand Rune",
+  "kind": "skill",
+  "on": "area",
+  "el": "",
+  "tTh": [
+   "พื้นที่ +30% · ดาเมจ −10%",
+   "พื้นที่ +45% · ดาเมจ −10%",
+   "พื้นที่ +60% · ดาเมจ −5%"
+  ],
+  "tEn": [
+   "Area +30% · damage −10%",
+   "Area +45% · damage −10%",
+   "Area +60% · damage −5%"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "focus",
+  "nTh": "รูนหดแน่น",
+  "nEn": "Compress Rune",
+  "kind": "skill",
+  "on": "area",
+  "el": "",
+  "tTh": [
+   "พื้นที่ −40% · ดาเมจ +25%",
+   "ดาเมจ +35%",
+   "ดาเมจ +50%"
+  ],
+  "tEn": [
+   "Area −40% · damage +25%",
+   "Damage +35%",
+   "Damage +50%"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "linger",
+  "nTh": "รูนค้าง",
+  "nEn": "Linger Rune",
+  "kind": "skill",
+  "on": "area",
+  "el": "",
+  "tTh": [
+   "ทิ้งวงค้าง 2 วิ ตีทุกวิ 15%",
+   "ค้าง 3 วิ · 20%",
+   "ค้าง 4 วิ · 25%"
+  ],
+  "tEn": [
+   "Leaves a lingering ring for 2 s, hitting every second for 15%",
+   "Lingers 3 s · 20%",
+   "Lingers 4 s · 25%"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "pull",
+  "nTh": "รูนดูด",
+  "nEn": "Drain Rune",
+  "kind": "skill",
+  "on": "area",
+  "el": "",
+  "tTh": [
+   "ดูดศัตรูรอบจุดเล็งเข้ากลาง",
+   "ดูด + ช้า 2 วิ",
+   "ดูด + มึน 0.8 วิ"
+  ],
+  "tEn": [
+   "Pulls enemies around the aimed spot to the center",
+   "Pull + slow 2 s",
+   "Pull + stun 0.8 s"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "corpse",
+  "nTh": "รูนระเบิดศพ",
+  "nEn": "Corpse Burst Rune",
+  "kind": "skill",
+  "on": "attack",
+  "el": "",
+  "tTh": [
+   "ตัวที่ตายจากสกิลนี้ระเบิด 50% ATK",
+   "ระเบิด 75% ATK",
+   "ระเบิด 100% ATK"
+  ],
+  "tEn": [
+   "Enemies killed by this skill explode for 50% ATK",
+   "Explodes for 75% ATK",
+   "Explodes for 100% ATK"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "haste",
+  "nTh": "รูนเร็ว",
+  "nEn": "Swift Rune",
+  "kind": "skill",
+  "on": "any",
+  "el": "",
+  "tTh": [
+   "คูลดาวน์และดีเลย์ −15% · ดาเมจ −10%",
+   "−22% · ดาเมจ −10%",
+   "−30% · ดาเมจ −10%"
+  ],
+  "tEn": [
+   "Cooldown and delay −15% · damage −10%",
+   "−22% · damage −10%",
+   "−30% · damage −10%"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "heavy",
+  "nTh": "รูนหนัก",
+  "nEn": "Heavy Rune",
+  "kind": "skill",
+  "on": "attack",
+  "el": "",
+  "tTh": [
+   "ดาเมจ +20% · ดีเลย์หลังร่าย +30%",
+   "ดาเมจ +30% · ดีเลย์ +30%",
+   "ดาเมจ +40% · ดีเลย์ +25%"
+  ],
+  "tEn": [
+   "Damage +20% · post-cast delay +30%",
+   "Damage +30% · delay +30%",
+   "Damage +40% · delay +25%"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "blood",
+  "nTh": "รูนเลือด",
+  "nEn": "Blood Rune",
+  "kind": "skill",
+  "on": "any",
+  "el": "",
+  "tTh": [
+   "ใช้ HP แทน SP (1 SP = 2 HP) · ดาเมจ +15%",
+   "ดาเมจ +20%",
+   "ดาเมจ +25% · 1 SP = 1.5 HP"
+  ],
+  "tEn": [
+   "Uses HP instead of SP (1 SP = 2 HP) · damage +15%",
+   "Damage +20%",
+   "Damage +25% · 1 SP = 1.5 HP"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "execute",
+  "nTh": "รูนประหาร",
+  "nEn": "Execute Rune",
+  "kind": "skill",
+  "on": "attack",
+  "el": "",
+  "tTh": [
+   "เป้าเลือดต่ำกว่า 30% ดาเมจ +30%",
+   "ต่ำกว่า 30% · +45%",
+   "ต่ำกว่า 35% · +60%"
+  ],
+  "tEn": [
+   "Damage +30% against targets below 30% HP",
+   "Below 30% · +45%",
+   "Below 35% · +60%"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "corrode",
+  "nTh": "รูนกัดกร่อน",
+  "nEn": "Corrode Rune",
+  "kind": "skill",
+  "on": "attack",
+  "el": "",
+  "tTh": [
+   "ติดพิษ 4 วิ",
+   "พิษแรงขึ้น",
+   "พิษแรงสุด"
+  ],
+  "tEn": [
+   "Poison 4 s",
+   "Stronger poison",
+   "Strongest poison"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "burn",
+  "nTh": "รูนเผา",
+  "nEn": "Burn Rune",
+  "kind": "skill",
+  "on": "attack",
+  "el": "",
+  "tTh": [
+   "ติดไฟ 3 วิ",
+   "ติดไฟ 4 วิ",
+   "ติดไฟ 5 วิ"
+  ],
+  "tEn": [
+   "Burn 3 s",
+   "Burn 4 s",
+   "Burn 5 s"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "curse",
+  "nTh": "รูนสาป",
+  "nEn": "Curse Rune",
+  "kind": "skill",
+  "on": "attack",
+  "el": "",
+  "tTh": [
+   "เป้ารับดาเมจทุกแหล่ง +8% 5 วิ",
+   "+12%",
+   "+16%"
+  ],
+  "tEn": [
+   "Target takes +8% damage from all sources for 5 s",
+   "+12%",
+   "+16%"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "skyfall",
+  "nTh": "รูนตกฟ้า",
+  "nEn": "Skyfall Rune",
+  "kind": "skill",
+  "on": "attack",
+  "el": "",
+  "tTh": [
+   "ดาวตกตามลงมา 1 ลูก 40%",
+   "1 ลูก 60%",
+   "2 ลูก 50%"
+  ],
+  "tEn": [
+   "A falling star follows, 1 star at 40%",
+   "1 shot 60%",
+   "2 shots 50%"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "rush",
+  "nTh": "รูนพุ่ง",
+  "nEn": "Dash Rune",
+  "kind": "skill",
+  "on": "melee",
+  "el": "",
+  "tTh": [
+   "พุ่งหาเป้า 3 ช่องก่อนตี",
+   "พุ่ง 4 ช่อง",
+   "พุ่ง 5 ช่อง · ดาเมจ +15%"
+  ],
+  "tEn": [
+   "Dash toward the target up to 3 tiles before hitting",
+   "Dash 4 tiles",
+   "Dash 5 tiles · damage +15%"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "ambush",
+  "nTh": "รูนซุ่ม",
+  "nEn": "Ambush Rune",
+  "kind": "skill",
+  "on": "melee",
+  "el": "",
+  "tTh": [
+   "ตีแรกใส่ตัวที่ยังไม่สู้ +40%",
+   "+60%",
+   "+80%"
+  ],
+  "tEn": [
+   "First hit on an enemy that isn't fighting yet +40%",
+   "+60%",
+   "+80%"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "stagger",
+  "nTh": "รูนกระแทก",
+  "nEn": "Impact Rune",
+  "kind": "skill",
+  "on": "melee",
+  "el": "",
+  "tTh": [
+   "มึน 0.4 วิ",
+   "มึน 0.6 วิ",
+   "มึน 0.8 วิ"
+  ],
+  "tEn": [
+   "Stun 0.4 s",
+   "Stun 0.6 s",
+   "Stun 0.8 s"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "pal",
+  "nTh": "รูนคู่หู",
+  "nEn": "Partner Rune",
+  "kind": "skill",
+  "on": "pet",
+  "el": "",
+  "tTh": [
+   "สัตว์ที่เรียกอยู่นานขึ้น 30%",
+   "+50%",
+   "+70%"
+  ],
+  "tEn": [
+   "Summoned beasts last 30% longer",
+   "+50%",
+   "+70%"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "share",
+  "nTh": "รูนแบ่งปัน",
+  "nEn": "Share Rune",
+  "kind": "skill",
+  "on": "buff",
+  "el": "",
+  "tTh": [
+   "บัฟติดเพื่อนรอบตัว (ผล 50%)",
+   "ผล 65%",
+   "ผล 80%"
+  ],
+  "tEn": [
+   "The buff also lands on friends around you (50% effect)",
+   "Effect 65%",
+   "Effect 80%"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "shell",
+  "nTh": "รูนเปลือก",
+  "nEn": "Shell Rune",
+  "kind": "skill",
+  "on": "buff",
+  "el": "",
+  "tTh": [
+   "บัฟแล้วได้โล่ 8% HP สูงสุด",
+   "โล่ 12%",
+   "โล่ 16%"
+  ],
+  "tEn": [
+   "After a buff, gain a shield of 8% max HP",
+   "Shield 12%",
+   "Shield 16%"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "moonrite",
+  "nTh": "รูนจันทร์",
+  "nEn": "Moon Rune",
+  "kind": "skill",
+  "on": "any",
+  "el": "",
+  "tTh": [
+   "กลางคืนดาเมจ +20% · กลางวัน −10%",
+   "กลางคืน +30%",
+   "กลางคืน +40%"
+  ],
+  "tEn": [
+   "Night damage +20% · day −10%",
+   "Night +30%",
+   "Night +40%"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "arc",
+  "nTh": "รูนสายฟ้าแตก",
+  "nEn": "Arc Rune",
+  "kind": "proc",
+  "on": "attack",
+  "el": "wind",
+  "tTh": [
+   "ร่ายแล้ว 35% สายฟ้าแตกไปตัวข้างๆ · ตีฝูงแรงขึ้นราว 10% เมื่อใส่ทุกสกิล",
+   "ร่ายแล้ว 35% สายฟ้าแตกไปตัวข้างๆ · ตีฝูงแรงขึ้นราว 16% เมื่อใส่ทุกสกิล",
+   "ร่ายแล้ว 35% สายฟ้าแตกไปตัวข้างๆ · ตีฝูงแรงขึ้นราว 25% เมื่อใส่ทุกสกิล"
+  ],
+  "tEn": [
+   "On cast, 35% chance lightning jumps to nearby monsters · About 10% more group damage on every skill",
+   "On cast, 35% chance lightning jumps to nearby monsters · About 16% more group damage on every skill",
+   "On cast, 35% chance lightning jumps to nearby monsters · About 25% more group damage on every skill"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": 0.35,
+  "share": [
+   0.1,
+   0.16,
+   0.25
+  ],
+  "jumps": [
+   2,
+   3,
+   3
+  ],
+  "max": null,
+  "dur": null,
+  "alone": 0,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "wildfire",
+  "nTh": "รูนไฟลาม",
+  "nEn": "Wildfire Rune",
+  "kind": "proc",
+  "on": "attack",
+  "el": "fire",
+  "tTh": [
+   "ตัวที่ตายจากสกิลนี้ ไฟลามไปตัวข้างๆ · ตีฝูงแรงขึ้นราว 12% เมื่อใส่ทุกสกิล",
+   "ตัวที่ตายจากสกิลนี้ ไฟลามไปตัวข้างๆ · ตีฝูงแรงขึ้นราว 20% เมื่อใส่ทุกสกิล",
+   "ตัวที่ตายจากสกิลนี้ ไฟลามไปตัวข้างๆ · ตีฝูงแรงขึ้นราว 30% เมื่อใส่ทุกสกิล"
+  ],
+  "tEn": [
+   "Kills with this skill spread fire to nearby monsters · About 12% more group damage on every skill",
+   "Kills with this skill spread fire to nearby monsters · About 20% more group damage on every skill",
+   "Kills with this skill spread fire to nearby monsters · About 30% more group damage on every skill"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": [
+   0.12,
+   0.2,
+   0.3
+  ],
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": 0,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "frostbite",
+  "nTh": "รูนฟรอสต์",
+  "nEn": "Frost Rune",
+  "kind": "proc",
+  "on": "attack",
+  "el": "water",
+  "tTh": [
+   "ร่ายแล้ว 30% ความเย็นแตกรอบเป้า ช้าลง · ตีฝูงแรงขึ้นราว 8% เมื่อใส่ทุกสกิล",
+   "ร่ายแล้ว 30% ความเย็นแตกรอบเป้า ช้าลง · ตีฝูงแรงขึ้นราว 12% เมื่อใส่ทุกสกิล",
+   "ร่ายแล้ว 30% ความเย็นแตกรอบเป้า ช้าลง · ตีฝูงแรงขึ้นราว 18% เมื่อใส่ทุกสกิล"
+  ],
+  "tEn": [
+   "On cast, 30% chance of a cold burst around the target that slows · About 8% more group damage on every skill",
+   "On cast, 30% chance of a cold burst around the target that slows · About 12% more group damage on every skill",
+   "On cast, 30% chance of a cold burst around the target that slows · About 18% more group damage on every skill"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": 0.3,
+  "share": [
+   0.08,
+   0.12,
+   0.18
+  ],
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": 0.25,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "venom",
+  "nTh": "รูนพิษซ้อน",
+  "nEn": "Venom Rune",
+  "kind": "proc",
+  "on": "attack",
+  "el": "poison",
+  "tTh": [
+   "ร่ายแล้วพิษซ้อนบนเป้า สูงสุด 5 ชั้น · ตีเป้าเดียวแรงขึ้นราว 6% เมื่อใส่ทุกสกิล",
+   "ร่ายแล้วพิษซ้อนบนเป้า สูงสุด 5 ชั้น · ตีเป้าเดียวแรงขึ้นราว 10% เมื่อใส่ทุกสกิล",
+   "ร่ายแล้วพิษซ้อนบนเป้า สูงสุด 5 ชั้น · ตีเป้าเดียวแรงขึ้นราว 15% เมื่อใส่ทุกสกิล"
+  ],
+  "tEn": [
+   "On cast, poison stacks on the target, up to 5 · About 6% more single-target damage on every skill",
+   "On cast, poison stacks on the target, up to 5 · About 10% more single-target damage on every skill",
+   "On cast, poison stacks on the target, up to 5 · About 15% more single-target damage on every skill"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": [
+   0.06,
+   0.1,
+   0.15
+  ],
+  "jumps": null,
+  "max": 5,
+  "dur": 6,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "shade",
+  "nTh": "รูนเงาตีซ้ำ",
+  "nEn": "Shade Rune",
+  "kind": "proc",
+  "on": "attack",
+  "el": "shadow",
+  "tTh": [
+   "ร่ายแล้ว 30% เงาตีเป้าซ้ำ · ตีเป้าเดียวแรงขึ้นราว 6% เมื่อใส่ทุกสกิล",
+   "ร่ายแล้ว 30% เงาตีเป้าซ้ำ · ตีเป้าเดียวแรงขึ้นราว 10% เมื่อใส่ทุกสกิล",
+   "ร่ายแล้ว 30% เงาตีเป้าซ้ำ · ตีเป้าเดียวแรงขึ้นราว 15% เมื่อใส่ทุกสกิล"
+  ],
+  "tEn": [
+   "On cast, 30% chance a shadow strikes the target again · About 6% more single-target damage on every skill",
+   "On cast, 30% chance a shadow strikes the target again · About 10% more single-target damage on every skill",
+   "On cast, 30% chance a shadow strikes the target again · About 15% more single-target damage on every skill"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": 0.3,
+  "share": [
+   0.06,
+   0.1,
+   0.15
+  ],
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "trap",
+  "nTh": "รูนกับดัก",
+  "nEn": "Trap Rune",
+  "kind": "proc",
+  "on": "attack",
+  "el": "earth",
+  "tTh": [
+   "ร่ายแล้ววางกับดักที่จุดเล็ง (ทุก 5 วิ) · ตีฝูงแรงขึ้นราว 8%",
+   "ร่ายแล้ววางกับดักที่จุดเล็ง (ทุก 5 วิ) · ตีฝูงแรงขึ้นราว 13%",
+   "ร่ายแล้ววางกับดักที่จุดเล็ง (ทุก 5 วิ) · ตีฝูงแรงขึ้นราว 20%"
+  ],
+  "tEn": [
+   "On cast, sets a trap at the aim point (every 5 s) · About 8% more group damage",
+   "On cast, sets a trap at the aim point (every 5 s) · About 13% more group damage",
+   "On cast, sets a trap at the aim point (every 5 s) · About 20% more group damage"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": [
+   0.08,
+   0.13,
+   0.2
+  ],
+  "jumps": null,
+  "max": 2,
+  "dur": null,
+  "alone": 0.5,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "spmeteor",
+  "nTh": "รูนอุกกาบาตถล่ม",
+  "nEn": "Meteor Spell Rune",
+  "kind": "spell",
+  "on": "attack",
+  "el": "fire",
+  "tTh": [
+   "ร่ายแล้ว 10% อุกกาบาตถล่มตกใส่เป้า · ตีฝูงแรงขึ้นราว 12% เมื่อใส่ทุกสกิล",
+   "ร่ายแล้ว 10% อุกกาบาตถล่มตกใส่เป้า · ตีฝูงแรงขึ้นราว 20% เมื่อใส่ทุกสกิล",
+   "ร่ายแล้ว 10% อุกกาบาตถล่มตกใส่เป้า · ตีฝูงแรงขึ้นราว 30% เมื่อใส่ทุกสกิล"
+  ],
+  "tEn": [
+   "On cast, 10% chance a meteor falls on the target · About 12% more damage on packs with it on every skill",
+   "On cast, 10% chance a meteor falls on the target · About 20% more damage on packs with it on every skill",
+   "On cast, 10% chance a meteor falls on the target · About 30% more damage on packs with it on every skill"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": 0.1,
+  "share": [
+   0.12,
+   0.2,
+   0.3
+  ],
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": 0.5,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "spthunder",
+  "nTh": "รูนสายฟ้าฟาด",
+  "nEn": "Thunder Spell Rune",
+  "kind": "spell",
+  "on": "attack",
+  "el": "wind",
+  "tTh": [
+   "ร่ายแล้ว 10% สายฟ้าฟาดเป้าและตัวข้างๆ · ตีฝูงแรงขึ้นราว 12% เมื่อใส่ทุกสกิล",
+   "ร่ายแล้ว 10% สายฟ้าฟาดเป้าและตัวข้างๆ · ตีฝูงแรงขึ้นราว 20% เมื่อใส่ทุกสกิล",
+   "ร่ายแล้ว 10% สายฟ้าฟาดเป้าและตัวข้างๆ · ตีฝูงแรงขึ้นราว 30% เมื่อใส่ทุกสกิล"
+  ],
+  "tEn": [
+   "On cast, 10% chance thunder strikes the target and those beside it · About 12% more damage on packs with it on every skill",
+   "On cast, 10% chance thunder strikes the target and those beside it · About 20% more damage on packs with it on every skill",
+   "On cast, 10% chance thunder strikes the target and those beside it · About 30% more damage on packs with it on every skill"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": 0.1,
+  "share": [
+   0.12,
+   0.2,
+   0.3
+  ],
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": 0.5,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "spfrost",
+  "nTh": "รูนวงน้ำแข็ง",
+  "nEn": "Frost Nova Spell Rune",
+  "kind": "spell",
+  "on": "attack",
+  "el": "water",
+  "tTh": [
+   "ร่ายแล้ว 10% วงน้ำแข็งแตกรอบตัว มอนช้าลง · ตีฝูงแรงขึ้นราว 12% เมื่อใส่ทุกสกิล",
+   "ร่ายแล้ว 10% วงน้ำแข็งแตกรอบตัว มอนช้าลง · ตีฝูงแรงขึ้นราว 20% เมื่อใส่ทุกสกิล",
+   "ร่ายแล้ว 10% วงน้ำแข็งแตกรอบตัว มอนช้าลง · ตีฝูงแรงขึ้นราว 30% เมื่อใส่ทุกสกิล"
+  ],
+  "tEn": [
+   "On cast, 10% chance a frost nova bursts around you and slows monsters · About 12% more damage on packs with it on every skill",
+   "On cast, 10% chance a frost nova bursts around you and slows monsters · About 20% more damage on packs with it on every skill",
+   "On cast, 10% chance a frost nova bursts around you and slows monsters · About 30% more damage on packs with it on every skill"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": 0.1,
+  "share": [
+   0.12,
+   0.2,
+   0.3
+  ],
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": 0.5,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "spquake",
+  "nTh": "รูนหินแหลมพสุธา",
+  "nEn": "Earth Spike Spell Rune",
+  "kind": "spell",
+  "on": "attack",
+  "el": "earth",
+  "tTh": [
+   "ร่ายแล้ว 10% หินแหลมพุ่งใต้เป้า · ตีฝูงแรงขึ้นราว 12% เมื่อใส่ทุกสกิล",
+   "ร่ายแล้ว 10% หินแหลมพุ่งใต้เป้า · ตีฝูงแรงขึ้นราว 20% เมื่อใส่ทุกสกิล",
+   "ร่ายแล้ว 10% หินแหลมพุ่งใต้เป้า · ตีฝูงแรงขึ้นราว 30% เมื่อใส่ทุกสกิล"
+  ],
+  "tEn": [
+   "On cast, 10% chance stone spikes burst under the target · About 12% more damage on packs with it on every skill",
+   "On cast, 10% chance stone spikes burst under the target · About 20% more damage on packs with it on every skill",
+   "On cast, 10% chance stone spikes burst under the target · About 30% more damage on packs with it on every skill"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": 0.1,
+  "share": [
+   0.12,
+   0.2,
+   0.3
+  ],
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": 0.5,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "spmagnus",
+  "nTh": "รูนวงเวทแสงขับมาร",
+  "nEn": "Magnus Spell Rune",
+  "kind": "spell",
+  "on": "attack",
+  "el": "holy",
+  "tTh": [
+   "ร่ายแล้ว 10% วงเวทแสงขับมารใต้เป้า · ตีฝูงแรงขึ้นราว 12% เมื่อใส่ทุกสกิล",
+   "ร่ายแล้ว 10% วงเวทแสงขับมารใต้เป้า · ตีฝูงแรงขึ้นราว 20% เมื่อใส่ทุกสกิล",
+   "ร่ายแล้ว 10% วงเวทแสงขับมารใต้เป้า · ตีฝูงแรงขึ้นราว 30% เมื่อใส่ทุกสกิล"
+  ],
+  "tEn": [
+   "On cast, 10% chance a Magnus circle of light opens under the target · About 12% more damage on packs with it on every skill",
+   "On cast, 10% chance a Magnus circle of light opens under the target · About 20% more damage on packs with it on every skill",
+   "On cast, 10% chance a Magnus circle of light opens under the target · About 30% more damage on packs with it on every skill"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": 0.1,
+  "share": [
+   0.12,
+   0.2,
+   0.3
+  ],
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": 0.5,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "spwhirl",
+  "nTh": "รูนดาบพายุหมุน",
+  "nEn": "Whirlwind Spell Rune",
+  "kind": "spell",
+  "on": "attack",
+  "el": "",
+  "tTh": [
+   "ร่ายแล้ว 10% ดาบพายุหมุนรอบตัว (ธาตุอาวุธ) · ตีฝูงแรงขึ้นราว 12% เมื่อใส่ทุกสกิล",
+   "ร่ายแล้ว 10% ดาบพายุหมุนรอบตัว (ธาตุอาวุธ) · ตีฝูงแรงขึ้นราว 20% เมื่อใส่ทุกสกิล",
+   "ร่ายแล้ว 10% ดาบพายุหมุนรอบตัว (ธาตุอาวุธ) · ตีฝูงแรงขึ้นราว 30% เมื่อใส่ทุกสกิล"
+  ],
+  "tEn": [
+   "On cast, 10% chance a whirlwind of blades spins around you (weapon element) · About 12% more damage on packs with it on every skill",
+   "On cast, 10% chance a whirlwind of blades spins around you (weapon element) · About 20% more damage on packs with it on every skill",
+   "On cast, 10% chance a whirlwind of blades spins around you (weapon element) · About 30% more damage on packs with it on every skill"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": 0.1,
+  "share": [
+   0.12,
+   0.2,
+   0.3
+  ],
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": 0.5,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "splord",
+  "nTh": "รูนเจ้าแห่งอสนี",
+  "nEn": "Lord of Thunder Spell Rune",
+  "kind": "spell",
+  "on": "attack",
+  "el": "wind",
+  "tTh": [
+   "ร่ายแล้ว 10% ฟ้าผ่าหลายลูกรอบเป้า · ตีฝูงแรงขึ้นราว 12% เมื่อใส่ทุกสกิล",
+   "ร่ายแล้ว 10% ฟ้าผ่าหลายลูกรอบเป้า · ตีฝูงแรงขึ้นราว 20% เมื่อใส่ทุกสกิล",
+   "ร่ายแล้ว 10% ฟ้าผ่าหลายลูกรอบเป้า · ตีฝูงแรงขึ้นราว 30% เมื่อใส่ทุกสกิล"
+  ],
+  "tEn": [
+   "On cast, 10% chance many lightning bolts strike around the target · About 12% more damage on packs with it on every skill",
+   "On cast, 10% chance many lightning bolts strike around the target · About 20% more damage on packs with it on every skill",
+   "On cast, 10% chance many lightning bolts strike around the target · About 30% more damage on packs with it on every skill"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": 0.1,
+  "share": [
+   0.12,
+   0.2,
+   0.3
+  ],
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": 0.5,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "spshadow",
+  "nTh": "รูนอุกกาบาตเงา",
+  "nEn": "Shadow Meteor Spell Rune",
+  "kind": "spell",
+  "on": "attack",
+  "el": "shadow",
+  "tTh": [
+   "ร่ายแล้ว 10% อุกกาบาตเงาตกรอบตัว · ตีฝูงแรงขึ้นราว 12% เมื่อใส่ทุกสกิล",
+   "ร่ายแล้ว 10% อุกกาบาตเงาตกรอบตัว · ตีฝูงแรงขึ้นราว 20% เมื่อใส่ทุกสกิล",
+   "ร่ายแล้ว 10% อุกกาบาตเงาตกรอบตัว · ตีฝูงแรงขึ้นราว 30% เมื่อใส่ทุกสกิล"
+  ],
+  "tEn": [
+   "On cast, 10% chance shadow meteors fall around you · About 12% more damage on packs with it on every skill",
+   "On cast, 10% chance shadow meteors fall around you · About 20% more damage on packs with it on every skill",
+   "On cast, 10% chance shadow meteors fall around you · About 30% more damage on packs with it on every skill"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": 0.1,
+  "share": [
+   0.12,
+   0.2,
+   0.3
+  ],
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": 0.5,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "grenade",
+  "nTh": "รูนระเบิดมือ",
+  "nEn": "Grenade Rune",
+  "kind": "gun",
+  "on": "attack",
+  "el": "fire",
+  "tTh": [
+   "ยิงแล้ว 30% ปาระเบิดมือใส่เป้า ระเบิดเป็นวง ติดไฟ · ตีฝูงแรงขึ้นราว 14% เมื่อใส่ทุกสกิลปืน · ใช้ได้เฉพาะสายปืน ถือปืนทุกแบบ",
+   "ยิงแล้ว 30% ปาระเบิดมือใส่เป้า ระเบิดเป็นวง ติดไฟ · ตีฝูงแรงขึ้นราว 22% เมื่อใส่ทุกสกิลปืน · ใช้ได้เฉพาะสายปืน ถือปืนทุกแบบ",
+   "ยิงแล้ว 30% ปาระเบิดมือใส่เป้า ระเบิดเป็นวง ติดไฟ · ตีฝูงแรงขึ้นราว 34% เมื่อใส่ทุกสกิลปืน · ใช้ได้เฉพาะสายปืน ถือปืนทุกแบบ"
+  ],
+  "tEn": [
+   "On a shot, 30% chance to lob a grenade at the target: a fire blast that burns · About 14% more group damage on every gun skill · Gunslingers only, any gun",
+   "On a shot, 30% chance to lob a grenade at the target: a fire blast that burns · About 22% more group damage on every gun skill · Gunslingers only, any gun",
+   "On a shot, 30% chance to lob a grenade at the target: a fire blast that burns · About 34% more group damage on every gun skill · Gunslingers only, any gun"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": 0.3,
+  "share": [
+   0.14,
+   0.22,
+   0.34
+  ],
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": 0.5,
+  "gun": "all",
+  "guard": null
+ },
+ {
+  "k": "ricochet",
+  "nTh": "รูนกระสุนชิ่ง",
+  "nEn": "Ricochet Rune",
+  "kind": "gun",
+  "on": "attack",
+  "el": "neutral",
+  "tTh": [
+   "ยิงแล้ว 40% กระสุนชิ่งไปตัวข้างๆ · ตีฝูงแรงขึ้นราว 13% เมื่อใส่ทุกสกิลปืน · ใช้ได้เฉพาะสายปืน ถือปืนทุกแบบ",
+   "ยิงแล้ว 40% กระสุนชิ่งไปตัวข้างๆ · ตีฝูงแรงขึ้นราว 21% เมื่อใส่ทุกสกิลปืน · ใช้ได้เฉพาะสายปืน ถือปืนทุกแบบ",
+   "ยิงแล้ว 40% กระสุนชิ่งไปตัวข้างๆ · ตีฝูงแรงขึ้นราว 32% เมื่อใส่ทุกสกิลปืน · ใช้ได้เฉพาะสายปืน ถือปืนทุกแบบ"
+  ],
+  "tEn": [
+   "On a shot, 40% chance the bullet ricochets to nearby monsters · About 13% more group damage on every gun skill · Gunslingers only, any gun",
+   "On a shot, 40% chance the bullet ricochets to nearby monsters · About 21% more group damage on every gun skill · Gunslingers only, any gun",
+   "On a shot, 40% chance the bullet ricochets to nearby monsters · About 32% more group damage on every gun skill · Gunslingers only, any gun"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": 0.4,
+  "share": [
+   0.13,
+   0.21,
+   0.32
+  ],
+  "jumps": [
+   2,
+   3,
+   4
+  ],
+  "max": null,
+  "dur": null,
+  "alone": 0.3,
+  "gun": "all",
+  "guard": null
+ },
+ {
+  "k": "hollow",
+  "nTh": "รูนหัวกระสุนระเบิด",
+  "nEn": "Hollow Point Rune",
+  "kind": "gun",
+  "on": "attack",
+  "el": "fire",
+  "tTh": [
+   "ยิงทุกครั้ง นัดแรกที่โดนแตกเป็นวงเล็ก · ตีฝูงแรงขึ้นราว 10% เมื่อใส่ทุกสกิลปืน · ใช้ได้เฉพาะสายปืน ถือปืนพก",
+   "ยิงทุกครั้ง นัดแรกที่โดนแตกเป็นวงเล็ก · ตีฝูงแรงขึ้นราว 16% เมื่อใส่ทุกสกิลปืน · ใช้ได้เฉพาะสายปืน ถือปืนพก",
+   "ยิงทุกครั้ง นัดแรกที่โดนแตกเป็นวงเล็ก · ตีฝูงแรงขึ้นราว 25% เมื่อใส่ทุกสกิลปืน · ใช้ได้เฉพาะสายปืน ถือปืนพก"
+  ],
+  "tEn": [
+   "Every shot's first hit bursts in a small ring · About 10% more group damage on every gun skill · Gunslingers only, with pistols",
+   "Every shot's first hit bursts in a small ring · About 16% more group damage on every gun skill · Gunslingers only, with pistols",
+   "Every shot's first hit bursts in a small ring · About 25% more group damage on every gun skill · Gunslingers only, with pistols"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": 1,
+  "share": [
+   0.1,
+   0.16,
+   0.25
+  ],
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": 0.4,
+  "gun": "pistol",
+  "guard": null
+ },
+ {
+  "k": "duel",
+  "nTh": "รูนดวลปืน",
+  "nEn": "Duel Rune",
+  "kind": "gun",
+  "on": "attack",
+  "el": "neutral",
+  "tTh": [
+   "ยิงเป้าเดิมติดกัน 6 ครั้ง นัดที่ 6 เป็นนัดตัดสิน · ตีเป้าเดียวแรงขึ้นราว 9% เมื่อใส่ทุกสกิลปืน · ใช้ได้เฉพาะสายปืน ถือปืนพก",
+   "ยิงเป้าเดิมติดกัน 6 ครั้ง นัดที่ 6 เป็นนัดตัดสิน · ตีเป้าเดียวแรงขึ้นราว 14% เมื่อใส่ทุกสกิลปืน · ใช้ได้เฉพาะสายปืน ถือปืนพก",
+   "ยิงเป้าเดิมติดกัน 6 ครั้ง นัดที่ 6 เป็นนัดตัดสิน · ตีเป้าเดียวแรงขึ้นราว 22% เมื่อใส่ทุกสกิลปืน · ใช้ได้เฉพาะสายปืน ถือปืนพก"
+  ],
+  "tEn": [
+   "Six shots in a row on one target: the sixth is a decisive shot · About 9% more single-target damage on every gun skill · Gunslingers only, with pistols",
+   "Six shots in a row on one target: the sixth is a decisive shot · About 14% more single-target damage on every gun skill · Gunslingers only, with pistols",
+   "Six shots in a row on one target: the sixth is a decisive shot · About 22% more single-target damage on every gun skill · Gunslingers only, with pistols"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": [
+   0.09,
+   0.14,
+   0.22
+  ],
+  "jumps": null,
+  "max": 6,
+  "dur": null,
+  "alone": null,
+  "gun": "pistol",
+  "guard": null
+ },
+ {
+  "k": "dragon",
+  "nTh": "รูนลูกปรายเพลิง",
+  "nEn": "Dragon's Breath Rune",
+  "kind": "gun",
+  "on": "attack",
+  "el": "fire",
+  "tTh": [
+   "ยิงทุกครั้ง ไฟพ่นหน้าปืนเป็นกรวย ติดไฟ · ตีฝูงแรงขึ้นราว 16% เมื่อใส่ทุกสกิลปืน · ใช้ได้เฉพาะสายปืน ถือลูกซอง",
+   "ยิงทุกครั้ง ไฟพ่นหน้าปืนเป็นกรวย ติดไฟ · ตีฝูงแรงขึ้นราว 26% เมื่อใส่ทุกสกิลปืน · ใช้ได้เฉพาะสายปืน ถือลูกซอง",
+   "ยิงทุกครั้ง ไฟพ่นหน้าปืนเป็นกรวย ติดไฟ · ตีฝูงแรงขึ้นราว 40% เมื่อใส่ทุกสกิลปืน · ใช้ได้เฉพาะสายปืน ถือลูกซอง"
+  ],
+  "tEn": [
+   "Every shot breathes a cone of fire from the muzzle that burns · About 16% more group damage on every gun skill · Gunslingers only, with a shotgun",
+   "Every shot breathes a cone of fire from the muzzle that burns · About 26% more group damage on every gun skill · Gunslingers only, with a shotgun",
+   "Every shot breathes a cone of fire from the muzzle that burns · About 40% more group damage on every gun skill · Gunslingers only, with a shotgun"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": 1,
+  "share": [
+   0.16,
+   0.26,
+   0.4
+  ],
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": 0.5,
+  "gun": "shotgun",
+  "guard": null
+ },
+ {
+  "k": "barrel",
+  "nTh": "รูนสองลำกล้อง",
+  "nEn": "Double Barrel Rune",
+  "kind": "gun",
+  "on": "attack",
+  "el": "neutral",
+  "tTh": [
+   "ยิงแล้ว 35% ลำกล้องที่สองยิงตามใส่เป้า · ตีเป้าเดียวแรงขึ้นราว 12% เมื่อใส่ทุกสกิลปืน · ใช้ได้เฉพาะสายปืน ถือลูกซอง",
+   "ยิงแล้ว 35% ลำกล้องที่สองยิงตามใส่เป้า · ตีเป้าเดียวแรงขึ้นราว 20% เมื่อใส่ทุกสกิลปืน · ใช้ได้เฉพาะสายปืน ถือลูกซอง",
+   "ยิงแล้ว 35% ลำกล้องที่สองยิงตามใส่เป้า · ตีเป้าเดียวแรงขึ้นราว 30% เมื่อใส่ทุกสกิลปืน · ใช้ได้เฉพาะสายปืน ถือลูกซอง"
+  ],
+  "tEn": [
+   "On a shot, 35% chance the second barrel fires at the target · About 12% more single-target damage on every gun skill · Gunslingers only, with a shotgun",
+   "On a shot, 35% chance the second barrel fires at the target · About 20% more single-target damage on every gun skill · Gunslingers only, with a shotgun",
+   "On a shot, 35% chance the second barrel fires at the target · About 30% more single-target damage on every gun skill · Gunslingers only, with a shotgun"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": 0.35,
+  "share": [
+   0.12,
+   0.2,
+   0.3
+  ],
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": "shotgun",
+  "guard": null
+ },
+ {
+  "k": "recoil",
+  "nTh": "รูนแรงถีบ",
+  "nEn": "Recoil Rune",
+  "kind": "gun",
+  "on": "attack",
+  "el": "neutral",
+  "tTh": [
+   "ยิงโดนมอนในระยะ 160 มอนถอยหลัง เรารับดาเมจลดลง 8% นาน 2 วิ · ใช้ได้เฉพาะสายปืน ถือลูกซอง",
+   "ยิงโดนมอนในระยะ 160 มอนถอยหลัง เรารับดาเมจลดลง 12% นาน 2 วิ · ใช้ได้เฉพาะสายปืน ถือลูกซอง",
+   "ยิงโดนมอนในระยะ 160 มอนถอยหลัง เรารับดาเมจลดลง 16% นาน 2 วิ · ใช้ได้เฉพาะสายปืน ถือลูกซอง"
+  ],
+  "tEn": [
+   "A hit on a monster within 160 pushes it back and you take 8% less damage for 2 s · Gunslingers only, with a shotgun",
+   "A hit on a monster within 160 pushes it back and you take 12% less damage for 2 s · Gunslingers only, with a shotgun",
+   "A hit on a monster within 160 pushes it back and you take 16% less damage for 2 s · Gunslingers only, with a shotgun"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": 2,
+  "alone": null,
+  "gun": "shotgun",
+  "guard": [
+   0.08,
+   0.12,
+   0.16
+  ]
+ },
+ {
+  "k": "apierce",
+  "nTh": "รูนเจาะเกราะ",
+  "nEn": "Armor Pierce Rune",
+  "kind": "pierce",
+  "on": "attack",
+  "el": "",
+  "tTh": [
+   "เจาะเกราะ 15% (สกิลกาย) · นับในเพดานโบนัส +50% ต่อฮิต",
+   "เจาะเกราะ 25% (สกิลกาย) · นับในเพดานโบนัส +50% ต่อฮิต",
+   "เจาะเกราะ 35% (สกิลกาย) · นับในเพดานโบนัส +50% ต่อฮิต"
+  ],
+  "tEn": [
+   "Armor Pierce 15% (physical skills) · counts in the +50% bonus cap a hit",
+   "Armor Pierce 25% (physical skills) · counts in the +50% bonus cap a hit",
+   "Armor Pierce 35% (physical skills) · counts in the +50% bonus cap a hit"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ },
+ {
+  "k": "wpierce",
+  "nTh": "รูนเจาะเวท",
+  "nEn": "Ward Pierce Rune",
+  "kind": "pierce",
+  "on": "attack",
+  "el": "",
+  "tTh": [
+   "เจาะเวท 15% (สกิลเวท) · นับในเพดานโบนัส +50% ต่อฮิต",
+   "เจาะเวท 25% (สกิลเวท) · นับในเพดานโบนัส +50% ต่อฮิต",
+   "เจาะเวท 35% (สกิลเวท) · นับในเพดานโบนัส +50% ต่อฮิต"
+  ],
+  "tEn": [
+   "Ward Pierce 15% (magic skills) · counts in the +50% bonus cap a hit",
+   "Ward Pierce 25% (magic skills) · counts in the +50% bonus cap a hit",
+   "Ward Pierce 35% (magic skills) · counts in the +50% bonus cap a hit"
+  ],
+  "price": [
+   19,
+   68,
+   225
+  ],
+  "p": null,
+  "share": null,
+  "jumps": null,
+  "max": null,
+  "dur": null,
+  "alone": null,
+  "gun": null,
+  "guard": null
+ }
+]

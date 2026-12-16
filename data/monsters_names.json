@@ -1,0 +1,2154 @@
+{
+ "slime_green": {
+  "en": "Leaf Slime",
+  "th": "สไลม์ใบไม้"
+ },
+ "slime_blue": {
+  "en": "Clearwater Slime",
+  "th": "สไลม์น้ำใส"
+ },
+ "slime_stone": {
+  "en": "Mossy Rock Slime",
+  "th": "สไลม์หินตะไคร่"
+ },
+ "slime_honey": {
+  "en": "Honey Slime",
+  "th": "สไลม์น้ำผึ้ง"
+ },
+ "slime_glow": {
+  "en": "Glow Slime",
+  "th": "สไลม์เรืองแสง"
+ },
+ "slime_lava": {
+  "en": "Lava Slime",
+  "th": "สไลม์ลาวา"
+ },
+ "bat": {
+  "en": "Nightfall Bat",
+  "th": "ค้างคาวรัตติกาล"
+ },
+ "bee": {
+  "en": "Giant Bee",
+  "th": "ผึ้งยักษ์"
+ },
+ "moth": {
+  "en": "Glowing Night Moth",
+  "th": "ผีเสื้อราตรีเรืองแสง"
+ },
+ "boar": {
+  "en": "Stubtusk Boar",
+  "th": "หมูป่าเขี้ยวตัน"
+ },
+ "wolf": {
+  "en": "Moonshadow Wolf",
+  "th": "หมาป่าเงาจันทร์"
+ },
+ "scorpion": {
+  "en": "Red Scorpion",
+  "th": "แมงป่องแดง"
+ },
+ "skeleton": {
+  "en": "Skeleton Soldier",
+  "th": "โครงกระดูกทหาร"
+ },
+ "scarecrow": {
+  "en": "Haunted Scarecrow",
+  "th": "หุ่นไล่กาผีสิง"
+ },
+ "stump": {
+  "en": "Ghost Stump",
+  "th": "ตอไม้ผี"
+ },
+ "golem": {
+  "en": "Red Rock Golem",
+  "th": "โกเลมหินแดง"
+ },
+ "pumpkin": {
+  "en": "Mischief Pumpkin",
+  "th": "ฟักทองจอมซน"
+ },
+ "carrot": {
+  "en": "Dashing Carrot",
+  "th": "แครอทจอมพุ่ง"
+ },
+ "crow": {
+  "en": "Corn Thief Crow",
+  "th": "อีกาขโมยข้าวโพด"
+ },
+ "frog": {
+  "en": "Clearmarsh Frog",
+  "th": "กบบึงใส"
+ },
+ "crab": {
+  "en": "Bigclaw Brook Crab",
+  "th": "ปูก้ามโตลำธาร"
+ },
+ "dragonfly": {
+  "en": "Sapphire Dragonfly",
+  "th": "แมลงปอไพลิน"
+ },
+ "turtle": {
+  "en": "Grumpy Moss Turtle",
+  "th": "เต่าตะไคร่ขี้โมโห"
+ },
+ "zombie": {
+  "en": "Farmer Zombie",
+  "th": "ซอมบี้ชาวนา"
+ },
+ "ghost": {
+  "en": "Wisp Ghost",
+  "th": "ผีดวงไฟ"
+ },
+ "tombstone": {
+  "en": "Haunted Gravestone",
+  "th": "ป้ายหลุมศพผีสิง"
+ },
+ "ember_fox": {
+  "en": "Red Ember Fox",
+  "th": "จิ้งจอกถ่านแดง"
+ },
+ "char_stump": {
+  "en": "Smoldering Stump",
+  "th": "ตอไม้ถ่านคุ"
+ },
+ "ash_wisp": {
+  "en": "Cinder Sprite",
+  "th": "ภูตเถ้าถ่าน"
+ },
+ "storm_eagle": {
+  "en": "Storm Eagle",
+  "th": "อินทรีพายุ"
+ },
+ "cloud_ram": {
+  "en": "Curlhorn Cloud Sheep",
+  "th": "แกะเมฆเขาม้วน"
+ },
+ "gust_sprite": {
+  "en": "Whirlwind Sprite",
+  "th": "ภูตลมหมุน"
+ },
+ "poison_toad": {
+  "en": "Poison Toad",
+  "th": "คางคกพิษ"
+ },
+ "swamp_snake": {
+  "en": "Bogvenom Snake",
+  "th": "งูหนองพิษ"
+ },
+ "maneater": {
+  "en": "Man-Eating Flower",
+  "th": "ดอกไม้กินคน"
+ },
+ "salamander": {
+  "en": "Salamander",
+  "th": "ซาลาแมนเดอร์"
+ },
+ "magma_golem": {
+  "en": "Lava Golem",
+  "th": "โกเลมลาวา"
+ },
+ "fire_bat": {
+  "en": "Flame Bat",
+  "th": "ค้างคาวเปลวไฟ"
+ },
+ "kappa": {
+  "en": "Mistbog Kappa",
+  "th": "กัปปะหนองหมอก"
+ },
+ "mist_wraith": {
+  "en": "Shadowmist Sprite",
+  "th": "ภูตหมอกเงา"
+ },
+ "shadow_heron": {
+  "en": "Shadow Heron",
+  "th": "นกกระสาเงา"
+ },
+ "raptor": {
+  "en": "Leaf Raptor",
+  "th": "แร็พเตอร์ใบไม้"
+ },
+ "elder_treant": {
+  "en": "Ancient Giant Tree",
+  "th": "ต้นไม้ยักษ์โบราณ"
+ },
+ "rhino_beetle": {
+  "en": "Giant Rhino Beetle",
+  "th": "ด้วงแรดยักษ์"
+ },
+ "cave_spider": {
+  "en": "Cave Spider",
+  "th": "แมงมุมถ้ำ"
+ },
+ "worker_ant": {
+  "en": "Worker Ant",
+  "th": "มดงาน"
+ },
+ "soldier_ant": {
+  "en": "Soldier Ant",
+  "th": "มดทหาร"
+ },
+ "flying_ant": {
+  "en": "Flying Ant",
+  "th": "มดบิน"
+ },
+ "bone_knight": {
+  "en": "Bone Knight",
+  "th": "อัศวินกระดูก"
+ },
+ "candle_wisp": {
+  "en": "Candle Spirit",
+  "th": "วิญญาณเทียน"
+ },
+ "lava_worm": {
+  "en": "Lava Worm",
+  "th": "หนอนลาวา"
+ },
+ "fire_imp": {
+  "en": "Flame Imp",
+  "th": "อิมป์เปลวไฟ"
+ },
+ "caravan_bandit": {
+  "en": "Caravan Robber",
+  "th": "โจรปล้นคาราวาน"
+ },
+ "hollow_horse": {
+  "en": "Hollow Horse",
+  "th": "ม้ากลวง"
+ },
+ "giant_crow": {
+  "en": "Giant Crow",
+  "th": "อีกายักษ์"
+ },
+ "toll_guard": {
+  "en": "Salt Checkpoint Guard",
+  "th": "ยามด่านเกลือ"
+ },
+ "hound": {
+  "en": "Hunting Hound",
+  "th": "สุนัขล่า"
+ },
+ "snow_wolf": {
+  "en": "Snow Wolf",
+  "th": "หมาป่าหิมะ"
+ },
+ "ice_goat": {
+  "en": "Mountain Goat",
+  "th": "แพะภูเขา"
+ },
+ "storm_spirit": {
+  "en": "Blizzard Sprite",
+  "th": "ภูตพายุหิมะ"
+ },
+ "stone_owl": {
+  "en": "Stone Owl",
+  "th": "นกฮูกหิน"
+ },
+ "hollow_stargazer": {
+  "en": "Hollow Astronomer's Aide",
+  "th": "ผู้ช่วยนักดาราศาสตร์กลวง"
+ },
+ "hollow_villager": {
+  "en": "Hollow Villager",
+  "th": "ชาวบ้านกลวง"
+ },
+ "shadow_crow": {
+  "en": "Shadow Crow",
+  "th": "อีกาเงา"
+ },
+ "hollow_guard": {
+  "en": "Hollow Guard",
+  "th": "ยามกลวง"
+ },
+ "city_hound": {
+  "en": "Capital Stray",
+  "th": "หมาจรเมืองหลวง"
+ },
+ "hollow_carthorse": {
+  "en": "Hollow Cart Horse",
+  "th": "ม้าลากเกวียนกลวง"
+ },
+ "candle_minion": {
+  "en": "Candle's Henchman",
+  "th": "ลูกน้องแคนเดิล"
+ },
+ "canal_rat": {
+  "en": "Canal Rat",
+  "th": "หนูคลอง"
+ },
+ "light_filler": {
+  "en": "Light Filler",
+  "th": "คนกรอกแสง"
+ },
+ "flying_book": {
+  "en": "Flying Book",
+  "th": "หนังสือบิน"
+ },
+ "hollow_lamplighter": {
+  "en": "Hollow Lightkeeper",
+  "th": "ผู้จุดตะเกียงกลวง"
+ },
+ "paper_blade": {
+  "en": "Paper Blade",
+  "th": "ใบมีดกระดาษ"
+ },
+ "mist_citizen": {
+  "en": "Mist Townsfolk",
+  "th": "ชาวเมืองหมอก"
+ },
+ "lightless_deer": {
+  "en": "Lightless Deer",
+  "th": "กวางไร้แสง"
+ },
+ "faceless_puppet": {
+  "en": "Faceless Puppet",
+  "th": "หุ่นไร้หน้า"
+ },
+ "wooden_hand": {
+  "en": "Giant Puppet Hand",
+  "th": "มือหุ่นยักษ์"
+ },
+ "thread_binder": {
+  "en": "Thread Wrapper",
+  "th": "ด้ายพันคน"
+ },
+ "cardinal_puppet": {
+  "en": "Cardinal's Puppet",
+  "th": "หุ่นของคาร์ดินัล"
+ },
+ "temple_soldier": {
+  "en": "Temple Soldier",
+  "th": "ทหารวิหาร"
+ },
+ "bell_puppet": {
+  "en": "Bell Puppet",
+  "th": "หุ่นระฆัง"
+ },
+ "hollow_bellringer": {
+  "en": "Hollow Bell Ringer",
+  "th": "ผู้ตีระฆังกลวง"
+ },
+ "first_lamplighter": {
+  "en": "First Lightkeeper",
+  "th": "ผู้จุดตะเกียงรุ่นแรก"
+ },
+ "star_crystal": {
+  "en": "Living Star Crystal",
+  "th": "ผลึกดาวมีชีวิต"
+ },
+ "mushling": {
+  "en": "Sprite Shroom",
+  "th": "ลูกเห็ดพราย"
+ },
+ "field_mouse": {
+  "en": "Rice Thief Vole",
+  "th": "หนูนาขโมยข้าว"
+ },
+ "sunflower_bee": {
+  "en": "Sunflower Bee",
+  "th": "ผึ้งทานตะวัน"
+ },
+ "bucket_scarecrow": {
+  "en": "Lid-Shield Scarecrow",
+  "th": "หุ่นไล่กาถือฝาถัง"
+ },
+ "angry_rooster": {
+  "en": "Moody Jungle Fowl",
+  "th": "ไก่ป่าเจ้าอารมณ์"
+ },
+ "potato_walker": {
+  "en": "Walking Potato",
+  "th": "มันฝรั่งเดินได้"
+ },
+ "seed_flower": {
+  "en": "Seed-Shooting Flower",
+  "th": "ดอกไม้ยิงเมล็ด"
+ },
+ "horn_rabbit": {
+  "en": "Unihorn Rabbit",
+  "th": "กระต่ายเขาเดียว"
+ },
+ "firefly_healer": {
+  "en": "Healer Firefly",
+  "th": "หิ่งห้อยหมอยา"
+ },
+ "sleep_moth": {
+  "en": "Sleep-Dust Moth",
+  "th": "ผีเสื้อผงหลับ"
+ },
+ "hedgehog": {
+  "en": "Splitting Hedgehog",
+  "th": "เม่นแตกตัว"
+ },
+ "spit_frog": {
+  "en": "Spitwater Frog",
+  "th": "กบพ่นน้ำ"
+ },
+ "split_shroom": {
+  "en": "Splitting Water Shroom",
+  "th": "เห็ดน้ำแตกตัว"
+ },
+ "otter": {
+  "en": "Hunter Otter",
+  "th": "นากนักล่า"
+ },
+ "kingfisher": {
+  "en": "Diving Kingfisher",
+  "th": "นกกระเต็นดำน้ำ"
+ },
+ "leap_trout": {
+  "en": "Leaping Trout",
+  "th": "ปลาเทราต์กระโดด"
+ },
+ "shield_crab": {
+  "en": "Big Shield Rock Crab",
+  "th": "ปูหินโล่ใหญ่"
+ },
+ "mud_eel": {
+  "en": "Mud Eel",
+  "th": "ปลาไหลมุดโคลน"
+ },
+ "dragonfly_lead": {
+  "en": "Dragonfly Leader",
+  "th": "แมลงปอจ่าฝูง"
+ },
+ "mist_sprite": {
+  "en": "Mist Water Sprite",
+  "th": "ภูตละอองน้ำ"
+ },
+ "water_newt": {
+  "en": "Water Salamander",
+  "th": "ซาลาแมนเดอร์น้ำ"
+ },
+ "grave_digger": {
+  "en": "Gravedigger Ghost",
+  "th": "ผีขุดหลุม"
+ },
+ "bone_archer": {
+  "en": "Skeleton Archer",
+  "th": "โครงกระดูกพลธนู"
+ },
+ "candle_witch": {
+  "en": "Candlewax Witch",
+  "th": "แม่มดเทียนไข"
+ },
+ "coffin_bomb": {
+  "en": "Exploding Coffin",
+  "th": "โลงผีระเบิด"
+ },
+ "grave_crow": {
+  "en": "Graveyard Crow",
+  "th": "อีกาสุสาน"
+ },
+ "puff_shroom": {
+  "en": "Puffball Shroom",
+  "th": "เห็ดพองลม"
+ },
+ "shroom_beetle": {
+  "en": "Shroom-Carrier Beetle",
+  "th": "ด้วงแบกเห็ด"
+ },
+ "shroom_wolf": {
+  "en": "Shroom Wolf Leader",
+  "th": "หมาป่าเห็ดจ่าฝูง"
+ },
+ "doctor_shroom": {
+  "en": "Doctor Shroom",
+  "th": "เห็ดหมอ"
+ },
+ "glow_spider": {
+  "en": "Glowweb Spider",
+  "th": "แมงมุมใยเรือง"
+ },
+ "blade_sprite": {
+  "en": "Bladewind Sprite",
+  "th": "ภูตลมใบมีด"
+ },
+ "storm_sparrow": {
+  "en": "Storm Sparrow",
+  "th": "นกกระจอกพายุ"
+ },
+ "cloud_ram_lead": {
+  "en": "Cloud Sheep Leader",
+  "th": "แกะเมฆจ่าฝูง"
+ },
+ "float_rock": {
+  "en": "Splitting Floating Rock",
+  "th": "ก้อนหินลอยแตกตัว"
+ },
+ "cliff_goat": {
+  "en": "Cliff Goat",
+  "th": "แพะผาหน้าผา"
+ },
+ "bloat_toad": {
+  "en": "Bloated Poison Toad",
+  "th": "คางคกพองพิษ"
+ },
+ "split_slug": {
+  "en": "Splitting Poison Slug",
+  "th": "ทากพิษแตกตัว"
+ },
+ "mother_bloom": {
+  "en": "Venom Mother Bloom",
+  "th": "ดอกแม่พิษ"
+ },
+ "mosquito": {
+  "en": "Giant Mosquito",
+  "th": "ยุงยักษ์"
+ },
+ "swamp_croc": {
+  "en": "Bog Venom Crocodile",
+  "th": "จระเข้หนองพิษ"
+ },
+ "crystal_mole": {
+  "en": "Crystal-Digging Mole",
+  "th": "ตุ่นขุดผลึก"
+ },
+ "crystal_golem": {
+  "en": "Splitting Crystal Golem",
+  "th": "โกเลมผลึกแตกตัว"
+ },
+ "ghost_miner": {
+  "en": "Ghost Miner",
+  "th": "คนงานเหมืองผี"
+ },
+ "crystal_bat": {
+  "en": "Crystal Bat",
+  "th": "ค้างคาวผลึก"
+ },
+ "haunted_cart": {
+  "en": "Haunted Ore Cart",
+  "th": "รถเข็นแร่ผีสิง"
+ },
+ "spit_scorpion": {
+  "en": "Venom-Shot Scorpion",
+  "th": "แมงป่องยิงพิษ"
+ },
+ "sand_lizard": {
+  "en": "Sand Lizard Leader",
+  "th": "กิ้งก่าทรายจ่าฝูง"
+ },
+ "stone_vulture": {
+  "en": "Stone Vulture",
+  "th": "นกแร้งหิน"
+ },
+ "sand_giant": {
+  "en": "Sandstone Giant",
+  "th": "ยักษ์หินทราย"
+ },
+ "dust_devil": {
+  "en": "Sandstorm Ghost",
+  "th": "ผีพายุทราย"
+ },
+ "pterosaur": {
+  "en": "Pterosaur",
+  "th": "เทอโรซอร์"
+ },
+ "ankylo": {
+  "en": "Hammertail Ankylosaur",
+  "th": "แองคิโลซอร์หางค้อน"
+ },
+ "tiny_dino": {
+  "en": "Tiny Dino Leader",
+  "th": "ไดโนจิ๋วจ่าฝูง"
+ },
+ "hatchling": {
+  "en": "Wildwood Dragonling",
+  "th": "ลูกมังกรไพร"
+ },
+ "plesio": {
+  "en": "Plesiosaur",
+  "th": "พลีซิโอซอร์"
+ },
+ "mother_bat": {
+  "en": "Mother Roost Bat",
+  "th": "ค้างคาวแม่รัง"
+ },
+ "echo_bat": {
+  "en": "Sonar Bat",
+  "th": "ค้างคาวคลื่นเสียง"
+ },
+ "bomb_ant": {
+  "en": "Bomb Ant",
+  "th": "มดระเบิด"
+ },
+ "nurse_ant": {
+  "en": "Nurse Ant",
+  "th": "มดพยาบาล"
+ },
+ "dig_ant": {
+  "en": "Tunnel Ant",
+  "th": "มดขุดอุโมงค์"
+ },
+ "tomb_knight": {
+  "en": "Gravestone Shield Knight",
+  "th": "อัศวินโล่หลุมศพ"
+ },
+ "bone_pile": {
+  "en": "Splitting Bone Pile",
+  "th": "กองกระดูกแตกตัว"
+ },
+ "bone_shaman": {
+  "en": "Bone Shaman",
+  "th": "หมอผีกระดูก"
+ },
+ "walking_scope": {
+  "en": "Walking Telescope",
+  "th": "กล้องดูดาวเดินได้"
+ },
+ "owlet_lead": {
+  "en": "Owlet Leader",
+  "th": "ลูกนกฮูกจ่าฝูง"
+ },
+ "root_worm": {
+  "en": "Burrowing Root Worm",
+  "th": "หนอนรากมุดดิน"
+ },
+ "poison_spore": {
+  "en": "Floating Poison Spore",
+  "th": "สปอร์พิษลอย"
+ },
+ "bloom_sprout": {
+  "en": "Venom Mother Larva",
+  "th": "ตัวอ่อนต้นแม่พิษ"
+ },
+ "poison_ladybug": {
+  "en": "Poison Ladybug",
+  "th": "เต่าทองพิษ"
+ },
+ "lava_imp": {
+  "en": "Lava-Spitting Imp",
+  "th": "อิมป์พ่นลาวา"
+ },
+ "magma_blob": {
+  "en": "Splitting Magma Blob",
+  "th": "ก้อนแมกมาแตกตัว"
+ },
+ "ink_drop": {
+  "en": "Splitting Ink Drop",
+  "th": "หยดหมึกแตกตัว"
+ },
+ "cabinet_guard": {
+  "en": "Shield Filing Cabinet",
+  "th": "ตู้เอกสารโล่"
+ },
+ "repair_puppet": {
+  "en": "Repairman Puppet",
+  "th": "หุ่นช่างซ่อม"
+ },
+ "spring_bomb": {
+  "en": "Exploding Spring Puppet",
+  "th": "หุ่นสปริงระเบิด"
+ },
+ "bomb_bell": {
+  "en": "Exploding Mini Bell",
+  "th": "ระฆังจิ๋วระเบิด"
+ },
+ "bell_lead": {
+  "en": "Bell Puppet Leader",
+  "th": "หุ่นระฆังจ่าฝูง"
+ },
+ "glass_warden": {
+  "en": "Glass Floor Warden",
+  "th": "ผู้เฝ้าพื้นแก้ว"
+ },
+ "tiny_meteor": {
+  "en": "Mini Meteor",
+  "th": "ดาวตกจิ๋ว"
+ },
+ "crow_red": {
+  "en": "Corn Thief Crow · Red Fur Form",
+  "th": "อีกาขโมยข้าวโพด · ร่างขนแดง"
+ },
+ "boar_silver": {
+  "en": "Stubtusk Boar · Silver Horn Form",
+  "th": "หมูป่าเขี้ยวตัน · ร่างเขาเงิน"
+ },
+ "turtle_jade": {
+  "en": "Grumpy Moss Turtle · Green Stone Form",
+  "th": "เต่าตะไคร่ขี้โมโห · ร่างหินเขียว"
+ },
+ "dragonfly_rainbow": {
+  "en": "Sapphire Dragonfly · Rainbow Form",
+  "th": "แมลงปอไพลิน · ร่างสายรุ้ง"
+ },
+ "zombie_mold": {
+  "en": "Farmer Zombie · Green Mold Form",
+  "th": "ซอมบี้ชาวนา · ร่างราเขียว"
+ },
+ "ghost_violet": {
+  "en": "Wisp Ghost · Dusky Purple Form",
+  "th": "ผีดวงไฟ · ร่างม่วงหม่น"
+ },
+ "stump_shroom": {
+  "en": "Ghost Stump · Mushroom-Grown Form",
+  "th": "ตอไม้ผี · ร่างเห็ดขึ้น"
+ },
+ "wolf_frost": {
+  "en": "Moonshadow Wolf · Frost Form",
+  "th": "หมาป่าเงาจันทร์ · ร่างน้ำค้างแข็ง"
+ },
+ "eagle_bolt": {
+  "en": "Storm Eagle · Lightning Form",
+  "th": "อินทรีพายุ · ร่างฟ้าผ่า"
+ },
+ "snake_triple": {
+  "en": "Bogvenom Snake · Red Venom Form",
+  "th": "งูหนองพิษ · ร่างพิษแดง"
+ },
+ "golem_crystal": {
+  "en": "Red Rock Golem · Crystal Form",
+  "th": "โกเลมหินแดง · ร่างผลึก"
+ },
+ "scorpion_copper": {
+  "en": "Red Scorpion · Copper Form",
+  "th": "แมงป่องแดง · ร่างทองแดง"
+ },
+ "raptor_plume": {
+  "en": "Leaf Raptor · Feathered Form",
+  "th": "แร็พเตอร์ใบไม้ · ร่างขนนก"
+ },
+ "bat_crimson": {
+  "en": "Nightfall Bat · Bloodbird Red Form",
+  "th": "ค้างคาวรัตติกาล · ร่างแดงเลือดนก"
+ },
+ "ant_obsidian": {
+  "en": "Soldier Ant · Onyx Form",
+  "th": "มดทหาร · ร่างนิล"
+ },
+ "knight_rust": {
+  "en": "Bone Knight · Red Rust Form",
+  "th": "อัศวินกระดูก · ร่างสนิมแดง"
+ },
+ "owl_star": {
+  "en": "Stone Owl · Star Form",
+  "th": "นกฮูกหิน · ร่างดาว"
+ },
+ "imp_blue": {
+  "en": "Flame Imp · Electric Form",
+  "th": "อิมป์เปลวไฟ · ร่างไฟฟ้า"
+ },
+ "book_gold": {
+  "en": "Flying Book · Gold Cover Form",
+  "th": "หนังสือบิน · ร่างปกทอง"
+ },
+ "puppet_black": {
+  "en": "Faceless Puppet · Blackwood Form",
+  "th": "หุ่นไร้หน้า · ร่างไม้ดำ"
+ },
+ "bell_silver": {
+  "en": "Bell Puppet · Silver Form",
+  "th": "หุ่นระฆัง · ร่างเงิน"
+ },
+ "lamplighter_gold": {
+  "en": "First Lightkeeper · Gold Form",
+  "th": "ผู้จุดตะเกียงรุ่นแรก · ร่างทอง"
+ },
+ "myco_knight": {
+  "en": "Mold Knight",
+  "th": "อัศวินเห็ดรา"
+ },
+ "rootbound_hound": {
+  "en": "Root-Possessed Hound",
+  "th": "หมารากสิง"
+ },
+ "rootbound_hound_frost": {
+  "en": "Root-Possessed Hound · Dew Form",
+  "th": "หมารากสิง · ร่างน้ำค้าง"
+ },
+ "weather_rooster": {
+  "en": "Weathervane Rooster",
+  "th": "ไก่ใบพัดลม"
+ },
+ "cap_hermit": {
+  "en": "Mushroom Hermit Crab",
+  "th": "ปูเสฉวนหมวกเห็ด"
+ },
+ "cap_hermit_orange": {
+  "en": "Mushroom Hermit Crab · Orange Cap Form",
+  "th": "ปูเสฉวนหมวกเห็ด · ร่างหมวกส้ม"
+ },
+ "banner_wraith": {
+  "en": "Torn Banner Spirit",
+  "th": "วิญญาณธงขาด"
+ },
+ "crevasse_worm": {
+  "en": "Fissure Worm",
+  "th": "หนอนรอยแยก"
+ },
+ "crevasse_worm_azure": {
+  "en": "Fissure Worm · Deep Blue Ice Form",
+  "th": "หนอนรอยแยก · ร่างน้ำแข็งฟ้าเข้ม"
+ },
+ "lava_eel": {
+  "en": "Lava Eel",
+  "th": "ปลาไหลลาวา"
+ },
+ "lava_eel_azure": {
+  "en": "Lava Eel · Electric Form",
+  "th": "ปลาไหลลาวา · ร่างไฟฟ้า"
+ },
+ "ghost_sailor": {
+  "en": "Ghost Sailor",
+  "th": "กะลาสีผี"
+ },
+ "ghost_sailor_amber": {
+  "en": "Ghost Sailor · Amber Form",
+  "th": "กะลาสีผี · ร่างอำพัน"
+ },
+ "hour_knight": {
+  "en": "Clock Hand Knight",
+  "th": "อัศวินเข็มนาฬิกา"
+ },
+ "water_strider": {
+  "en": "Giant Water Strider",
+  "th": "จิงโจ้น้ำยักษ์"
+ },
+ "water_strider_gold": {
+  "en": "Giant Water Strider · Gold Stripe Form",
+  "th": "จิงโจ้น้ำยักษ์ · ร่างลายทอง"
+ },
+ "moor_pony": {
+  "en": "Windfield Pony",
+  "th": "ม้าแคระทุ่งลม"
+ },
+ "moor_pony_blue": {
+  "en": "Windfield Pony · Indigo Fur Form",
+  "th": "ม้าแคระทุ่งลม · ร่างขนคราม"
+ },
+ "cap_beetle": {
+  "en": "Mushroom Cap Beetle",
+  "th": "ด้วงหมวกเห็ด"
+ },
+ "frill_lizard": {
+  "en": "Venom-Spitting Frill Lizard",
+  "th": "กิ้งก่าแผงคอพ่นพิษ"
+ },
+ "coral_golem": {
+  "en": "Coral Golem",
+  "th": "โกเลมปะการัง"
+ },
+ "bone_crab": {
+  "en": "Horned Skull Crab",
+  "th": "ปูกะโหลกเขา"
+ },
+ "bone_crab_blue": {
+  "en": "Horned Skull Crab · Blue Claw Form",
+  "th": "ปูกะโหลกเขา · ร่างก้ามฟ้า"
+ },
+ "swamp_hog": {
+  "en": "Bog Venom Hog",
+  "th": "หมูหนองพิษ"
+ },
+ "swamp_hog_green": {
+  "en": "Bog Venom Hog · Green Fur Form",
+  "th": "หมูหนองพิษ · ร่างขนเขียว"
+ },
+ "salt_golem": {
+  "en": "Salt Block Golem",
+  "th": "โกเลมก้อนเกลือ"
+ },
+ "salt_golem_rose": {
+  "en": "Salt Block Golem · Pink Salt Form",
+  "th": "โกเลมก้อนเกลือ · ร่างเกลือชมพู"
+ },
+ "pine_bear": {
+  "en": "Snowpine Bear",
+  "th": "หมีสนหิมะ"
+ },
+ "hollow_plowman": {
+  "en": "Hollow Plowing Farmer",
+  "th": "ชาวนากลวงไถนา"
+ },
+ "hollow_plowman_rust": {
+  "en": "Hollow Plowing Farmer · Red Rust Form",
+  "th": "ชาวนากลวงไถนา · ร่างสนิมแดง"
+ },
+ "log_lurker": {
+  "en": "Ambush Log",
+  "th": "ท่อนซุงซุ่ม"
+ },
+ "log_lurker_blue": {
+  "en": "Ambush Log · Blue Moss Form",
+  "th": "ท่อนซุงซุ่ม · ร่างตะไคร่ฟ้า"
+ },
+ "sailback": {
+  "en": "Sailback Lizard",
+  "th": "กิ้งก่าหลังใบเรือ"
+ },
+ "sailback_blue": {
+  "en": "Sailback Lizard · Blue Sail Form",
+  "th": "กิ้งก่าหลังใบเรือ · ร่างใบเรือฟ้า"
+ },
+ "weeping_statue": {
+  "en": "Weeping Statue",
+  "th": "รูปปั้นร้องไห้"
+ },
+ "weeping_statue_jade": {
+  "en": "Weeping Statue · Cracked Jade Form",
+  "th": "รูปปั้นร้องไห้ · ร่างหยกร้าว"
+ },
+ "river_troll": {
+  "en": "Bridge Troll",
+  "th": "โทรลใต้สะพาน"
+ },
+ "milestone_golem": {
+  "en": "Walking Milestone",
+  "th": "หลักไมล์เดินได้"
+ },
+ "moat_turtle": {
+  "en": "Ironhead Moat Turtle",
+  "th": "เต่าคูเมืองหัวเหล็ก"
+ },
+ "moat_turtle_jade": {
+  "en": "Ironhead Moat Turtle · Jade Form",
+  "th": "เต่าคูเมืองหัวเหล็ก · ร่างหยก"
+ },
+ "cinder_brute": {
+  "en": "Cinder Giant",
+  "th": "ยักษ์เถ้าถ่าน"
+ },
+ "wax_golem": {
+  "en": "Honeycomb Golem",
+  "th": "โกเลมรวงผึ้ง"
+ },
+ "wax_golem_blue": {
+  "en": "Honeycomb Golem · Blue Wax Form",
+  "th": "โกเลมรวงผึ้ง · ร่างขี้ผึ้งฟ้า"
+ },
+ "amber_golem": {
+  "en": "Amber Golem",
+  "th": "โกเลมอำพัน"
+ },
+ "amber_golem_green": {
+  "en": "Amber Golem · Green Amber Form",
+  "th": "โกเลมอำพัน · ร่างอำพันเขียว"
+ },
+ "popcorn_pod": {
+  "en": "Popping Corncob",
+  "th": "ฝักข้าวโพดป๊อป"
+ },
+ "tent_crawler": {
+  "en": "Creeping Tent",
+  "th": "เต็นท์คืบคลาน"
+ },
+ "blast_imp": {
+  "en": "Exploding Earth Imp",
+  "th": "อิมป์ดินระเบิด"
+ },
+ "tar_blob": {
+  "en": "Splitting Tar Blob",
+  "th": "ก้อนน้ำมันดินแตกตัว"
+ },
+ "needle_urchin": {
+  "en": "Splitting Sea Urchin",
+  "th": "เม่นทะเลแตกตัว"
+ },
+ "needle_urchin_gold": {
+  "en": "Splitting Sea Urchin · Gold Form",
+  "th": "เม่นทะเลแตกตัว · ร่างทอง"
+ },
+ "melon_roller": {
+  "en": "Rolling Melon",
+  "th": "แตงโมกลิ้ง"
+ },
+ "melon_roller_orange": {
+  "en": "Rolling Melon · Orange Rind Form",
+  "th": "แตงโมกลิ้ง · ร่างเปลือกส้ม"
+ },
+ "rock_armadillo": {
+  "en": "Red Rock Pangolin",
+  "th": "ตัวนิ่มหินแดง"
+ },
+ "rock_armadillo_green": {
+  "en": "Red Rock Pangolin · Green Armor Form",
+  "th": "ตัวนิ่มหินแดง · ร่างเกราะเขียว"
+ },
+ "moon_hare": {
+  "en": "Moonshadow Rabbit",
+  "th": "กระต่ายเงาจันทร์"
+ },
+ "moon_hare_eclipse": {
+  "en": "Moonshadow Rabbit · New Moon Form",
+  "th": "กระต่ายเงาจันทร์ · ร่างจันทร์ดับ"
+ },
+ "plank_beaver": {
+  "en": "Gnawing Beaver",
+  "th": "บีเวอร์แทะไม้"
+ },
+ "plank_beaver_gold": {
+  "en": "Gnawing Beaver · Gold Tooth Form",
+  "th": "บีเวอร์แทะไม้ · ร่างฟันทอง"
+ },
+ "hush_fox": {
+  "en": "Silent Fox",
+  "th": "จิ้งจอกเงียบงัน"
+ },
+ "mad_goose": {
+  "en": "Raging Goose",
+  "th": "ห่านคลั่ง"
+ },
+ "mad_goose_blue": {
+  "en": "Raging Goose · Indigo Beak Form",
+  "th": "ห่านคลั่ง · ร่างจะงอยคราม"
+ },
+ "egg_thief": {
+  "en": "Egg-Thief Dino",
+  "th": "ไดโนขโมยไข่"
+ },
+ "egg_thief_pink": {
+  "en": "Egg-Thief Dino · Pink Fur Form",
+  "th": "ไดโนขโมยไข่ · ร่างขนชมพู"
+ },
+ "gill_stalker": {
+  "en": "Gill Ghost",
+  "th": "ผีครีบเห็ด"
+ },
+ "gill_stalker_pale": {
+  "en": "Gill Ghost · Pale White Form",
+  "th": "ผีครีบเห็ด · ร่างซีดขาว"
+ },
+ "crayfish_brute": {
+  "en": "Giant Crayfish",
+  "th": "กุ้งเครย์ฟิชยักษ์"
+ },
+ "crayfish_brute_red": {
+  "en": "Giant Crayfish · Boiled Red Form",
+  "th": "กุ้งเครย์ฟิชยักษ์ · ร่างแดงสุก"
+ },
+ "shade_walker": {
+  "en": "Walking Shadow",
+  "th": "เงาเดินได้"
+ },
+ "shade_walker_violet": {
+  "en": "Walking Shadow · Violet Shadow Form",
+  "th": "เงาเดินได้ · ร่างเงาม่วง"
+ },
+ "marble_hound": {
+  "en": "Marble Hound",
+  "th": "หมาหินอ่อน"
+ },
+ "marble_hound_gold": {
+  "en": "Marble Hound · Gold Crack Form",
+  "th": "หมาหินอ่อน · ร่างรอยร้าวทอง"
+ },
+ "grave_cat": {
+  "en": "Graveyard Black Cat",
+  "th": "แมวดำสุสาน"
+ },
+ "grave_cat_brown": {
+  "en": "Graveyard Black Cat · Brown Fur Form",
+  "th": "แมวดำสุสาน · ร่างขนน้ำตาล"
+ },
+ "geode_hopper": {
+  "en": "Leaping Geode",
+  "th": "หินจีโอดกระโดด"
+ },
+ "geode_hopper_blue": {
+  "en": "Leaping Geode · Blue Crystal Form",
+  "th": "หินจีโอดกระโดด · ร่างผลึกฟ้า"
+ },
+ "brine_shrimp": {
+  "en": "Giant Brine Shrimp",
+  "th": "กุ้งน้ำเค็มยักษ์"
+ },
+ "root_crawler": {
+  "en": "Blackroot Inchworm",
+  "th": "ตัวคืบรากดำ"
+ },
+ "root_crawler_crimson": {
+  "en": "Blackroot Inchworm · Blood Red Form",
+  "th": "ตัวคืบรากดำ · ร่างแดงเลือด"
+ },
+ "kraken_arm": {
+  "en": "Kraken Tentacle",
+  "th": "หนวดคราเคน"
+ },
+ "kraken_arm_crimson": {
+  "en": "Kraken Tentacle · Deep Red Form",
+  "th": "หนวดคราเคน · ร่างแดงเข้ม"
+ },
+ "acorn_squirrel": {
+  "en": "Acorn-Throwing Squirrel",
+  "th": "กระรอกปาลูกโอ๊ก"
+ },
+ "acorn_squirrel_blue": {
+  "en": "Acorn-Throwing Squirrel · Indigo Fur Form",
+  "th": "กระรอกปาลูกโอ๊ก · ร่างขนคราม"
+ },
+ "sundew_creeper": {
+  "en": "Dewdrop Flycatcher",
+  "th": "หยาดน้ำค้างกินแมลง"
+ },
+ "sundew_creeper_green": {
+  "en": "Dewdrop Flycatcher · Green Leaf Form",
+  "th": "หยาดน้ำค้างกินแมลง · ร่างใบเขียว"
+ },
+ "kite_bat": {
+  "en": "Torn Kite Bat",
+  "th": "ค้างคาวว่าวขาด"
+ },
+ "kite_bat_crimson": {
+  "en": "Torn Kite Bat · Red Kite Form",
+  "th": "ค้างคาวว่าวขาด · ร่างว่าวแดง"
+ },
+ "tower_sentry": {
+  "en": "Hollow Tower Guard",
+  "th": "ยามหอคอยกลวง"
+ },
+ "tower_sentry_pale": {
+  "en": "Hollow Tower Guard · Pale Guard Form",
+  "th": "ยามหอคอยกลวง · ร่างยามซีด"
+ },
+ "avalanche_ram": {
+  "en": "Avalanche Horn Sheep",
+  "th": "แกะเขาหิมะถล่ม"
+ },
+ "avalanche_ram_black": {
+  "en": "Avalanche Horn Sheep · Black Fur Form",
+  "th": "แกะเขาหิมะถล่ม · ร่างขนดำ"
+ },
+ "crate_spider": {
+  "en": "Crate Spider",
+  "th": "แมงมุมลังไม้"
+ },
+ "crate_spider_ink": {
+  "en": "Crate Spider · Black Ink Form",
+  "th": "แมงมุมลังไม้ · ร่างหมึกดำ"
+ },
+ "clockwork_owl": {
+  "en": "Wind-Up Owl",
+  "th": "นกฮูกไขลาน"
+ },
+ "clockwork_owl_silver": {
+  "en": "Wind-Up Owl · Silver Form",
+  "th": "นกฮูกไขลาน · ร่างเงิน"
+ },
+ "snow_owl": {
+  "en": "Snowy Owl",
+  "th": "นกฮูกหิมะ"
+ },
+ "snow_owl_aurora": {
+  "en": "Snowy Owl · Aurora Form",
+  "th": "นกฮูกหิมะ · ร่างแสงเหนือ"
+ },
+ "frost_sprite": {
+  "en": "Ice Flake Sprite",
+  "th": "ภูตเกล็ดน้ำแข็ง"
+ },
+ "stew_slime": {
+  "en": "Cold Soup Slime",
+  "th": "สไลม์ซุปเย็นชืด"
+ },
+ "stew_slime_spicy": {
+  "en": "Cold Soup Slime · Chili Soup Form",
+  "th": "สไลม์ซุปเย็นชืด · ร่างซุปพริก"
+ },
+ "tree_herald": {
+  "en": "Tree Herald",
+  "th": "ผู้ประกาศต้นไม้"
+ },
+ "soot_sweeper": {
+  "en": "Chimney Sweep Ghost",
+  "th": "ผีคนปัดปล่องไฟ"
+ },
+ "soot_sweeper_violet": {
+  "en": "Chimney Sweep Ghost · Purple Soot Form",
+  "th": "ผีคนปัดปล่องไฟ · ร่างเขม่าม่วง"
+ },
+ "puff_sprite": {
+  "en": "Dandelion Puff Sprite",
+  "th": "ภูตปุยแดนดิไลออน"
+ },
+ "puff_sprite_pink": {
+  "en": "Dandelion Puff Sprite · Pink Fluff Form",
+  "th": "ภูตปุยแดนดิไลออน · ร่างปุยชมพู"
+ },
+ "ammonite": {
+  "en": "Crawling Ammonite",
+  "th": "แอมโมไนต์คลาน"
+ },
+ "ammonite_violet": {
+  "en": "Crawling Ammonite · Purple Pattern Form",
+  "th": "แอมโมไนต์คลาน · ร่างลายม่วง"
+ },
+ "mud_leech": {
+  "en": "Giant Mud Leech",
+  "th": "ปลิงโคลนยักษ์"
+ },
+ "mud_leech_red": {
+  "en": "Giant Mud Leech · Blood Form",
+  "th": "ปลิงโคลนยักษ์ · ร่างเลือด"
+ },
+ "soot_puff": {
+  "en": "Splitting Soot Puff",
+  "th": "ปุยเขม่าแตกตัว"
+ },
+ "steam_wisp": {
+  "en": "Steam Sprite",
+  "th": "ภูตไอร้อน"
+ },
+ "fog_hound": {
+  "en": "Mist Hound",
+  "th": "หมาหมอก"
+ },
+ "fog_hound_amber": {
+  "en": "Mist Hound · Amber Form",
+  "th": "หมาหมอก · ร่างอำพัน"
+ },
+ "apple_worm": {
+  "en": "Rotten Apple Worm",
+  "th": "หนอนแอปเปิลเน่า"
+ },
+ "apple_worm_green": {
+  "en": "Rotten Apple Worm · Green Worm Form",
+  "th": "หนอนแอปเปิลเน่า · ร่างหนอนเขียว"
+ },
+ "crystal_snail": {
+  "en": "Crystal-Shell Snail",
+  "th": "หอยทากเปลือกผลึก"
+ },
+ "crystal_snail_violet": {
+  "en": "Crystal-Shell Snail · Purple Crystal Form",
+  "th": "หอยทากเปลือกผลึก · ร่างผลึกม่วง"
+ },
+ "mist_widow": {
+  "en": "Mist Widow",
+  "th": "แม่ม่ายหมอก"
+ },
+ "lost_lantern": {
+  "en": "Stray Lantern",
+  "th": "ตะเกียงหลงทาง"
+ },
+ "lost_lantern_blue": {
+  "en": "Stray Lantern · Blue Flame Form",
+  "th": "ตะเกียงหลงทาง · ร่างเปลวฟ้า"
+ },
+ "ash_weaver": {
+  "en": "Ash-Weaving Spider",
+  "th": "แมงมุมทอเถ้า"
+ },
+ "lamp_vendor": {
+  "en": "Hollow Lantern Seller",
+  "th": "คนขายตะเกียงกลวง"
+ },
+ "gourd_lantern": {
+  "en": "Lantern Gourd",
+  "th": "น้ำเต้าตะเกียง"
+ },
+ "gourd_lantern_green": {
+  "en": "Lantern Gourd · Green Fire Form",
+  "th": "น้ำเต้าตะเกียง · ร่างไฟเขียว"
+ },
+ "lure_angler": {
+  "en": "Bog Anglerfish",
+  "th": "ปลาตกเบ็ดหนอง"
+ },
+ "lure_angler_violet": {
+  "en": "Bog Anglerfish · Purple Glow Form",
+  "th": "ปลาตกเบ็ดหนอง · ร่างแสงม่วง"
+ },
+ "stitch_doll": {
+  "en": "Stitched Straw Doll",
+  "th": "ตุ๊กตาฟางเย็บแผล"
+ },
+ "coffin_mimic": {
+  "en": "Biting Coffin",
+  "th": "โลงศพกัด"
+ },
+ "coffin_mimic_violet": {
+  "en": "Biting Coffin · Purple Wood Form",
+  "th": "โลงศพกัด · ร่างไม้ม่วง"
+ },
+ "innkeeper_ghost": {
+  "en": "Innkeeper Ghost",
+  "th": "ผีเจ้าของโรงเตี๊ยม"
+ },
+ "raft_turtle": {
+  "en": "Raft-House Turtle",
+  "th": "เต่าแพบ้าน"
+ },
+ "vat_slime": {
+  "en": "Dye Pit Slime",
+  "th": "สไลม์บ่อย้อม"
+ },
+ "vat_slime_indigo": {
+  "en": "Dye Pit Slime · Indigo Dyed Form",
+  "th": "สไลม์บ่อย้อม · ร่างย้อมคราม"
+ },
+ "raven_butler": {
+  "en": "Butler Crow",
+  "th": "อีกาพ่อบ้าน"
+ },
+ "raven_butler_teal": {
+  "en": "Butler Crow · Green Vest Form",
+  "th": "อีกาพ่อบ้าน · ร่างเสื้อกั๊กเขียว"
+ },
+ "mirage_wisp": {
+  "en": "Mirage Sprite",
+  "th": "ภูตภาพลวงตา"
+ },
+ "mirage_wisp_blue": {
+  "en": "Mirage Sprite · Blue Mirage Form",
+  "th": "ภูตภาพลวงตา · ร่างภาพลวงฟ้า"
+ },
+ "rusty_squire": {
+  "en": "Rusty Armor Soldier",
+  "th": "ทหารเกราะสนิม"
+ },
+ "rusty_squire_gold": {
+  "en": "Rusty Armor Soldier · Gold Armor Form",
+  "th": "ทหารเกราะสนิม · ร่างเกราะทอง"
+ },
+ "smoke_mole": {
+  "en": "Whitesmoke Mole",
+  "th": "ตุ่นควันขาว"
+ },
+ "smoke_mole_frost": {
+  "en": "Whitesmoke Mole · Frost Form",
+  "th": "ตุ่นควันขาว · ร่างน้ำค้างแข็ง"
+ },
+ "tide_crab": {
+  "en": "Tidal Crab",
+  "th": "ปูแม่น้ำขึ้น"
+ },
+ "tide_crab_violet": {
+  "en": "Tidal Crab · Dusky Purple Form",
+  "th": "ปูแม่น้ำขึ้น · ร่างม่วงหม่น"
+ },
+ "snowball_yeti": {
+  "en": "Snowball Yeti",
+  "th": "เยติลูกหิมะ"
+ },
+ "pickpocket_cat": {
+  "en": "Pickpocket Cat",
+  "th": "แมวล้วงกระเป๋า"
+ },
+ "pickpocket_cat_gold": {
+  "en": "Pickpocket Cat · Gold Fur Form",
+  "th": "แมวล้วงกระเป๋า · ร่างขนทอง"
+ },
+ "sack_mimic": {
+  "en": "Biting Grain Sack",
+  "th": "กระสอบข้าวกัด"
+ },
+ "sack_mimic_red": {
+  "en": "Biting Grain Sack · Red Sack Form",
+  "th": "กระสอบข้าวกัด · ร่างกระสอบแดง"
+ },
+ "moss_bear": {
+  "en": "Moss Bear",
+  "th": "หมีตะไคร่"
+ },
+ "moss_bear_pink": {
+  "en": "Moss Bear · Pink Moss Form",
+  "th": "หมีตะไคร่ · ร่างตะไคร่ชมพู"
+ },
+ "wanderer_ghost": {
+  "en": "Traveler Ghost",
+  "th": "ผีนักเดินทาง"
+ },
+ "wanderer_ghost_ember": {
+  "en": "Traveler Ghost · Warm Fire Form",
+  "th": "ผีนักเดินทาง · ร่างไฟอุ่น"
+ },
+ "sluice_spirit": {
+  "en": "Overflow Gate Sprite",
+  "th": "ภูตน้ำล้นประตู"
+ },
+ "woolly_calf": {
+  "en": "Woolly Mammoth Calf",
+  "th": "ลูกช้างขนยาว"
+ },
+ "woolly_calf_snow": {
+  "en": "Woolly Mammoth Calf · Snow Form",
+  "th": "ลูกช้างขนยาว · ร่างหิมะ"
+ },
+ "horsetail_mantis": {
+  "en": "Ponytail Mantis",
+  "th": "ตั๊กแตนตำข้าวหางม้า"
+ },
+ "horsetail_mantis_violet": {
+  "en": "Ponytail Mantis · Purple Form",
+  "th": "ตั๊กแตนตำข้าวหางม้า · ร่างม่วง"
+ },
+ "reed_muskrat": {
+  "en": "Water Rat Leader",
+  "th": "หนูน้ำจ่าฝูง"
+ },
+ "reed_muskrat_blue": {
+  "en": "Water Rat Leader · Indigo Fur Form",
+  "th": "หนูน้ำจ่าฝูง · ร่างขนคราม"
+ },
+ "cinder_owl": {
+  "en": "Ember Owl",
+  "th": "นกฮูกถ่านไฟ"
+ },
+ "cinder_owl_frost": {
+  "en": "Ember Owl · Snow Form",
+  "th": "นกฮูกถ่านไฟ · ร่างหิมะ"
+ },
+ "wheel_spirit": {
+  "en": "Cartwheel Sprite",
+  "th": "ภูตล้อเกวียน"
+ },
+ "nest_golem": {
+  "en": "Nest Golem",
+  "th": "โกเลมรังนก"
+ },
+ "gate_gear": {
+  "en": "Sluice Gear",
+  "th": "เฟืองประตูน้ำ"
+ },
+ "gate_gear_copper": {
+  "en": "Sluice Gear · Copper Form",
+  "th": "เฟืองประตูน้ำ · ร่างทองแดง"
+ },
+ "thorn_tumbler": {
+  "en": "Rolling Thistle",
+  "th": "หญ้าหนามกลิ้ง"
+ },
+ "thorn_tumbler_violet": {
+  "en": "Rolling Thistle · Purple Thorn Form",
+  "th": "หญ้าหนามกลิ้ง · ร่างหนามม่วง"
+ },
+ "dock_gull": {
+  "en": "Thieving Gull",
+  "th": "นกนางนวลขี้ขโมย"
+ },
+ "dock_gull_storm": {
+  "en": "Thieving Gull · Storm Form",
+  "th": "นกนางนวลขี้ขโมย · ร่างพายุ"
+ },
+ "obsidian_knight": {
+  "en": "Black Glass Knight",
+  "th": "อัศวินแก้วดำ"
+ },
+ "obsidian_knight_ruby": {
+  "en": "Black Glass Knight · Ruby Form",
+  "th": "อัศวินแก้วดำ · ร่างทับทิม"
+ },
+ "saw_beetle": {
+  "en": "Sawtooth Beetle",
+  "th": "ด้วงฟันเลื่อย"
+ },
+ "saw_beetle_gold": {
+  "en": "Sawtooth Beetle · Brass Form",
+  "th": "ด้วงฟันเลื่อย · ร่างทองเหลือง"
+ },
+ "rose_mantis": {
+  "en": "Thornrose Grasshopper",
+  "th": "ตั๊กแตนกุหลาบหนาม"
+ },
+ "rose_mantis_violet": {
+  "en": "Thornrose Grasshopper · Purple Rose Form",
+  "th": "ตั๊กแตนกุหลาบหนาม · ร่างกุหลาบม่วง"
+ },
+ "sand_shark": {
+  "en": "Sand Shark",
+  "th": "ฉลามทราย"
+ },
+ "sand_shark_teal": {
+  "en": "Sand Shark · Blue Hide Form",
+  "th": "ฉลามทราย · ร่างหนังฟ้า"
+ },
+ "black_ewe": {
+  "en": "Black Ewe",
+  "th": "แม่แกะดำ"
+ },
+ "black_ewe_frost": {
+  "en": "Black Ewe · Ice Eye Form",
+  "th": "แม่แกะดำ · ร่างตาน้ำแข็ง"
+ },
+ "storm_chick": {
+  "en": "Thunder Eaglet",
+  "th": "ลูกอินทรีฟ้าผ่า"
+ },
+ "storm_chick_gold": {
+  "en": "Thunder Eaglet · Gold Form",
+  "th": "ลูกอินทรีฟ้าผ่า · ร่างทอง"
+ },
+ "lantern_jelly": {
+  "en": "Lantern Jellyfish",
+  "th": "แมงกะพรุนตะเกียง"
+ },
+ "lantern_jelly_rose": {
+  "en": "Lantern Jellyfish · Rose Pink Form",
+  "th": "แมงกะพรุนตะเกียง · ร่างชมพูกุหลาบ"
+ },
+ "keeper_ghost": {
+  "en": "Lighthouse Keeper Ghost",
+  "th": "ผีคนเฝ้าประภาคาร"
+ },
+ "echo_bell": {
+  "en": "Silent Bell",
+  "th": "กระดิ่งเงียบ"
+ },
+ "bucket_sprite": {
+  "en": "Moon Spring Bucket Sprite",
+  "th": "ภูตถังน้ำบ่อจันทร์"
+ },
+ "bucket_sprite_pink": {
+  "en": "Moon Spring Bucket Sprite · Pink Mist Form",
+  "th": "ภูตถังน้ำบ่อจันทร์ · ร่างหมอกชมพู"
+ },
+ "cage_canary": {
+  "en": "Caged Ghost Canary",
+  "th": "นกขมิ้นผีในกรง"
+ },
+ "cage_canary_blue": {
+  "en": "Caged Ghost Canary · Blue Fur Form",
+  "th": "นกขมิ้นผีในกรง · ร่างขนฟ้า"
+ },
+ "chime_spirit": {
+  "en": "Wind Chime Sprite",
+  "th": "ภูตกระดิ่งลม"
+ },
+ "serpent_figurehead": {
+  "en": "Sea Serpent Figurehead",
+  "th": "หัวเรืองูทะเล"
+ },
+ "veiled_statue": {
+  "en": "Veiled Statue",
+  "th": "รูปปั้นผ้าคลุมหน้า"
+ },
+ "sky_ray": {
+  "en": "Sky Ray",
+  "th": "กระเบนฟ้า"
+ },
+ "sky_ray_violet": {
+  "en": "Sky Ray · Thunder Purple Form",
+  "th": "กระเบนฟ้า · ร่างม่วงอสนี"
+ },
+ "drowned_fisher": {
+  "en": "Drowned Fisherman",
+  "th": "ชาวประมงจมน้ำ"
+ },
+ "harness_hound": {
+  "en": "Cart Hound",
+  "th": "หมาลากเกวียน"
+ },
+ "harness_hound_ash": {
+  "en": "Cart Hound · Ash Fur Form",
+  "th": "หมาลากเกวียน · ร่างขนเถ้า"
+ },
+ "anchor_brute": {
+  "en": "Anchor-Dragging Giant",
+  "th": "ยักษ์ลากสมอ"
+ },
+ "falls_serpent": {
+  "en": "Waterfall Snake",
+  "th": "งูน้ำตก"
+ },
+ "falls_serpent_gold": {
+  "en": "Waterfall Snake · Gold Scale Form",
+  "th": "งูน้ำตก · ร่างเกล็ดทอง"
+ },
+ "rattle_viper": {
+  "en": "Red Rock Rattlesnake",
+  "th": "งูหางกระดิ่งหินแดง"
+ },
+ "rattle_viper_blue": {
+  "en": "Red Rock Rattlesnake · Blue Scale Form",
+  "th": "งูหางกระดิ่งหินแดง · ร่างเกล็ดฟ้า"
+ },
+ "spore_puffer": {
+  "en": "Spore Lung",
+  "th": "ปอดสปอร์"
+ },
+ "spore_puffer_gold": {
+  "en": "Spore Lung · Gold Spore Form",
+  "th": "ปอดสปอร์ · ร่างสปอร์ทอง"
+ },
+ "vial_imp": {
+  "en": "Poison Bottle Imp",
+  "th": "อิมป์ขวดพิษ"
+ },
+ "vial_imp_gold": {
+  "en": "Poison Bottle Imp · Gold Form",
+  "th": "อิมป์ขวดพิษ · ร่างทอง"
+ },
+ "drain_frog": {
+  "en": "Drain Frog",
+  "th": "กบท่อระบาย"
+ },
+ "stone_marmot": {
+  "en": "Cliff Marmot",
+  "th": "มาร์มอตหินผา"
+ },
+ "stone_marmot_olive": {
+  "en": "Cliff Marmot · Olive Fur Form",
+  "th": "มาร์มอตหินผา · ร่างขนมะกอก"
+ },
+ "straw_shooter": {
+  "en": "Seed-Shooting Straw Puppet",
+  "th": "หุ่นฟางยิงเมล็ด"
+ },
+ "straw_shooter_ember": {
+  "en": "Seed-Shooting Straw Puppet · Fire Straw Form",
+  "th": "หุ่นฟางยิงเมล็ด · ร่างฟางไฟ"
+ },
+ "brine_barrel": {
+  "en": "Walking Brine Barrel",
+  "th": "ถังน้ำเกลือเดินได้"
+ },
+ "magma_frog": {
+  "en": "Fire-Spitting Lava Frog",
+  "th": "กบลาวาพ่นไฟ"
+ },
+ "rivet_bat": {
+  "en": "Rivet Bat",
+  "th": "ค้างคาวหมุดย้ำ"
+ },
+ "pebble_golem": {
+  "en": "Pebble Golem",
+  "th": "โกเลมก้อนกรวด"
+ },
+ "pebble_golem_pink": {
+  "en": "Pebble Golem · Pink Gravel Form",
+  "th": "โกเลมก้อนกรวด · ร่างกรวดชมพู"
+ },
+ "rust_crab": {
+  "en": "Mine Rust Crab",
+  "th": "ปูสนิมเหมือง"
+ },
+ "rust_crab_brass": {
+  "en": "Mine Rust Crab · Brass Form",
+  "th": "ปูสนิมเหมือง · ร่างทองเหลือง"
+ },
+ "moss_lurker": {
+  "en": "Hanging Moss Ghost",
+  "th": "ผีมอสห้อย"
+ },
+ "smoke_wraith": {
+  "en": "Blacksmoke Spirit",
+  "th": "วิญญาณควันดำ"
+ },
+ "smoke_wraith_white": {
+  "en": "Blacksmoke Spirit · White Smoke Form",
+  "th": "วิญญาณควันดำ · ร่างควันขาว"
+ },
+ "grass_lurker": {
+  "en": "Ambush Grass Worm",
+  "th": "หนอนหญ้าซุ่ม"
+ },
+ "gatherer_ghoul": {
+  "en": "Poison Gatherer Ghost",
+  "th": "ผีคนเก็บพิษ"
+ },
+ "mud_pike": {
+  "en": "Mud Pike",
+  "th": "ปลาไพค์โคลน"
+ },
+ "mud_pike_violet": {
+  "en": "Mud Pike · Purple Scale Form",
+  "th": "ปลาไพค์โคลน · ร่างเกล็ดม่วง"
+ },
+ "antlion": {
+  "en": "Giant Antlion",
+  "th": "แมลงช้างยักษ์"
+ },
+ "antlion_blue": {
+  "en": "Giant Antlion · Indigo Shell Form",
+  "th": "แมลงช้างยักษ์ · ร่างเปลือกคราม"
+ },
+ "grave_moth": {
+  "en": "Grave Moth",
+  "th": "ผีเสื้อหลุมศพ"
+ },
+ "leather_wolf": {
+  "en": "Stitched-Hide Wolf",
+  "th": "หมาป่าหนังเย็บ"
+ },
+ "willow_hand": {
+  "en": "Willow Branch Hand",
+  "th": "มือกิ่งหลิว"
+ },
+ "rail_spider": {
+  "en": "Rail Spider",
+  "th": "แมงมุมรางเหล็ก"
+ },
+ "rail_spider_copper": {
+  "en": "Rail Spider · Copper Form",
+  "th": "แมงมุมรางเหล็ก · ร่างทองแดง"
+ },
+ "dock_brute": {
+  "en": "Hollow Sack Porter",
+  "th": "กุลีกลวงแบกกระสอบ"
+ },
+ "wreath_spider": {
+  "en": "Wreath Spider",
+  "th": "แมงมุมพวงหรีด"
+ },
+ "wreath_spider_violet": {
+  "en": "Wreath Spider · Purple Blossom Form",
+  "th": "แมงมุมพวงหรีด · ร่างดอกม่วง"
+ },
+ "cocoon_weaver": {
+  "en": "Poison Cocoon Weaver",
+  "th": "หนอนทอรังพิษ"
+ },
+ "cocoon_weaver_lime": {
+  "en": "Poison Cocoon Weaver · Fresh Green Silk Form",
+  "th": "หนอนทอรังพิษ · ร่างไหมเขียวสด"
+ },
+ "fire_stag": {
+  "en": "Firehorn Deer",
+  "th": "กวางเขาไฟ"
+ },
+ "fire_stag_azure": {
+  "en": "Firehorn Deer · Electric Form",
+  "th": "กวางเขาไฟ · ร่างไฟฟ้า"
+ },
+ "flame_dryad": {
+  "en": "Flame Wood Sprite",
+  "th": "ภูตไม้เปลวไฟ"
+ },
+ "signal_crow": {
+  "en": "Signal Crow",
+  "th": "อีกาส่งสัญญาณ"
+ },
+ "violet_wisp": {
+  "en": "Violet Light Sprite",
+  "th": "ภูตแสงม่วง"
+ },
+ "firefly_knight": {
+  "en": "Giant Firefly Beetle",
+  "th": "ด้วงหิ่งห้อยยักษ์"
+ },
+ "firefly_knight_blue": {
+  "en": "Giant Firefly Beetle · Blue Glow Form",
+  "th": "ด้วงหิ่งห้อยยักษ์ · ร่างแสงฟ้า"
+ },
+ "bat_king": {
+  "en": "Bat King",
+  "th": "ราชาค้างคาว"
+ },
+ "mushking": {
+  "en": "Glowshroom King",
+  "th": "ราชาเห็ดเรืองแสง"
+ },
+ "ant_queen": {
+  "en": "Ant Queen",
+  "th": "นางพญามด"
+ },
+ "crypt_lord": {
+  "en": "Grave King",
+  "th": "ราชาสุสาน"
+ },
+ "lava_dragon": {
+  "en": "Lava Dragon",
+  "th": "มังกรลาวา"
+ },
+ "sb_ivy": {
+  "en": "Ivy, the Fire Thief",
+  "th": "ไอวี่ ผู้ขโมยไฟ"
+ },
+ "sb_morrow": {
+  "en": "Doctor Morrow",
+  "th": "หมอมอร์โรว์"
+ },
+ "sb_raven": {
+  "en": "Raven, the Brother in Shadow",
+  "th": "ไรเวน พี่ชายในเงา"
+ },
+ "sb_halvard": {
+  "en": "Lord Halvard, Master of the Salt Gate",
+  "th": "ลอร์ดฮัลวาร์ด เจ้าด่านเกลือ"
+ },
+ "sb_ignis": {
+  "en": "Ignis, the Fire Feeder",
+  "th": "อิกนิส ผู้ป้อนไฟ"
+ },
+ "sb_vosse": {
+  "en": "Magister Voss",
+  "th": "มาจิสเตอร์วอสส์"
+ },
+ "sb_gareth": {
+  "en": "Gareth, the Broken Oath",
+  "th": "กาเรธ คำสาบานที่แตก"
+ },
+ "sb_aldric": {
+  "en": "Captain Aldric",
+  "th": "กัปตันอัลดริก"
+ },
+ "sb_gorm": {
+  "en": "Gorm, King of Demon Horns",
+  "th": "กอร์ม ราชาเขาอสูร"
+ },
+ "sb_candle": {
+  "en": "Madame Candle",
+  "th": "มาดามแคนเดิล"
+ },
+ "sb_quill": {
+  "en": "Brother Quill",
+  "th": "บราเดอร์ควิลล์"
+ },
+ "sb_nocturne": {
+  "en": "Archbishop Nocturne",
+  "th": "อาร์ชบิชอปโนคเทิร์น"
+ },
+ "sb_puppet1": {
+  "en": "Puppet No. 1",
+  "th": "หุ่นหมายเลขหนึ่ง"
+ },
+ "sb_puppet6": {
+  "en": "Puppet No. 6",
+  "th": "หุ่นที่ 6"
+ },
+ "sb_severin": {
+  "en": "Cardinal Severin",
+  "th": "คาร์ดินัลเซเวริน"
+ },
+ "hundred_string": {
+  "en": "Hundred-String Puppet",
+  "th": "หุ่นร้อยเชือก"
+ },
+ "sb_lumen3": {
+  "en": "Old Lumen · The Last Flame",
+  "th": "ตาลูเมน · ไฟดวงสุดท้าย"
+ },
+ "aurelion": {
+  "en": "Aurelian, the Fallen Star",
+  "th": "ออเรเลียน ดาวที่ตกลงมา"
+ },
+ "dragon_mother": {
+  "en": "Wildwood Dragon Mother",
+  "th": "แม่มังกรไพร"
+ },
+ "sb_aurel": {
+  "en": "Saint Aurel",
+  "th": "นักบุญออเรล"
+ },
+ "sb_aurel2": {
+  "en": "Saint Aurel · The Awakened Star",
+  "th": "นักบุญออเรล · ดาวที่ตื่น"
+ },
+ "harlock": {
+  "en": "Harven, the Midnight Reaper",
+  "th": "ฮาร์เวน ผู้เก็บเกี่ยวยามดึก"
+ },
+ "selene": {
+  "en": "Seline, Archer of the Moon's Shadow",
+  "th": "เซลีน นักธนูใต้เงาจันทร์"
+ },
+ "merrick": {
+  "en": "Merrick, Spear of the Deep Marsh",
+  "th": "เมอร์ริก ทวนแห่งบึงลึก"
+ },
+ "victor": {
+  "en": "Victor, the Gravestone Swordsman",
+  "th": "วิกเตอร์ นักดาบหลุมศพ"
+ },
+ "silas": {
+  "en": "Silas, the Spore Mage",
+  "th": "ซิลาส จอมเวทสปอร์"
+ },
+ "nyx": {
+  "en": "Nix, the Wisp Keeper",
+  "th": "นิกซ์ คนเลี้ยงภูตดวงไฟ"
+ },
+ "bartho": {
+  "en": "Bartho, Gunslinger of the Abandoned Mine",
+  "th": "บาร์โธ มือปืนเหมืองร้าง"
+ },
+ "drakos": {
+  "en": "Dragos, the Lava-Mad Warrior",
+  "th": "ดราโกส นักรบคลั่งลาวา"
+ },
+ "oswin": {
+  "en": "Oswin, the Poison Mixer",
+  "th": "ออสวิน ช่างผสมยาพิษ"
+ },
+ "cassian": {
+  "en": "Cassian, the Smoldering Knight",
+  "th": "แคสเซียน อัศวินถ่านคุ"
+ },
+ "falk": {
+  "en": "Falk, the Whistlewind Hunter",
+  "th": "ฟัลค์ นักล่าลมหวีด"
+ },
+ "talon": {
+  "en": "Talon, Blackroot Dragon Knight",
+  "th": "ทาลอน อัศวินมังกรรากดำ"
+ },
+ "lyria": {
+  "en": "Liria, the Singer in the Mist",
+  "th": "ลิเรีย นักร้องในหมอก"
+ },
+ "orla": {
+  "en": "Orla, the Island Fire-Lighter",
+  "th": "ออร์ลา ผู้จุดไฟบนเกาะ"
+ },
+ "rowan": {
+  "en": "Rowan, the Guide Who Got Lost",
+  "th": "โรวัน คนนำทางที่หลงเอง"
+ },
+ "iris": {
+  "en": "Iris, Twin Swords of the Salt Gate",
+  "th": "ไอริส ดาบคู่แห่งด่านเกลือ"
+ },
+ "inga": {
+  "en": "Inga, the Northern Ice Witch",
+  "th": "อิงกา แม่มดน้ำแข็งเหนือ"
+ },
+ "elwin": {
+  "en": "Elwin, the Northern Wolf Herder",
+  "th": "เอลวิน คนเลี้ยงหมาป่าทางเหนือ"
+ },
+ "rook": {
+  "en": "Rock, the Gate Guard Who Never Changed Shifts",
+  "th": "ร็อค ยามประตูที่ไม่เคยเปลี่ยนเวร"
+ },
+ "pip": {
+  "en": "Pip, the Shadow Under the Bridge",
+  "th": "พิพ เงาใต้สะพาน"
+ },
+ "casper": {
+  "en": "Casper, the Puppeteer",
+  "th": "แคสเปอร์ คนเชิดหุ่น"
+ },
+ "baphomet_root": {
+  "en": "Baphomet · Root-Possessed Form",
+  "th": "บาโฟเม็ด ร่างรากสิง"
+ },
+ "harven": {
+  "th": "ฮาร์เวน ผู้เก็บเกี่ยวยามดึก",
+  "en": "Harven"
+ },
+ "slime": {
+  "en": "",
+  "th": "สไลม์"
+ },
+ "hollow": {
+  "en": "",
+  "th": "ฮอลโลว์"
+ },
+ "chest_wood": {
+  "en": "",
+  "th": "หีบไม้"
+ },
+ "chest_iron": {
+  "en": "",
+  "th": "หีบเหล็ก"
+ },
+ "chest_gold": {
+  "en": "",
+  "th": "หีบทองของบอส"
+ },
+ "salt_mole": {
+  "en": "",
+  "th": "คนคุมโกดัง"
+ },
+ "frog_queen": {
+  "en": "",
+  "th": "ราชินีกบน้ำตก"
+ },
+ "scorpion_king": {
+  "en": "",
+  "th": "ราชาแมงป่องทราย"
+ },
+ "poison_heart": {
+  "en": "",
+  "th": "หัวใจต้นแม่พิษ"
+ },
+ "black_lamb": {
+  "en": "",
+  "th": "ลูกแกะดำ"
+ },
+ "ez_knight": {
+  "en": "",
+  "th": "อัศวินโล่อเวจี"
+ },
+ "ez_hound": {
+  "en": "",
+  "th": "หมาโซ่นรก"
+ },
+ "ez_eye": {
+  "en": "",
+  "th": "จอมตาเพลิง"
+ },
+ "ez_gargoyle": {
+  "en": "",
+  "th": "การ์กอยล์ปีกเลือด"
+ },
+ "ez_brute": {
+  "en": "",
+  "th": "ยักษ์ขวานลาวา"
+ },
+ "nmc_jack": {
+  "en": "",
+  "th": "ตัวตลกกล่องเด้ง"
+ },
+ "nmc_horse": {
+  "en": "",
+  "th": "ม้าหมุนเขี้ยวผี"
+ },
+ "nmc_balloon": {
+  "en": "",
+  "th": "พวงลูกโป่งผี"
+ },
+ "nmc_apple": {
+  "en": "",
+  "th": "แอปเปิลปีศาจ"
+ },
+ "nmc_ringmaster": {
+  "en": "",
+  "th": "นายโรงละครสัตว์"
+ },
+ "nms_crab": {
+  "en": "",
+  "th": "ปูหีบสมบัติ"
+ },
+ "nms_puffer": {
+  "en": "",
+  "th": "ปักเป้าหมวกดำน้ำ"
+ },
+ "nms_jelly": {
+  "en": "",
+  "th": "แม่มดแมงกะพรุน"
+ },
+ "nms_eel": {
+  "en": "",
+  "th": "งูทะเลหนาม"
+ },
+ "nms_angler": {
+  "en": "",
+  "th": "ราชาปลาตกเบ็ด"
+ },
+ "nmw_soldier": {
+  "en": "",
+  "th": "ทหารขี้ผึ้ง"
+ },
+ "nmw_hound": {
+  "en": "",
+  "th": "หมาขี้ผึ้ง"
+ },
+ "nmw_moth": {
+  "en": "",
+  "th": "ผีเสื้อกลางคืนตาไฟ"
+ },
+ "nmw_spider": {
+  "en": "",
+  "th": "แมงมุมตะเกียง"
+ },
+ "nmw_king": {
+  "en": "",
+  "th": "ราชาขี้ผึ้ง"
+ },
+ "nmg_knight": {
+  "en": "",
+  "th": "อัศวินกระจก"
+ },
+ "nmg_stag": {
+  "en": "",
+  "th": "กวางคริสตัล"
+ },
+ "nmg_dancer": {
+  "en": "",
+  "th": "นางระบำผีเสื้อ"
+ },
+ "nmg_rabbit": {
+  "en": "",
+  "th": "กระต่ายสามตา"
+ },
+ "nmg_queen": {
+  "en": "",
+  "th": "ราชินีกระจกไร้หน้า"
+ },
+ "sb_puppet2": {
+  "en": "",
+  "th": "หุ่นที่ 2"
+ },
+ "sb_puppet3": {
+  "en": "",
+  "th": "หุ่นที่ 3"
+ },
+ "sb_puppet4": {
+  "en": "",
+  "th": "หุ่นที่ 4"
+ },
+ "sb_puppet5": {
+  "en": "",
+  "th": "หุ่นที่ 5"
+ },
+ "sb_lumen": {
+  "en": "",
+  "th": "ตาลูเมน ผู้จุดตะเกียงคนสุดท้าย"
+ },
+ "sb_lumen2": {
+  "en": "",
+  "th": "ตาลูเมน · เชือกทั้งร้อย"
+ },
+ "baphomet": {
+  "en": "",
+  "th": "บาโฟเม็ด จ้าวแพะปีศาจ"
+ },
+ "baph_kid": {
+  "en": "",
+  "th": "ลูกแพะปีศาจ"
+ },
+ "baph_rootkid": {
+  "en": "",
+  "th": "ลูกแพะราก"
+ },
+ "ph_puppet": {
+  "en": "",
+  "th": "หุ่นไม้เก่า"
+ },
+ "ph_axe": {
+  "en": "",
+  "th": "หุ่นขวานสนิม"
+ },
+ "ph_spear": {
+  "en": "",
+  "th": "หุ่นหอกหัก"
+ },
+ "ph_dangle": {
+  "en": "",
+  "th": "หุ่นห้อยเชือก"
+ },
+ "ph_crawler": {
+  "en": "",
+  "th": "หุ่นคลาน"
+ },
+ "ph_cracked": {
+  "en": "",
+  "th": "หุ่นหัวแตก"
+ },
+ "ph_marionette": {
+  "en": "",
+  "th": "หุ่นชักเก่า"
+ },
+ "fl_eye": {
+  "en": "",
+  "th": "ลูกตาเนื้อ"
+ },
+ "fl_crawler": {
+  "en": "",
+  "th": "แมงเอ็นขากระดูก"
+ },
+ "fl_sac": {
+  "en": "",
+  "th": "ถุงน้ำดีลอย"
+ },
+ "fl_glutton": {
+  "en": "",
+  "th": "เจ้าตะกละใต้ราก"
+ },
+ "ev_thorn": {
+  "en": "",
+  "th": "หนามดำ"
+ },
+ "ev_heart": {
+  "en": "",
+  "th": "หัวใจหมอก"
+ },
+ "ev_chest": {
+  "en": "",
+  "th": "หีบราก"
+ },
+ "fl_crawler_king": {
+  "en": "",
+  "th": "ราชาแมงเอ็น"
+ }
+}

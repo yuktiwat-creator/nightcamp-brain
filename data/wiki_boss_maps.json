@@ -1,0 +1,617 @@
+{
+"bat_king": {
+"n": "ราชาค้างคาว",
+"en": "Bat King",
+"el": "shadow",
+"lv": 22,
+"story": false,
+"maps": [
+"batnest"
+]
+},
+"mushking": {
+"n": "ราชาเห็ดเรืองแสง",
+"en": "Glowshroom King",
+"el": "poison",
+"lv": 50,
+"story": false,
+"maps": [
+"woods"
+]
+},
+"ant_queen": {
+"n": "นางพญามด",
+"en": "Ant Queen",
+"el": "earth",
+"lv": 50,
+"story": false,
+"maps": [
+"antmine3"
+]
+},
+"crypt_lord": {
+"n": "ราชาสุสาน",
+"en": "Grave King",
+"el": "undead",
+"lv": 55,
+"story": false,
+"maps": [
+"crypt2"
+]
+},
+"lava_dragon": {
+"n": "มังกรลาวา",
+"en": "Lava Dragon",
+"el": "fire",
+"lv": 99,
+"story": false,
+"maps": [
+"lavavent2"
+]
+},
+"sb_ivy": {
+"n": "ไอวี่ ผู้ขโมยไฟ",
+"en": "Ivy, the Fire Thief",
+"el": "shadow",
+"lv": 20,
+"story": true,
+"maps": [
+"battlefield"
+]
+},
+"sb_morrow": {
+"n": "หมอมอร์โรว์",
+"en": "Doctor Morrow",
+"el": "poison",
+"lv": 38,
+"story": true,
+"maps": [
+"graveyard2"
+]
+},
+"sb_raven": {
+"n": "ไรเวน พี่ชายในเงา",
+"en": "Raven, the Brother in Shadow",
+"el": "shadow",
+"lv": 40,
+"story": true,
+"maps": [
+"moonwell"
+]
+},
+"sb_halvard": {
+"n": "ลอร์ดฮัลวาร์ด เจ้าด่านเกลือ",
+"en": "Lord Halvard, Master of the Salt Gate",
+"el": "earth",
+"lv": 46,
+"story": true,
+"maps": [
+"salt"
+]
+},
+"sb_ignis": {
+"n": "อิกนิส ผู้ป้อนไฟ",
+"en": "Ignis, the Fire Feeder",
+"el": "fire",
+"lv": 50,
+"story": true,
+"maps": [
+"cliffmill"
+]
+},
+"sb_vosse": {
+"n": "มาจิสเตอร์วอสส์",
+"en": "Magister Voss",
+"el": "wind",
+"lv": 58,
+"story": true,
+"maps": [
+"owl3"
+]
+},
+"sb_gareth": {
+"n": "กาเรธ คำสาบานที่แตก",
+"en": "Gareth, the Broken Oath",
+"el": "holy",
+"lv": 68,
+"story": true,
+"maps": [
+"canyon"
+]
+},
+"sb_aldric": {
+"n": "กัปตันอัลดริก",
+"en": "Captain Aldric",
+"el": "neutral",
+"lv": 80,
+"story": true,
+"maps": [
+"outer"
+]
+},
+"sb_gorm": {
+"n": "กอร์ม ราชาเขาอสูร",
+"en": "Gorm, King of Demon Horns",
+"el": "earth",
+"lv": 82,
+"story": true,
+"maps": [
+"fernvale"
+]
+},
+"sb_candle": {
+"n": "มาดามแคนเดิล",
+"en": "Madame Candle",
+"el": "fire",
+"lv": 84,
+"story": true,
+"maps": [
+"canal"
+]
+},
+"sb_quill": {
+"n": "บราเดอร์ควิลล์",
+"en": "Brother Quill",
+"el": "shadow",
+"lv": 88,
+"story": true,
+"maps": [
+"ledger2"
+]
+},
+"sb_nocturne": {
+"n": "อาร์ชบิชอปโนคเทิร์น",
+"en": "Archbishop Nocturne",
+"el": "shadow",
+"lv": 90,
+"story": true,
+"maps": [
+"isle"
+]
+},
+"sb_puppet1": {
+"n": "หุ่นหมายเลขหนึ่ง",
+"en": "Puppet No. 1",
+"el": "neutral",
+"lv": 92,
+"story": true,
+"maps": [
+"dark"
+]
+},
+"sb_puppet6": {
+"n": "หุ่นที่ 6",
+"en": "Puppet No. 6",
+"el": "neutral",
+"lv": 93,
+"story": true,
+"maps": [
+"puppet2"
+]
+},
+"sb_severin": {
+"n": "คาร์ดินัลเซเวริน",
+"en": "Cardinal Severin",
+"el": "holy",
+"lv": 99,
+"story": true,
+"maps": [
+"cathedral"
+]
+},
+"hundred_string": {
+"n": "หุ่นร้อยเชือก",
+"en": "Hundred-String Puppet",
+"el": "neutral",
+"lv": 99,
+"story": false,
+"maps": [
+"bell7"
+]
+},
+"sb_lumen3": {
+"n": "ตาลูเมน · ไฟดวงสุดท้าย",
+"en": "Old Lumen · The Last Flame",
+"el": "fire",
+"lv": 99,
+"story": true,
+"maps": []
+},
+"aurelion": {
+"n": "ออเรเลียน ดาวที่ตกลงมา",
+"en": "Aurelian, the Fallen Star",
+"el": "holy",
+"lv": 99,
+"story": false,
+"maps": []
+},
+"dragon_mother": {
+"n": "แม่มังกรไพร",
+"en": "Wildwood Dragon Mother",
+"el": "earth",
+"lv": 98,
+"story": false,
+"maps": [
+"prime2"
+]
+},
+"sb_aurel": {
+"n": "นักบุญออเรล",
+"en": "Saint Aurel",
+"el": "holy",
+"lv": 99,
+"story": true,
+"maps": [
+"grave2"
+]
+},
+"sb_aurel2": {
+"n": "นักบุญออเรล · ดาวที่ตื่น",
+"en": "Saint Aurel · The Awakened Star",
+"el": "holy",
+"lv": 99,
+"story": true,
+"maps": []
+},
+"sb_puppet2": {
+"n": "หุ่นที่ 2",
+"en": "Puppet No. 2",
+"el": "neutral",
+"lv": 89,
+"story": true,
+"maps": [
+"puppet1"
+]
+},
+"sb_puppet3": {
+"n": "หุ่นที่ 3",
+"en": "Puppet No. 3",
+"el": "neutral",
+"lv": 90,
+"story": true,
+"maps": [
+"puppet1"
+]
+},
+"sb_puppet4": {
+"n": "หุ่นที่ 4",
+"en": "Puppet No. 4",
+"el": "neutral",
+"lv": 91,
+"story": true,
+"maps": [
+"puppet2"
+]
+},
+"sb_puppet5": {
+"n": "หุ่นที่ 5",
+"en": "Puppet No. 5",
+"el": "neutral",
+"lv": 92,
+"story": true,
+"maps": [
+"puppet2"
+]
+},
+"harlock": {
+"n": "ฮาร์เวน ผู้เก็บเกี่ยวยามดึก",
+"en": "Harven, the Midnight Reaper",
+"el": "shadow",
+"lv": 20,
+"story": false,
+"maps": [
+"farm2",
+"cornmaze",
+"pens",
+"threshing"
+]
+},
+"selene": {
+"n": "เซลีน นักธนูใต้เงาจันทร์",
+"en": "Seline, Archer of the Moon's Shadow",
+"el": "wind",
+"lv": 24,
+"story": false,
+"maps": [
+"meadow",
+"meadow2",
+"tallgrass",
+"battlefield",
+"appleslope",
+"dandelion",
+"apiary",
+"thornrose"
+]
+},
+"merrick": {
+"n": "เมอร์ริก ทวนแห่งบึงลึก",
+"en": "Merrick, Spear of the Deep Marsh",
+"el": "water",
+"lv": 36,
+"story": false,
+"maps": [
+"marsh",
+"marsh2",
+"marsh3",
+"stiltvillage",
+"beaverdam",
+"reedmaze",
+"eelhut",
+"logdrive",
+"springcave",
+"cascades",
+"behindfalls",
+"fallstop"
+]
+},
+"victor": {
+"n": "วิกเตอร์ นักดาบหลุมศพ",
+"en": "Victor, the Gravestone Swordsman",
+"el": "undead",
+"lv": 40,
+"story": false,
+"maps": [
+"graveyard",
+"graveyard2",
+"weepgarden",
+"coffinhollow",
+"diggervillage",
+"wreathfield",
+"giantbones",
+"keeperhouse"
+]
+},
+"silas": {
+"n": "ซิลาส จอมเวทสปอร์",
+"en": "Silas, the Spore Mage",
+"el": "poison",
+"lv": 48,
+"story": false,
+"maps": [
+"woods",
+"woods2",
+"sporevale",
+"fallencap",
+"acorngrove",
+"hunterlodge",
+"moonwell",
+"glowpool"
+]
+},
+"nyx": {
+"n": "นิกซ์ คนเลี้ยงภูตดวงไฟ",
+"en": "Nix, the Wisp Keeper",
+"el": "ghost",
+"lv": 98,
+"story": false,
+"maps": [
+"dark",
+"blackroots",
+"shadowpath",
+"treeedge"
+]
+},
+"bartho": {
+"n": "บาร์โธ มือปืนเหมืองร้าง",
+"en": "Bartho, Gunslinger of the Abandoned Mine",
+"el": "earth",
+"lv": 82,
+"story": false,
+"maps": [
+"canyon",
+"canyon2",
+"canyon3",
+"minecart",
+"goldsluice",
+"dustgulch",
+"floodedmine",
+"geodehall",
+"minerscamp",
+"dryoasis",
+"antlionpits",
+"raiderfort"
+]
+},
+"drakos": {
+"n": "ดราโกส นักรบคลั่งลาวา",
+"en": "Dragos, the Lava-Mad Warrior",
+"el": "fire",
+"lv": 86,
+"story": false,
+"maps": [
+"volcano",
+"obsidian",
+"lavalake",
+"smokevent"
+]
+},
+"oswin": {
+"n": "ออสวิน ช่างผสมยาพิษ",
+"en": "Oswin, the Poison Mixer",
+"el": "poison",
+"lv": 68,
+"story": false,
+"maps": [
+"swamp",
+"swamp2",
+"mangrove",
+"poisonvillage",
+"bubblepits",
+"cagetrees",
+"pitcherfield",
+"cocoonwood"
+]
+},
+"cassian": {
+"n": "แคสเซียน อัศวินถ่านคุ",
+"en": "Cassian, the Smoldering Knight",
+"el": "fire",
+"lv": 47,
+"story": false,
+"maps": [
+"burnt",
+"stumpfield",
+"ashvale",
+"stillburning"
+]
+},
+"falk": {
+"n": "ฟัลค์ นักล่าลมหวีด",
+"en": "Falk, the Whistlewind Hunter",
+"el": "wind",
+"lv": 56,
+"story": false,
+"maps": [
+"wind",
+"wind2",
+"ropebridge",
+"eyrie",
+"heathmoor",
+"howlpass",
+"cliffmill",
+"chainisles"
+]
+},
+"talon": {
+"n": "ทาลอน อัศวินมังกรรากดำ",
+"en": "Talon, Blackroot Dragon Knight",
+"el": "earth",
+"lv": 99,
+"story": false,
+"maps": [
+"prime",
+"prime2",
+"tarpit",
+"fernvale",
+"hotsprings",
+"ammonbeach",
+"pteronest",
+"amberwood"
+]
+},
+"lyria": {
+"n": "ลิเรีย นักร้องในหมอก",
+"en": "Liria, the Singer in the Mist",
+"el": "water",
+"lv": 90,
+"story": false,
+"maps": [
+"lake",
+"floatvillage",
+"willows",
+"shipwreck"
+]
+},
+"orla": {
+"n": "ออร์ลา ผู้จุดไฟบนเกาะ",
+"en": "Orla, the Island Fire-Lighter",
+"el": "fire",
+"lv": 94,
+"story": false,
+"maps": [
+"isle",
+"reefs",
+"lighthouse",
+"shipgrave"
+]
+},
+"rowan": {
+"n": "โรวัน คนนำทางที่หลงเอง",
+"en": "Rowan, the Guide Who Got Lost",
+"el": "wind",
+"lv": 44,
+"story": false,
+"maps": [
+"road",
+"refugeecamp",
+"woodbridge",
+"wagonvale"
+]
+},
+"iris": {
+"n": "ไอริส ดาบคู่แห่งด่านเกลือ",
+"en": "Iris, Twin Swords of the Salt Gate",
+"el": "wind",
+"lv": 50,
+"story": false,
+"maps": [
+"salt",
+"saltflats",
+"saltdock",
+"watchtower"
+]
+},
+"inga": {
+"n": "อิงกา แม่มดน้ำแข็งเหนือ",
+"en": "Inga, the Northern Ice Witch",
+"el": "water",
+"lv": 60,
+"story": false,
+"maps": [
+"peak",
+"snowpines",
+"icefall",
+"avalanche"
+]
+},
+"elwin": {
+"n": "เอลวิน คนเลี้ยงหมาป่าทางเหนือ",
+"en": "Elwin, the Northern Wolf Herder",
+"el": "earth",
+"lv": 74,
+"story": false,
+"maps": [
+"nroad",
+"silentfarm",
+"roadinn",
+"travelgrave"
+]
+},
+"rook": {
+"n": "ร็อค ยามประตูที่ไม่เคยเปลี่ยนเวร",
+"en": "Rock, the Gate Guard Who Never Changed Shifts",
+"el": "earth",
+"lv": 84,
+"story": false,
+"maps": [
+"outer",
+"nightmarket",
+"tannery",
+"moat"
+]
+},
+"pip": {
+"n": "พิพ เงาใต้สะพาน",
+"en": "Pip, the Shadow Under the Bridge",
+"el": "shadow",
+"lv": 88,
+"story": false,
+"maps": [
+"canal",
+"sluicegate",
+"warehouses",
+"shipyard"
+]
+},
+"casper": {
+"n": "แคสเปอร์ คนเชิดหุ่น",
+"en": "Casper, the Puppeteer",
+"el": "shadow",
+"lv": 99,
+"story": false,
+"maps": [
+"cathedral",
+"whitestatues",
+"clocksquare",
+"rooftops"
+]
+},
+"baphomet_root": {
+"n": "บาโฟเม็ด ร่างรากสิง",
+"en": "Baphomet · Root-Possessed Form",
+"el": "shadow",
+"lv": 99,
+"story": false,
+"maps": []
+}
+}

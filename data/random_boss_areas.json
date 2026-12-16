@@ -1,0 +1,380 @@
+{
+ "areas": {
+  "swamp": {
+   "name": "หนองพิษป่าชายเลน",
+   "maps": [
+    "swamp",
+    "swamp2",
+    "mangrove",
+    "poisonvillage",
+    "bubblepits",
+    "cagetrees",
+    "pitcherfield",
+    "cocoonwood"
+   ],
+   "bosses": [
+    {
+     "id": "oswin",
+     "n": "ออสวิน ช่างผสมยาพิษ",
+     "lv": 68
+    }
+   ]
+  },
+  "nroad": {
+   "name": "เส้นทางขึ้นเหนือ",
+   "maps": [
+    "nroad",
+    "silentfarm",
+    "roadinn",
+    "travelgrave"
+   ],
+   "bosses": [
+    {
+     "id": "elwin",
+     "n": "เอลวิน คนเลี้ยงหมาป่าทางเหนือ",
+     "lv": 74
+    }
+   ]
+  },
+  "cathedral": {
+   "name": "ย่านวิหาร",
+   "maps": [
+    "cathedral",
+    "whitestatues",
+    "clocksquare",
+    "rooftops"
+   ],
+   "bosses": [
+    {
+     "id": "casper",
+     "n": "แคสเปอร์ คนเชิดหุ่น",
+     "lv": 99
+    }
+   ]
+  },
+  "canyon": {
+   "name": "ผาหินแดง",
+   "maps": [
+    "canyon",
+    "canyon2",
+    "canyon3",
+    "minecart",
+    "goldsluice",
+    "dustgulch",
+    "floodedmine",
+    "geodehall",
+    "minerscamp",
+    "dryoasis",
+    "antlionpits",
+    "raiderfort"
+   ],
+   "bosses": [
+    {
+     "id": "bartho",
+     "n": "บาร์โธ มือปืนเหมืองร้าง",
+     "lv": 82
+    }
+   ]
+  },
+  "graveyard": {
+   "name": "เนินสุสานโบสถ์ร้าง",
+   "maps": [
+    "graveyard",
+    "graveyard2",
+    "weepgarden",
+    "coffinhollow",
+    "diggervillage",
+    "wreathfield",
+    "giantbones",
+    "keeperhouse"
+   ],
+   "bosses": [
+    {
+     "id": "victor",
+     "n": "วิกเตอร์ นักดาบหลุมศพ",
+     "lv": 40
+    }
+   ]
+  },
+  "lake": {
+   "name": "ทะเลสาบหมอกเงา",
+   "maps": [
+    "lake",
+    "floatvillage",
+    "willows",
+    "shipwreck"
+   ],
+   "bosses": [
+    {
+     "id": "lyria",
+     "n": "ลิเรีย นักร้องในหมอก",
+     "lv": 90
+    }
+   ]
+  },
+  "prime": {
+   "name": "ป่าดึกดำบรรพ์",
+   "maps": [
+    "prime",
+    "prime2",
+    "tarpit",
+    "fernvale",
+    "hotsprings",
+    "ammonbeach",
+    "pteronest",
+    "amberwood"
+   ],
+   "bosses": [
+    {
+     "id": "talon",
+     "n": "ทาลอน อัศวินมังกรรากดำ",
+     "lv": 99
+    }
+   ]
+  },
+  "outer": {
+   "name": "ย่านนอกกำแพง",
+   "maps": [
+    "outer",
+    "nightmarket",
+    "tannery",
+    "moat"
+   ],
+   "bosses": [
+    {
+     "id": "rook",
+     "n": "ร็อค ยามประตูที่ไม่เคยเปลี่ยนเวร",
+     "lv": 84
+    }
+   ]
+  },
+  "isle": {
+   "name": "เกาะกลางทะเลสาบ",
+   "maps": [
+    "isle",
+    "reefs",
+    "lighthouse",
+    "shipgrave"
+   ],
+   "bosses": [
+    {
+     "id": "orla",
+     "n": "ออร์ลา ผู้จุดไฟบนเกาะ",
+     "lv": 94
+    }
+   ]
+  },
+  "marsh": {
+   "name": "บึงกบลำธารใส",
+   "maps": [
+    "marsh",
+    "marsh2",
+    "marsh3",
+    "stiltvillage",
+    "beaverdam",
+    "reedmaze",
+    "eelhut",
+    "logdrive",
+    "springcave",
+    "cascades",
+    "behindfalls",
+    "fallstop"
+   ],
+   "bosses": [
+    {
+     "id": "merrick",
+     "n": "เมอร์ริก ทวนแห่งบึงลึก",
+     "lv": 36
+    }
+   ]
+  },
+  "dark": {
+   "name": "ป่าใต้ที่มืดสนิท",
+   "maps": [
+    "dark",
+    "blackroots",
+    "shadowpath",
+    "treeedge"
+   ],
+   "bosses": [
+    {
+     "id": "nyx",
+     "n": "นิกซ์ คนเลี้ยงภูตดวงไฟ",
+     "lv": 98
+    }
+   ]
+  },
+  "peak": {
+   "name": "ยอดเขาหมอกเหนือ",
+   "maps": [
+    "peak",
+    "snowpines",
+    "icefall",
+    "avalanche"
+   ],
+   "bosses": [
+    {
+     "id": "inga",
+     "n": "อิงกา แม่มดน้ำแข็งเหนือ",
+     "lv": 60
+    }
+   ]
+  },
+  "wind": {
+   "name": "ทุ่งลมหวีดหน้าผา",
+   "maps": [
+    "wind",
+    "wind2",
+    "ropebridge",
+    "eyrie",
+    "heathmoor",
+    "howlpass",
+    "cliffmill",
+    "chainisles"
+   ],
+   "bosses": [
+    {
+     "id": "falk",
+     "n": "ฟัลค์ นักล่าลมหวีด",
+     "lv": 56
+    }
+   ]
+  },
+  "woods": {
+   "name": "ป่าเห็ดเรืองแสง",
+   "maps": [
+    "woods",
+    "woods2",
+    "sporevale",
+    "fallencap",
+    "acorngrove",
+    "hunterlodge",
+    "moonwell",
+    "glowpool"
+   ],
+   "bosses": [
+    {
+     "id": "silas",
+     "n": "ซิลาส จอมเวทสปอร์",
+     "lv": 48
+    }
+   ]
+  },
+  "salt": {
+   "name": "ด่านสะพานเกลือ",
+   "maps": [
+    "salt",
+    "saltflats",
+    "saltdock",
+    "watchtower"
+   ],
+   "bosses": [
+    {
+     "id": "iris",
+     "n": "ไอริส ดาบคู่แห่งด่านเกลือ",
+     "lv": 50
+    }
+   ]
+  },
+  "canal": {
+   "name": "ย่านริมคลอง",
+   "maps": [
+    "canal",
+    "sluicegate",
+    "warehouses",
+    "shipyard"
+   ],
+   "bosses": [
+    {
+     "id": "pip",
+     "n": "พิพ เงาใต้สะพาน",
+     "lv": 88
+    }
+   ]
+  },
+  "meadow": {
+   "name": "ทุ่งหญ้าแสงจันทร์",
+   "maps": [
+    "meadow",
+    "meadow2",
+    "tallgrass",
+    "battlefield",
+    "appleslope",
+    "dandelion",
+    "apiary",
+    "thornrose"
+   ],
+   "bosses": [
+    {
+     "id": "selene",
+     "n": "เซลีน นักธนูใต้เงาจันทร์",
+     "lv": 24
+    }
+   ]
+  },
+  "farm": {
+   "name": "ไร่ฟักทอง",
+   "maps": [
+    "melonfield",
+    "windpump",
+    "curinghouse",
+    "threshing"
+   ],
+   "bosses": [
+    {
+     "id": "harlock",
+     "n": "ฮาร์เวน ผู้เก็บเกี่ยวยามดึก",
+     "lv": 20
+    }
+   ]
+  },
+  "road": {
+   "name": "ถนนผู้อพยพ",
+   "maps": [
+    "road",
+    "refugeecamp",
+    "woodbridge",
+    "wagonvale"
+   ],
+   "bosses": [
+    {
+     "id": "rowan",
+     "n": "โรวัน คนนำทางที่หลงเอง",
+     "lv": 44
+    }
+   ]
+  },
+  "volcano": {
+   "name": "ภูเขาไฟหลับ",
+   "maps": [
+    "volcano",
+    "obsidian",
+    "lavalake",
+    "smokevent"
+   ],
+   "bosses": [
+    {
+     "id": "drakos",
+     "n": "ดราโกส นักรบคลั่งลาวา",
+     "lv": 86
+    }
+   ]
+  },
+  "burnt": {
+   "name": "ป่าไหม้ถ่านคุ",
+   "maps": [
+    "burnt",
+    "stumpfield",
+    "ashvale",
+    "stillburning"
+   ],
+   "bosses": [
+    {
+     "id": "cassian",
+     "n": "แคสเซียน อัศวินถ่านคุ",
+     "lv": 47
+    }
+   ]
+  }
+ }
+}

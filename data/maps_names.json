@@ -1,0 +1,730 @@
+{
+ "camp": {
+  "en": "Forest Camp",
+  "th": "ค่ายกลางป่า"
+ },
+ "meadow": {
+  "en": "Moonlit Meadow",
+  "th": "ทุ่งหญ้าแสงจันทร์"
+ },
+ "woods": {
+  "en": "Glowshroom Forest",
+  "th": "ป่าเห็ดเรืองแสง"
+ },
+ "canyon": {
+  "en": "Red Rock Cliffs",
+  "th": "ผาหินแดง"
+ },
+ "farm": {
+  "en": "Pumpkin Patch",
+  "th": "ไร่ฟักทอง"
+ },
+ "marsh": {
+  "en": "Clearbrook Frog Marsh",
+  "th": "บึงกบลำธารใส"
+ },
+ "graveyard": {
+  "en": "Ruined Chapel Graveyard",
+  "th": "เนินสุสานโบสถ์ร้าง"
+ },
+ "burnt": {
+  "en": "Smoldering Burnt Forest",
+  "th": "ป่าไหม้ถ่านคุ"
+ },
+ "wind": {
+  "en": "Whistlewind Cliff Plains",
+  "th": "ทุ่งลมหวีดหน้าผา"
+ },
+ "prime": {
+  "en": "Primeval Forest",
+  "th": "ป่าดึกดำบรรพ์"
+ },
+ "swamp": {
+  "en": "Poison Mangrove Swamp",
+  "th": "หนองพิษป่าชายเลน"
+ },
+ "lake": {
+  "en": "Shadowmist Lake",
+  "th": "ทะเลสาบหมอกเงา"
+ },
+ "volcano": {
+  "en": "Sleeping Volcano",
+  "th": "ภูเขาไฟหลับ"
+ },
+ "batcave": {
+  "en": "Meadowside Bat Cave",
+  "th": "ถ้ำค้างคาวริมทุ่ง"
+ },
+ "batnest": {
+  "en": "Bat King's Roost",
+  "th": "รังราชาค้างคาว"
+ },
+ "antmine1": {
+  "en": "Ant Mine B1",
+  "th": "เหมืองมด ชั้น B1"
+ },
+ "antmine2": {
+  "en": "Ant Mine B2",
+  "th": "เหมืองมด ชั้น B2"
+ },
+ "antmine3": {
+  "en": "Ant Mine B3 · Queen's Nest",
+  "th": "เหมืองมด ชั้น B3 · รังนางพญา"
+ },
+ "crypt1": {
+  "en": "Catacombs F1",
+  "th": "สุสานใต้ดิน ชั้น 1"
+ },
+ "crypt2": {
+  "en": "Catacombs F2 · King's Chamber",
+  "th": "สุสานใต้ดิน ชั้น 2 · ห้องราชา"
+ },
+ "lavavent1": {
+  "en": "Volcano Crater F1",
+  "th": "ปล่องภูเขาไฟ ชั้น 1"
+ },
+ "lavavent2": {
+  "en": "Volcano Crater F2 · Dragon Den",
+  "th": "ปล่องภูเขาไฟ ชั้น 2 · ถ้ำมังกร"
+ },
+ "road": {
+  "en": "Migrant Road",
+  "th": "ถนนผู้อพยพ"
+ },
+ "salt": {
+  "en": "Salt Bridge Checkpoint",
+  "th": "ด่านสะพานเกลือ"
+ },
+ "peak": {
+  "en": "Northmist Peak",
+  "th": "ยอดเขาหมอกเหนือ"
+ },
+ "nroad": {
+  "en": "Northward Trail",
+  "th": "เส้นทางขึ้นเหนือ"
+ },
+ "outer": {
+  "en": "Outer Wall District",
+  "th": "ย่านนอกกำแพง"
+ },
+ "canal": {
+  "en": "Canal District",
+  "th": "ย่านริมคลอง"
+ },
+ "isle": {
+  "en": "Lake Island",
+  "th": "เกาะกลางทะเลสาบ"
+ },
+ "dark": {
+  "en": "Pitch-Black Southern Forest",
+  "th": "ป่าใต้ที่มืดสนิท"
+ },
+ "cathedral": {
+  "en": "Temple District",
+  "th": "ย่านวิหาร"
+ },
+ "owl1": {
+  "en": "Owl Observatory F1",
+  "th": "หอดูดาวนกฮูก ชั้น 1"
+ },
+ "owl2": {
+  "en": "Owl Observatory F2",
+  "th": "หอดูดาวนกฮูก ชั้น 2"
+ },
+ "owl3": {
+  "en": "Owl Observatory F3 · Star Dome",
+  "th": "หอดูดาวนกฮูก ชั้น 3 · โดมดาว"
+ },
+ "ledger1": {
+  "en": "Temple Ledger Hall F1",
+  "th": "หอบัญชีใต้วิหาร ชั้น 1"
+ },
+ "ledger2": {
+  "en": "Temple Ledger Hall F2 · Ledger Room",
+  "th": "หอบัญชีใต้วิหาร ชั้น 2 · ห้องบัญชี"
+ },
+ "puppet1": {
+  "en": "Temple Puppet Works F1 · Cells",
+  "th": "โรงหุ่นใต้วิหาร ชั้น 1 · ห้องขัง"
+ },
+ "puppet2": {
+  "en": "Temple Puppet Works F2 · Workbench",
+  "th": "โรงหุ่นใต้วิหาร ชั้น 2 · โต๊ะช่าง"
+ },
+ "grave1": {
+  "en": "Star Pit F1 · Glass Floor",
+  "th": "หลุมดาว ชั้น 1 · พื้นแก้ว"
+ },
+ "grave2": {
+  "en": "Star Pit F2 · Heart of the Star",
+  "th": "หลุมดาว ชั้น 2 · ใจกลางดาว"
+ },
+ "bell1": {
+  "en": "Bell Tower F1",
+  "th": "หอระฆัง ชั้น 1"
+ },
+ "bell2": {
+  "en": "Bell Tower F2",
+  "th": "หอระฆัง ชั้น 2"
+ },
+ "bell3": {
+  "en": "Bell Tower F3",
+  "th": "หอระฆัง ชั้น 3"
+ },
+ "bell4": {
+  "en": "Bell Tower F4",
+  "th": "หอระฆัง ชั้น 4"
+ },
+ "bell5": {
+  "en": "Bell Tower F5",
+  "th": "หอระฆัง ชั้น 5"
+ },
+ "bell6": {
+  "en": "Bell Tower F6",
+  "th": "หอระฆัง ชั้น 6"
+ },
+ "bell7": {
+  "en": "Bell Tower F7 · Summit",
+  "th": "หอระฆัง ชั้น 7 · ยอดหอ"
+ },
+ "farm2": {
+  "en": "Abandoned Hillside Farm",
+  "th": "ไร่ร้างหลังเขา"
+ },
+ "meadow2": {
+  "en": "Nightbloom Hill",
+  "th": "เนินดอกไม้กลางคืน"
+ },
+ "marsh2": {
+  "en": "Brook Source",
+  "th": "ต้นลำธาร"
+ },
+ "marsh3": {
+  "en": "Firefly Falls",
+  "th": "น้ำตกหิ่งห้อย"
+ },
+ "graveyard2": {
+  "en": "Old Graveyard Behind the Hill",
+  "th": "สุสานเก่าหลังเนิน"
+ },
+ "woods2": {
+  "en": "Inner Mushroom Forest",
+  "th": "ป่าเห็ดชั้นใน"
+ },
+ "wind2": {
+  "en": "Windborne Rock Isle",
+  "th": "เกาะหินลอยลม"
+ },
+ "swamp2": {
+  "en": "Venom Mother Roots",
+  "th": "รากต้นแม่พิษ"
+ },
+ "canyon2": {
+  "en": "Orange Crystal Deep Mine",
+  "th": "เหมืองลึกผลึกส้ม"
+ },
+ "canyon3": {
+  "en": "Heart of the Canyon",
+  "th": "ใจกลางหุบผา"
+ },
+ "prime2": {
+  "en": "Dragon Egg Lake",
+  "th": "ทะเลสาบไข่มังกร"
+ },
+ "roots1": {
+  "en": "Venom Root Cave B1",
+  "th": "ถ้ำรากแม่พิษ B1"
+ },
+ "roots2": {
+  "en": "Venom Root Cave B2 · Heart",
+  "th": "ถ้ำรากแม่พิษ B2 · หัวใจ"
+ },
+ "cornmaze": {
+  "en": "Corn Maze",
+  "th": "เขาวงกตข้าวโพด"
+ },
+ "pens": {
+  "en": "Abandoned Pens",
+  "th": "คอกสัตว์ร้าง"
+ },
+ "tallgrass": {
+  "en": "Head-High Grassland",
+  "th": "ทุ่งหญ้าสูงท่วมหัว"
+ },
+ "battlefield": {
+  "en": "Old Battlefield",
+  "th": "สนามรบเก่ากลางทุ่ง"
+ },
+ "stiltvillage": {
+  "en": "Abandoned Stilt Village",
+  "th": "หมู่บ้านเรือนเสาร้าง"
+ },
+ "weepgarden": {
+  "en": "Weeping Statue Garden",
+  "th": "สวนรูปปั้นร้องไห้"
+ },
+ "coffinhollow": {
+  "en": "Coffin Mist Hollow",
+  "th": "หุบหมอกโลงศพ"
+ },
+ "sporevale": {
+  "en": "Purple Spore Hollow",
+  "th": "หุบสปอร์ม่วง"
+ },
+ "fallencap": {
+  "en": "Fallen Giant Mushroom",
+  "th": "ต้นเห็ดยักษ์ล้ม"
+ },
+ "blackroots": {
+  "en": "Blackroot Forest",
+  "th": "ป่ารากดำ"
+ },
+ "shadowpath": {
+  "en": "Silent Shadow Path",
+  "th": "ทางเดินเงาไร้เสียง"
+ },
+ "treeedge": {
+  "en": "Dark Tree Forest Edge",
+  "th": "ขอบป่าต้นไม้มืด"
+ },
+ "minecart": {
+  "en": "Hanging Mine Rails",
+  "th": "ทางรางเหมืองแขวน"
+ },
+ "obsidian": {
+  "en": "Obsidian Flats",
+  "th": "ลานหินออบซิเดียน"
+ },
+ "lavalake": {
+  "en": "Cooled Lava Lake",
+  "th": "ทะเลสาบลาวาเย็น"
+ },
+ "smokevent": {
+  "en": "Blacksmoke Vent",
+  "th": "ปากปล่องควันดำ"
+ },
+ "mangrove": {
+  "en": "Tidal Mangrove",
+  "th": "ป่าชายเลนน้ำขึ้น"
+ },
+ "poisonvillage": {
+  "en": "Poison Gatherers' Village",
+  "th": "หมู่บ้านคนเก็บพิษ"
+ },
+ "stumpfield": {
+  "en": "Whitesmoke Stump Field",
+  "th": "ทุ่งตอไม้ควันขาว"
+ },
+ "ashvale": {
+  "en": "Driftash Gorge",
+  "th": "หุบเถ้าลอย"
+ },
+ "stillburning": {
+  "en": "Still-Burning Forest",
+  "th": "ป่าที่ยังไหม้"
+ },
+ "ropebridge": {
+  "en": "Cliff Rope Bridge",
+  "th": "สะพานเชือกข้ามผา"
+ },
+ "eyrie": {
+  "en": "Eagle's Nest Peak",
+  "th": "ยอดรังอินทรี"
+ },
+ "tarpit": {
+  "en": "Tar Bog",
+  "th": "หนองน้ำมันดิน"
+ },
+ "fernvale": {
+  "en": "Giant Fern Gorge",
+  "th": "หุบเฟิร์นยักษ์"
+ },
+ "floatvillage": {
+  "en": "Abandoned Floating Village",
+  "th": "หมู่บ้านลอยน้ำร้าง"
+ },
+ "willows": {
+  "en": "Drowned Willow Forest",
+  "th": "ป่าต้นหลิวจมน้ำ"
+ },
+ "shipwreck": {
+  "en": "Shipwreck in the Mist",
+  "th": "ซากเรือในหมอก"
+ },
+ "reefs": {
+  "en": "Reef Rocks",
+  "th": "แนวหินโสโครก"
+ },
+ "lighthouse": {
+  "en": "Dark Lighthouse Isle",
+  "th": "เกาะประภาคารดับ"
+ },
+ "shipgrave": {
+  "en": "Ship Graveyard Isle",
+  "th": "เกาะสุสานเรือ"
+ },
+ "refugeecamp": {
+  "en": "Abandoned Migrant Camp",
+  "th": "ค่ายผู้อพยพร้าง"
+ },
+ "woodbridge": {
+  "en": "Wooden River Bridge",
+  "th": "สะพานไม้ข้ามแม่น้ำ"
+ },
+ "wagonvale": {
+  "en": "Canyon Cart Road",
+  "th": "ทางเกวียนในหุบ"
+ },
+ "saltflats": {
+  "en": "White Salt Flats",
+  "th": "นาเกลือขาว"
+ },
+ "saltdock": {
+  "en": "Abandoned Salt Wharf",
+  "th": "ท่าเรือเกลือร้าง"
+ },
+ "watchtower": {
+  "en": "Checkpoint Watchtower",
+  "th": "หอสังเกตการณ์ริมด่าน"
+ },
+ "snowpines": {
+  "en": "Snowy Pine Forest",
+  "th": "ป่าสนหิมะ"
+ },
+ "icefall": {
+  "en": "Cracked Glacier",
+  "th": "ธารน้ำแข็งแตก"
+ },
+ "avalanche": {
+  "en": "Avalanche Ridge",
+  "th": "สันเขาหิมะถล่ม"
+ },
+ "silentfarm": {
+  "en": "Silent Farm",
+  "th": "ไร่เงียบงัน"
+ },
+ "roadinn": {
+  "en": "Roadside Inn",
+  "th": "โรงเตี๊ยมกลางทาง"
+ },
+ "travelgrave": {
+  "en": "Travelers' Graveyard",
+  "th": "สุสานคนเดินทาง"
+ },
+ "nightmarket": {
+  "en": "Market of No Morning",
+  "th": "ตลาดเช้าที่ไม่มีเช้า"
+ },
+ "tannery": {
+  "en": "Tannery District",
+  "th": "ย่านโรงฟอกหนัง"
+ },
+ "moat": {
+  "en": "Still Moat",
+  "th": "คูเมืองน้ำนิ่ง"
+ },
+ "sluicegate": {
+  "en": "Old Sluice Gate",
+  "th": "ประตูน้ำเก่า"
+ },
+ "warehouses": {
+  "en": "Waterfront Warehouses",
+  "th": "ย่านโกดังริมน้ำ"
+ },
+ "shipyard": {
+  "en": "Abandoned Shipyard",
+  "th": "อู่ต่อเรือร้าง"
+ },
+ "whitestatues": {
+  "en": "White Statue Garden",
+  "th": "สวนรูปปั้นขาว"
+ },
+ "clocksquare": {
+  "en": "Clock Tower Square",
+  "th": "ลานหอนาฬิกา"
+ },
+ "rooftops": {
+  "en": "City Rooftops",
+  "th": "หลังคาเมือง"
+ },
+ "melonfield": {
+  "en": "Moonlit Melon Patch",
+  "th": "ไร่แตงโมใต้จันทร์"
+ },
+ "windpump": {
+  "en": "Pump Windmill Yard",
+  "th": "ลานกังหันสูบน้ำ"
+ },
+ "curinghouse": {
+  "en": "Abandoned Pumpkin Cellar",
+  "th": "โรงบ่มฟักทองร้าง"
+ },
+ "appleslope": {
+  "en": "Wild Apple Hill",
+  "th": "เนินแอปเปิลป่า"
+ },
+ "dandelion": {
+  "en": "Giant Dandelion Field",
+  "th": "ทุ่งดอกแดนดิไลออนยักษ์"
+ },
+ "apiary": {
+  "en": "Abandoned Apiary",
+  "th": "สวนรังผึ้งร้าง"
+ },
+ "threshing": {
+  "en": "Abandoned Threshing Yard",
+  "th": "ลานนวดข้าวร้าง"
+ },
+ "beaverdam": {
+  "en": "Abandoned Beaver Dam",
+  "th": "เขื่อนบีเวอร์ร้าง"
+ },
+ "reedmaze": {
+  "en": "Head-High Reed Thicket",
+  "th": "ดงกกท่วมหัว"
+ },
+ "eelhut": {
+  "en": "Eel Smokehouse",
+  "th": "กระท่อมรมควันปลาไหล"
+ },
+ "thornrose": {
+  "en": "Thornrose Hill",
+  "th": "เนินกุหลาบหนาม"
+ },
+ "diggervillage": {
+  "en": "Diggers' Village",
+  "th": "หมู่บ้านคนขุดหลุม"
+ },
+ "wreathfield": {
+  "en": "Dried Wreath Field",
+  "th": "ทุ่งพวงหรีดแห้ง"
+ },
+ "giantbones": {
+  "en": "Giant Ribs Gorge",
+  "th": "หุบซี่โครงยักษ์"
+ },
+ "logdrive": {
+  "en": "Logjam Creek",
+  "th": "ลำธารซุงติด"
+ },
+ "springcave": {
+  "en": "Spring Cave",
+  "th": "ถ้ำตาน้ำ"
+ },
+ "acorngrove": {
+  "en": "Giant Oak Forest",
+  "th": "ป่าโอ๊กยักษ์"
+ },
+ "hunterlodge": {
+  "en": "Abandoned Hunter's Cabin",
+  "th": "กระท่อมพรานร้าง"
+ },
+ "moonwell": {
+  "en": "Forest Moon Spring",
+  "th": "บ่อน้ำจันทร์กลางป่า"
+ },
+ "cascades": {
+  "en": "Stepped Falls",
+  "th": "น้ำตกขั้นบันได"
+ },
+ "behindfalls": {
+  "en": "Cave Behind the Falls",
+  "th": "ถ้ำหลังม่านน้ำ"
+ },
+ "fallstop": {
+  "en": "Mistcap Falls Summit",
+  "th": "ยอดน้ำตกหมอกลอย"
+ },
+ "keeperhouse": {
+  "en": "Gravekeeper's House",
+  "th": "บ้านผู้เฝ้าสุสาน"
+ },
+ "glowpool": {
+  "en": "Glowshroom Root Pond",
+  "th": "สระรากเห็ดเรืองแสง"
+ },
+ "heathmoor": {
+  "en": "Purple Heather Moor",
+  "th": "ทุ่งเฮเทอร์ม่วง"
+ },
+ "howlpass": {
+  "en": "Whistling Pillar Pass",
+  "th": "ช่องเขาเสาหินหวีด"
+ },
+ "cliffmill": {
+  "en": "Abandoned Cliffside Windmill",
+  "th": "กังหันลมร้างริมผา"
+ },
+ "chainisles": {
+  "en": "Chained Floating Isle",
+  "th": "เกาะลอยล่ามโซ่"
+ },
+ "hotsprings": {
+  "en": "Primeval Hot Springs",
+  "th": "บ่อน้ำร้อนดึกดำบรรพ์"
+ },
+ "ammonbeach": {
+  "en": "Ammonite Fossil Beach",
+  "th": "หาดซากแอมโมไนต์"
+ },
+ "pteronest": {
+  "en": "Pterosaur Roost Cliff",
+  "th": "ผารังเทอโรซอร์"
+ },
+ "amberwood": {
+  "en": "Amber Sap Forest",
+  "th": "ป่ายางอำพัน"
+ },
+ "bubblepits": {
+  "en": "Boiling Poison Mudpots",
+  "th": "บ่อโคลนพิษเดือด"
+ },
+ "cagetrees": {
+  "en": "Caged Hanging Trees",
+  "th": "ดงต้นไม้แขวนกรง"
+ },
+ "goldsluice": {
+  "en": "Abandoned Gold Sluice",
+  "th": "รางร่อนทองร้าง"
+ },
+ "dustgulch": {
+  "en": "Sandstone Pillar Gorge",
+  "th": "หุบเสาหินทราย"
+ },
+ "pitcherfield": {
+  "en": "Giant Carnivorous Plant Field",
+  "th": "ทุ่งพืชกินแมลงยักษ์"
+ },
+ "cocoonwood": {
+  "en": "Poison Cocoon Forest",
+  "th": "ป่ารังไหมพิษ"
+ },
+ "floodedmine": {
+  "en": "Flooded Mine Pump Room",
+  "th": "ห้องสูบน้ำเหมืองท่วม"
+ },
+ "geodehall": {
+  "en": "Geode Hall",
+  "th": "โถงหินจีโอด"
+ },
+ "minerscamp": {
+  "en": "Underground Workers' Camp",
+  "th": "ค่ายคนงานใต้ดิน"
+ },
+ "dryoasis": {
+  "en": "Dried-Up Oasis",
+  "th": "โอเอซิสแห้งขอด"
+ },
+ "antlionpits": {
+  "en": "Antlion Pit Field",
+  "th": "ทุ่งหลุมแมลงช้าง"
+ },
+ "raiderfort": {
+  "en": "Abandoned Desert Bandit Fort",
+  "th": "ป้อมโจรทะเลทรายร้าง"
+ },
+ "puppetroom": {
+  "en": "Puppet Room",
+  "th": "ห้องหุ่นไม้"
+ },
+ "homefarm": {
+  "en": "Firefly Farm",
+  "th": "ฟาร์มหิ่งห้อย"
+ },
+ "pvp_lake": {
+  "en": "Lake Arena",
+  "th": "เวทีประลองกลางทะเลสาบ"
+ },
+ "flesh": {
+  "en": "Thorn Flesh Burrow",
+  "th": "โพรงเนื้อหนาม"
+ },
+ "gw_roots": {
+  "en": "Rootfire Yard",
+  "th": "ลานรากชิงไฟ"
+ },
+ "gw_ruin": {
+  "en": "Abandoned Travelers' Camp",
+  "th": "ค่ายนักเดินทางร้าง"
+ },
+ "gw_ash": {
+  "en": "Ash Valley",
+  "th": "หุบเขาเถ้า"
+ },
+ "gw_ice": {
+  "en": "Frozen Lake",
+  "th": "ทะเลสาบน้ำแข็ง"
+ },
+ "quarry1": {
+  "en": "Fieldside Quarry F1",
+  "th": "เหมืองหินริมทุ่ง ชั้น 1"
+ },
+ "quarry2": {
+  "en": "Fieldside Quarry F2",
+  "th": "เหมืองหินริมทุ่ง ชั้น 2"
+ },
+ "quarry3": {
+  "en": "Fieldside Quarry F3",
+  "th": "เหมืองหินริมทุ่ง ชั้น 3"
+ },
+ "silver1": {
+  "en": "Deep Silver Shaft B4",
+  "th": "ปล่องเงินลึก ชั้น B4"
+ },
+ "silver2": {
+  "en": "Deep Silver Shaft B5",
+  "th": "ปล่องเงินลึก ชั้น B5"
+ },
+ "meteor1": {
+  "en": "Meteor Shaft F1",
+  "th": "ปล่องดาวตก ชั้น 1"
+ },
+ "meteor2": {
+  "en": "Meteor Shaft F2",
+  "th": "ปล่องดาวตก ชั้น 2"
+ },
+ "meteor3": {
+  "en": "Meteor Shaft F3",
+  "th": "ปล่องดาวตก ชั้น 3"
+ },
+ "meteor4": {
+  "en": "Meteor Shaft F4",
+  "th": "ปล่องดาวตก ชั้น 4"
+ },
+ "meteor5": {
+  "en": "Meteor Shaft F5",
+  "th": "ปล่องดาวตก ชั้น 5"
+ },
+ "meteor6": {
+  "en": "Meteor Shaft F6",
+  "th": "ปล่องดาวตก ชั้น 6"
+ },
+ "meteor7": {
+  "en": "Meteor Shaft F7",
+  "th": "ปล่องดาวตก ชั้น 7"
+ },
+ "elitezone": {
+  "en": "",
+  "th": "แดนปีศาจแดง · Elite Zone"
+ },
+ "nmcarnival": {
+  "en": "",
+  "th": "แดนฝันร้าย · งานวัดฝันร้าย"
+ },
+ "nmsea": {
+  "en": "",
+  "th": "แดนฝันร้าย · ฝันใต้สมุทร"
+ },
+ "nmwax": {
+  "en": "",
+  "th": "แดนฝันร้าย · สุสานเทียนไข"
+ },
+ "nmmirror": {
+  "en": "",
+  "th": "แดนฝันร้าย · สวนกระจกแตก"
+ },
+ "flesh_d": {
+  "en": "",
+  "th": "โพรงเนื้อหนาม · ดันเจี้ยนรายวัน"
+ }
+}

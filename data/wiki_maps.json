@@ -1,0 +1,1586 @@
+{
+ "camp": {
+  "id": "camp",
+  "nTh": "ค่ายกลางป่า",
+  "nEn": "Forest Camp",
+  "lv": "Safe Zone",
+  "lo": 0,
+  "hi": 0,
+  "kind": "camp"
+ },
+ "meadow": {
+  "id": "meadow",
+  "nTh": "ทุ่งหญ้าแสงจันทร์",
+  "nEn": "Moonlit Meadow",
+  "lv": "Lv 8–18",
+  "lo": 8,
+  "hi": 18,
+  "kind": "field"
+ },
+ "woods": {
+  "id": "woods",
+  "nTh": "ป่าเห็ดเรืองแสง",
+  "nEn": "Glowshroom Forest",
+  "lv": "Lv 25–40 · boss Lv 50",
+  "lo": 25,
+  "hi": 40,
+  "kind": "field"
+ },
+ "canyon": {
+  "id": "canyon",
+  "nTh": "ผาหินแดง",
+  "nEn": "Red Rock Cliffs",
+  "lv": "Lv 60–72",
+  "lo": 60,
+  "hi": 72,
+  "kind": "field"
+ },
+ "farm": {
+  "id": "farm",
+  "nTh": "ไร่ฟักทอง",
+  "nEn": "Pumpkin Patch",
+  "lv": "Lv 1–10",
+  "lo": 1,
+  "hi": 10,
+  "kind": "field"
+ },
+ "marsh": {
+  "id": "marsh",
+  "nTh": "บึงกบลำธารใส",
+  "nEn": "Clearbrook Frog Marsh",
+  "lv": "Lv 12–24",
+  "lo": 12,
+  "hi": 24,
+  "kind": "field"
+ },
+ "graveyard": {
+  "id": "graveyard",
+  "nTh": "เนินสุสานโบสถ์ร้าง",
+  "nEn": "Ruined Chapel Graveyard",
+  "lv": "Lv 18–30",
+  "lo": 18,
+  "hi": 30,
+  "kind": "field"
+ },
+ "burnt": {
+  "id": "burnt",
+  "nTh": "ป่าไหม้ถ่านคุ",
+  "nEn": "Smoldering Burnt Forest",
+  "lv": "Lv 35–45",
+  "lo": 35,
+  "hi": 45,
+  "kind": "field"
+ },
+ "wind": {
+  "id": "wind",
+  "nTh": "ทุ่งลมหวีดหน้าผา",
+  "nEn": "Whistlewind Cliff Plains",
+  "lv": "Lv 42–52",
+  "lo": 42,
+  "hi": 52,
+  "kind": "field"
+ },
+ "prime": {
+  "id": "prime",
+  "nTh": "ป่าดึกดำบรรพ์",
+  "nEn": "Primeval Forest",
+  "lv": "Lv 88–99",
+  "lo": 88,
+  "hi": 99,
+  "kind": "field"
+ },
+ "swamp": {
+  "id": "swamp",
+  "nTh": "หนองพิษป่าชายเลน",
+  "nEn": "Poison Mangrove Swamp",
+  "lv": "Lv 50–62",
+  "lo": 50,
+  "hi": 62,
+  "kind": "field"
+ },
+ "lake": {
+  "id": "lake",
+  "nTh": "ทะเลสาบหมอกเงา",
+  "nEn": "Shadowmist Lake",
+  "lv": "Lv 78–90",
+  "lo": 78,
+  "hi": 90,
+  "kind": "field"
+ },
+ "volcano": {
+  "id": "volcano",
+  "nTh": "ภูเขาไฟหลับ",
+  "nEn": "Sleeping Volcano",
+  "lv": "Lv 70–82",
+  "lo": 70,
+  "hi": 82,
+  "kind": "field"
+ },
+ "batcave": {
+  "id": "batcave",
+  "nTh": "ถ้ำค้างคาวริมทุ่ง",
+  "nEn": "Meadowside Bat Cave",
+  "lv": "Lv 8–16",
+  "lo": 8,
+  "hi": 16,
+  "kind": "dungeon"
+ },
+ "batnest": {
+  "id": "batnest",
+  "nTh": "รังราชาค้างคาว",
+  "nEn": "Bat King's Roost",
+  "lv": "Lv 16–22 · Secret dungeon",
+  "lo": 16,
+  "hi": 22,
+  "kind": "dungeon"
+ },
+ "antmine1": {
+  "id": "antmine1",
+  "nTh": "เหมืองมด ชั้น B1",
+  "nEn": "Ant Mine B1",
+  "lv": "Lv 15–25",
+  "lo": 15,
+  "hi": 25,
+  "kind": "dungeon"
+ },
+ "antmine2": {
+  "id": "antmine2",
+  "nTh": "เหมืองมด ชั้น B2",
+  "nEn": "Ant Mine B2",
+  "lv": "Lv 25–38",
+  "lo": 25,
+  "hi": 38,
+  "kind": "dungeon"
+ },
+ "antmine3": {
+  "id": "antmine3",
+  "nTh": "เหมืองมด ชั้น B3 · รังนางพญา",
+  "nEn": "Ant Mine B3 · Queen's Nest",
+  "lv": "Lv 38–50 · Boss Lv 50",
+  "lo": 38,
+  "hi": 50,
+  "kind": "dungeon"
+ },
+ "crypt1": {
+  "id": "crypt1",
+  "nTh": "สุสานใต้ดิน ชั้น 1",
+  "nEn": "Catacombs F1",
+  "lv": "Lv 34–44",
+  "lo": 34,
+  "hi": 44,
+  "kind": "dungeon"
+ },
+ "crypt2": {
+  "id": "crypt2",
+  "nTh": "สุสานใต้ดิน ชั้น 2 · ห้องราชา",
+  "nEn": "Catacombs F2 · King's Chamber",
+  "lv": "Lv 44–52 · Boss Lv 55",
+  "lo": 44,
+  "hi": 52,
+  "kind": "dungeon"
+ },
+ "lavavent1": {
+  "id": "lavavent1",
+  "nTh": "ปล่องภูเขาไฟ ชั้น 1",
+  "nEn": "Volcano Crater F1",
+  "lv": "Lv 80–90",
+  "lo": 80,
+  "hi": 90,
+  "kind": "dungeon"
+ },
+ "lavavent2": {
+  "id": "lavavent2",
+  "nTh": "ปล่องภูเขาไฟ ชั้น 2 · ถ้ำมังกร",
+  "nEn": "Volcano Crater F2 · Dragon Den",
+  "lv": "Lv 90–99 · Boss Lv 99",
+  "lo": 90,
+  "hi": 99,
+  "kind": "dungeon"
+ },
+ "road": {
+  "id": "road",
+  "nTh": "ถนนผู้อพยพ",
+  "nEn": "Migrant Road",
+  "lv": "Lv 32–42",
+  "lo": 32,
+  "hi": 42,
+  "kind": "field"
+ },
+ "salt": {
+  "id": "salt",
+  "nTh": "ด่านสะพานเกลือ",
+  "nEn": "Salt Bridge Checkpoint",
+  "lv": "Lv 36–48",
+  "lo": 36,
+  "hi": 48,
+  "kind": "field"
+ },
+ "peak": {
+  "id": "peak",
+  "nTh": "ยอดเขาหมอกเหนือ",
+  "nEn": "Northmist Peak",
+  "lv": "Lv 46–58",
+  "lo": 46,
+  "hi": 58,
+  "kind": "field"
+ },
+ "nroad": {
+  "id": "nroad",
+  "nTh": "เส้นทางขึ้นเหนือ",
+  "nEn": "Northward Trail",
+  "lv": "Lv 60–72",
+  "lo": 60,
+  "hi": 72,
+  "kind": "field"
+ },
+ "outer": {
+  "id": "outer",
+  "nTh": "ย่านนอกกำแพง",
+  "nEn": "Outer Wall District",
+  "lv": "Lv 68–82",
+  "lo": 68,
+  "hi": 82,
+  "kind": "field"
+ },
+ "canal": {
+  "id": "canal",
+  "nTh": "ย่านริมคลอง",
+  "nEn": "Canal District",
+  "lv": "Lv 74–86",
+  "lo": 74,
+  "hi": 86,
+  "kind": "field"
+ },
+ "isle": {
+  "id": "isle",
+  "nTh": "เกาะกลางทะเลสาบ",
+  "nEn": "Lake Island",
+  "lv": "Lv 84–92",
+  "lo": 84,
+  "hi": 92,
+  "kind": "field"
+ },
+ "dark": {
+  "id": "dark",
+  "nTh": "ป่าใต้ที่มืดสนิท",
+  "nEn": "Pitch-Black Southern Forest",
+  "lv": "Lv 86–96",
+  "lo": 86,
+  "hi": 96,
+  "kind": "field"
+ },
+ "cathedral": {
+  "id": "cathedral",
+  "nTh": "ย่านวิหาร",
+  "nEn": "Temple District",
+  "lv": "Lv 92–99",
+  "lo": 92,
+  "hi": 99,
+  "kind": "field"
+ },
+ "owl1": {
+  "id": "owl1",
+  "nTh": "หอดูดาวนกฮูก ชั้น 1",
+  "nEn": "Owl Observatory F1",
+  "lv": "Lv 50–54",
+  "lo": 50,
+  "hi": 54,
+  "kind": "dungeon"
+ },
+ "owl2": {
+  "id": "owl2",
+  "nTh": "หอดูดาวนกฮูก ชั้น 2",
+  "nEn": "Owl Observatory F2",
+  "lv": "Lv 53–56",
+  "lo": 53,
+  "hi": 56,
+  "kind": "dungeon"
+ },
+ "owl3": {
+  "id": "owl3",
+  "nTh": "หอดูดาวนกฮูก ชั้น 3 · โดมดาว",
+  "nEn": "Owl Observatory F3 · Star Dome",
+  "lv": "Lv 55–58 · Boss Lv 58",
+  "lo": 55,
+  "hi": 58,
+  "kind": "dungeon"
+ },
+ "ledger1": {
+  "id": "ledger1",
+  "nTh": "หอบัญชีใต้วิหาร ชั้น 1",
+  "nEn": "Temple Ledger Hall F1",
+  "lv": "Lv 78–83",
+  "lo": 78,
+  "hi": 83,
+  "kind": "dungeon"
+ },
+ "ledger2": {
+  "id": "ledger2",
+  "nTh": "หอบัญชีใต้วิหาร ชั้น 2 · ห้องบัญชี",
+  "nEn": "Temple Ledger Hall F2 · Ledger Room",
+  "lv": "Lv 82–88 · Boss Lv 88",
+  "lo": 82,
+  "hi": 88,
+  "kind": "dungeon"
+ },
+ "puppet1": {
+  "id": "puppet1",
+  "nTh": "โรงหุ่นใต้วิหาร ชั้น 1 · ห้องขัง",
+  "nEn": "Temple Puppet Works F1 · Cells",
+  "lv": "Lv 88–91",
+  "lo": 88,
+  "hi": 91,
+  "kind": "dungeon"
+ },
+ "puppet2": {
+  "id": "puppet2",
+  "nTh": "โรงหุ่นใต้วิหาร ชั้น 2 · โต๊ะช่าง",
+  "nEn": "Temple Puppet Works F2 · Workbench",
+  "lv": "Lv 90–94",
+  "lo": 90,
+  "hi": 94,
+  "kind": "dungeon"
+ },
+ "grave1": {
+  "id": "grave1",
+  "nTh": "หลุมดาว ชั้น 1 · พื้นแก้ว",
+  "nEn": "Star Pit F1 · Glass Floor",
+  "lv": "Lv 97–99",
+  "lo": 97,
+  "hi": 99,
+  "kind": "dungeon"
+ },
+ "grave2": {
+  "id": "grave2",
+  "nTh": "หลุมดาว ชั้น 2 · ใจกลางดาว",
+  "nEn": "Star Pit F2 · Heart of the Star",
+  "lv": "Lv 99 · World Boss",
+  "lo": 99,
+  "hi": 99,
+  "kind": "dungeon"
+ },
+ "bell1": {
+  "id": "bell1",
+  "nTh": "หอระฆัง ชั้น 1",
+  "nEn": "Bell Tower F1",
+  "lv": "Lv 94–96",
+  "lo": 94,
+  "hi": 96,
+  "kind": "dungeon"
+ },
+ "bell2": {
+  "id": "bell2",
+  "nTh": "หอระฆัง ชั้น 2",
+  "nEn": "Bell Tower F2",
+  "lv": "Lv 95–97",
+  "lo": 95,
+  "hi": 97,
+  "kind": "dungeon"
+ },
+ "bell3": {
+  "id": "bell3",
+  "nTh": "หอระฆัง ชั้น 3",
+  "nEn": "Bell Tower F3",
+  "lv": "Lv 96–98",
+  "lo": 96,
+  "hi": 98,
+  "kind": "dungeon"
+ },
+ "bell4": {
+  "id": "bell4",
+  "nTh": "หอระฆัง ชั้น 4",
+  "nEn": "Bell Tower F4",
+  "lv": "Lv 97–99",
+  "lo": 97,
+  "hi": 99,
+  "kind": "dungeon"
+ },
+ "bell5": {
+  "id": "bell5",
+  "nTh": "หอระฆัง ชั้น 5",
+  "nEn": "Bell Tower F5",
+  "lv": "Lv 98–99",
+  "lo": 98,
+  "hi": 99,
+  "kind": "dungeon"
+ },
+ "bell6": {
+  "id": "bell6",
+  "nTh": "หอระฆัง ชั้น 6",
+  "nEn": "Bell Tower F6",
+  "lv": "Lv 99–99",
+  "lo": 99,
+  "hi": 99,
+  "kind": "dungeon"
+ },
+ "bell7": {
+  "id": "bell7",
+  "nTh": "หอระฆัง ชั้น 7 · ยอดหอ",
+  "nEn": "Bell Tower F7 · Summit",
+  "lv": "Lv 99–99 · Boss Lv 99",
+  "lo": 99,
+  "hi": 99,
+  "kind": "dungeon"
+ },
+ "farm2": {
+  "id": "farm2",
+  "nTh": "ไร่ร้างหลังเขา",
+  "nEn": "Abandoned Hillside Farm",
+  "lv": "Lv 10–18",
+  "lo": 10,
+  "hi": 18,
+  "kind": "field"
+ },
+ "meadow2": {
+  "id": "meadow2",
+  "nTh": "เนินดอกไม้กลางคืน",
+  "nEn": "Nightbloom Hill",
+  "lv": "Lv 14–22",
+  "lo": 14,
+  "hi": 22,
+  "kind": "field"
+ },
+ "marsh2": {
+  "id": "marsh2",
+  "nTh": "ต้นลำธาร",
+  "nEn": "Brook Source",
+  "lv": "Lv 20–28",
+  "lo": 20,
+  "hi": 28,
+  "kind": "field"
+ },
+ "marsh3": {
+  "id": "marsh3",
+  "nTh": "น้ำตกหิ่งห้อย",
+  "nEn": "Firefly Falls",
+  "lv": "Lv 26–34 · Boss Lv 34",
+  "lo": 26,
+  "hi": 34,
+  "kind": "field"
+ },
+ "graveyard2": {
+  "id": "graveyard2",
+  "nTh": "สุสานเก่าหลังเนิน",
+  "nEn": "Old Graveyard Behind the Hill",
+  "lv": "Lv 28–38",
+  "lo": 28,
+  "hi": 38,
+  "kind": "field"
+ },
+ "woods2": {
+  "id": "woods2",
+  "nTh": "ป่าเห็ดชั้นใน",
+  "nEn": "Inner Mushroom Forest",
+  "lv": "Lv 36–46",
+  "lo": 36,
+  "hi": 46,
+  "kind": "field"
+ },
+ "wind2": {
+  "id": "wind2",
+  "nTh": "เกาะหินลอยลม",
+  "nEn": "Windborne Rock Isle",
+  "lv": "Lv 44–54",
+  "lo": 44,
+  "hi": 54,
+  "kind": "field"
+ },
+ "swamp2": {
+  "id": "swamp2",
+  "nTh": "รากต้นแม่พิษ",
+  "nEn": "Venom Mother Roots",
+  "lv": "Lv 56–66",
+  "lo": 56,
+  "hi": 66,
+  "kind": "field"
+ },
+ "canyon2": {
+  "id": "canyon2",
+  "nTh": "เหมืองลึกผลึกส้ม",
+  "nEn": "Orange Crystal Deep Mine",
+  "lv": "Lv 62–72",
+  "lo": 62,
+  "hi": 72,
+  "kind": "field"
+ },
+ "canyon3": {
+  "id": "canyon3",
+  "nTh": "ใจกลางหุบผา",
+  "nEn": "Heart of the Canyon",
+  "lv": "Lv 70–80 · Boss Lv 80",
+  "lo": 70,
+  "hi": 80,
+  "kind": "field"
+ },
+ "prime2": {
+  "id": "prime2",
+  "nTh": "ทะเลสาบไข่มังกร",
+  "nEn": "Dragon Egg Lake",
+  "lv": "Lv 88–98 · Boss Lv 98",
+  "lo": 88,
+  "hi": 98,
+  "kind": "field"
+ },
+ "roots1": {
+  "id": "roots1",
+  "nTh": "ถ้ำรากแม่พิษ B1",
+  "nEn": "Venom Root Cave B1",
+  "lv": "Lv 62–68",
+  "lo": 62,
+  "hi": 68,
+  "kind": "dungeon"
+ },
+ "roots2": {
+  "id": "roots2",
+  "nTh": "ถ้ำรากแม่พิษ B2 · หัวใจ",
+  "nEn": "Venom Root Cave B2 · Heart",
+  "lv": "Lv 68–74 · Boss Lv 75",
+  "lo": 68,
+  "hi": 74,
+  "kind": "dungeon"
+ },
+ "cornmaze": {
+  "id": "cornmaze",
+  "nTh": "เขาวงกตข้าวโพด",
+  "nEn": "Corn Maze",
+  "lv": "Lv 10–18",
+  "lo": 10,
+  "hi": 18,
+  "kind": "field"
+ },
+ "pens": {
+  "id": "pens",
+  "nTh": "คอกสัตว์ร้าง",
+  "nEn": "Abandoned Pens",
+  "lv": "Lv 10–18",
+  "lo": 10,
+  "hi": 18,
+  "kind": "field"
+ },
+ "tallgrass": {
+  "id": "tallgrass",
+  "nTh": "ทุ่งหญ้าสูงท่วมหัว",
+  "nEn": "Head-High Grassland",
+  "lv": "Lv 14–22",
+  "lo": 14,
+  "hi": 22,
+  "kind": "field"
+ },
+ "battlefield": {
+  "id": "battlefield",
+  "nTh": "สนามรบเก่ากลางทุ่ง",
+  "nEn": "Old Battlefield",
+  "lv": "Lv 14–22",
+  "lo": 14,
+  "hi": 22,
+  "kind": "field"
+ },
+ "stiltvillage": {
+  "id": "stiltvillage",
+  "nTh": "หมู่บ้านเรือนเสาร้าง",
+  "nEn": "Abandoned Stilt Village",
+  "lv": "Lv 20–28",
+  "lo": 20,
+  "hi": 28,
+  "kind": "field"
+ },
+ "weepgarden": {
+  "id": "weepgarden",
+  "nTh": "สวนรูปปั้นร้องไห้",
+  "nEn": "Weeping Statue Garden",
+  "lv": "Lv 28–38",
+  "lo": 28,
+  "hi": 38,
+  "kind": "field"
+ },
+ "coffinhollow": {
+  "id": "coffinhollow",
+  "nTh": "หุบหมอกโลงศพ",
+  "nEn": "Coffin Mist Hollow",
+  "lv": "Lv 28–38",
+  "lo": 28,
+  "hi": 38,
+  "kind": "field"
+ },
+ "sporevale": {
+  "id": "sporevale",
+  "nTh": "หุบสปอร์ม่วง",
+  "nEn": "Purple Spore Hollow",
+  "lv": "Lv 36–46",
+  "lo": 36,
+  "hi": 46,
+  "kind": "field"
+ },
+ "fallencap": {
+  "id": "fallencap",
+  "nTh": "ต้นเห็ดยักษ์ล้ม",
+  "nEn": "Fallen Giant Mushroom",
+  "lv": "Lv 36–46",
+  "lo": 36,
+  "hi": 46,
+  "kind": "field"
+ },
+ "blackroots": {
+  "id": "blackroots",
+  "nTh": "ป่ารากดำ",
+  "nEn": "Blackroot Forest",
+  "lv": "Lv 86–96",
+  "lo": 86,
+  "hi": 96,
+  "kind": "field"
+ },
+ "shadowpath": {
+  "id": "shadowpath",
+  "nTh": "ทางเดินเงาไร้เสียง",
+  "nEn": "Silent Shadow Path",
+  "lv": "Lv 86–96",
+  "lo": 86,
+  "hi": 96,
+  "kind": "field"
+ },
+ "treeedge": {
+  "id": "treeedge",
+  "nTh": "ขอบป่าต้นไม้มืด",
+  "nEn": "Dark Tree Forest Edge",
+  "lv": "Lv 86–96",
+  "lo": 86,
+  "hi": 96,
+  "kind": "field"
+ },
+ "minecart": {
+  "id": "minecart",
+  "nTh": "ทางรางเหมืองแขวน",
+  "nEn": "Hanging Mine Rails",
+  "lv": "Lv 55–78",
+  "lo": 55,
+  "hi": 78,
+  "kind": "field"
+ },
+ "obsidian": {
+  "id": "obsidian",
+  "nTh": "ลานหินออบซิเดียน",
+  "nEn": "Obsidian Flats",
+  "lv": "Lv 66–84",
+  "lo": 66,
+  "hi": 84,
+  "kind": "field"
+ },
+ "lavalake": {
+  "id": "lavalake",
+  "nTh": "ทะเลสาบลาวาเย็น",
+  "nEn": "Cooled Lava Lake",
+  "lv": "Lv 66–84",
+  "lo": 66,
+  "hi": 84,
+  "kind": "field"
+ },
+ "smokevent": {
+  "id": "smokevent",
+  "nTh": "ปากปล่องควันดำ",
+  "nEn": "Blacksmoke Vent",
+  "lv": "Lv 66–84",
+  "lo": 66,
+  "hi": 84,
+  "kind": "field"
+ },
+ "mangrove": {
+  "id": "mangrove",
+  "nTh": "ป่าชายเลนน้ำขึ้น",
+  "nEn": "Tidal Mangrove",
+  "lv": "Lv 48–62",
+  "lo": 48,
+  "hi": 62,
+  "kind": "field"
+ },
+ "poisonvillage": {
+  "id": "poisonvillage",
+  "nTh": "หมู่บ้านคนเก็บพิษ",
+  "nEn": "Poison Gatherers' Village",
+  "lv": "Lv 56–66",
+  "lo": 56,
+  "hi": 66,
+  "kind": "field"
+ },
+ "stumpfield": {
+  "id": "stumpfield",
+  "nTh": "ทุ่งตอไม้ควันขาว",
+  "nEn": "Whitesmoke Stump Field",
+  "lv": "Lv 30–45",
+  "lo": 30,
+  "hi": 45,
+  "kind": "field"
+ },
+ "ashvale": {
+  "id": "ashvale",
+  "nTh": "หุบเถ้าลอย",
+  "nEn": "Driftash Gorge",
+  "lv": "Lv 30–45",
+  "lo": 30,
+  "hi": 45,
+  "kind": "field"
+ },
+ "stillburning": {
+  "id": "stillburning",
+  "nTh": "ป่าที่ยังไหม้",
+  "nEn": "Still-Burning Forest",
+  "lv": "Lv 30–45",
+  "lo": 30,
+  "hi": 45,
+  "kind": "field"
+ },
+ "ropebridge": {
+  "id": "ropebridge",
+  "nTh": "สะพานเชือกข้ามผา",
+  "nEn": "Cliff Rope Bridge",
+  "lv": "Lv 44–54",
+  "lo": 44,
+  "hi": 54,
+  "kind": "field"
+ },
+ "eyrie": {
+  "id": "eyrie",
+  "nTh": "ยอดรังอินทรี",
+  "nEn": "Eagle's Nest Peak",
+  "lv": "Lv 44–54",
+  "lo": 44,
+  "hi": 54,
+  "kind": "field"
+ },
+ "tarpit": {
+  "id": "tarpit",
+  "nTh": "หนองน้ำมันดิน",
+  "nEn": "Tar Bog",
+  "lv": "Lv 72–92",
+  "lo": 72,
+  "hi": 92,
+  "kind": "field"
+ },
+ "fernvale": {
+  "id": "fernvale",
+  "nTh": "หุบเฟิร์นยักษ์",
+  "nEn": "Giant Fern Gorge",
+  "lv": "Lv 72–92",
+  "lo": 72,
+  "hi": 92,
+  "kind": "field"
+ },
+ "floatvillage": {
+  "id": "floatvillage",
+  "nTh": "หมู่บ้านลอยน้ำร้าง",
+  "nEn": "Abandoned Floating Village",
+  "lv": "Lv 70–88",
+  "lo": 70,
+  "hi": 88,
+  "kind": "field"
+ },
+ "willows": {
+  "id": "willows",
+  "nTh": "ป่าต้นหลิวจมน้ำ",
+  "nEn": "Drowned Willow Forest",
+  "lv": "Lv 70–88",
+  "lo": 70,
+  "hi": 88,
+  "kind": "field"
+ },
+ "shipwreck": {
+  "id": "shipwreck",
+  "nTh": "ซากเรือในหมอก",
+  "nEn": "Shipwreck in the Mist",
+  "lv": "Lv 70–88",
+  "lo": 70,
+  "hi": 88,
+  "kind": "field"
+ },
+ "reefs": {
+  "id": "reefs",
+  "nTh": "แนวหินโสโครก",
+  "nEn": "Reef Rocks",
+  "lv": "Lv 84–92",
+  "lo": 84,
+  "hi": 92,
+  "kind": "field"
+ },
+ "lighthouse": {
+  "id": "lighthouse",
+  "nTh": "เกาะประภาคารดับ",
+  "nEn": "Dark Lighthouse Isle",
+  "lv": "Lv 84–92",
+  "lo": 84,
+  "hi": 92,
+  "kind": "field"
+ },
+ "shipgrave": {
+  "id": "shipgrave",
+  "nTh": "เกาะสุสานเรือ",
+  "nEn": "Ship Graveyard Isle",
+  "lv": "Lv 84–92",
+  "lo": 84,
+  "hi": 92,
+  "kind": "field"
+ },
+ "refugeecamp": {
+  "id": "refugeecamp",
+  "nTh": "ค่ายผู้อพยพร้าง",
+  "nEn": "Abandoned Migrant Camp",
+  "lv": "Lv 32–42",
+  "lo": 32,
+  "hi": 42,
+  "kind": "field"
+ },
+ "woodbridge": {
+  "id": "woodbridge",
+  "nTh": "สะพานไม้ข้ามแม่น้ำ",
+  "nEn": "Wooden River Bridge",
+  "lv": "Lv 32–42",
+  "lo": 32,
+  "hi": 42,
+  "kind": "field"
+ },
+ "wagonvale": {
+  "id": "wagonvale",
+  "nTh": "ทางเกวียนในหุบ",
+  "nEn": "Canyon Cart Road",
+  "lv": "Lv 32–42",
+  "lo": 32,
+  "hi": 42,
+  "kind": "field"
+ },
+ "saltflats": {
+  "id": "saltflats",
+  "nTh": "นาเกลือขาว",
+  "nEn": "White Salt Flats",
+  "lv": "Lv 36–48",
+  "lo": 36,
+  "hi": 48,
+  "kind": "field"
+ },
+ "saltdock": {
+  "id": "saltdock",
+  "nTh": "ท่าเรือเกลือร้าง",
+  "nEn": "Abandoned Salt Wharf",
+  "lv": "Lv 36–48",
+  "lo": 36,
+  "hi": 48,
+  "kind": "field"
+ },
+ "watchtower": {
+  "id": "watchtower",
+  "nTh": "หอสังเกตการณ์ริมด่าน",
+  "nEn": "Checkpoint Watchtower",
+  "lv": "Lv 36–48",
+  "lo": 36,
+  "hi": 48,
+  "kind": "field"
+ },
+ "snowpines": {
+  "id": "snowpines",
+  "nTh": "ป่าสนหิมะ",
+  "nEn": "Snowy Pine Forest",
+  "lv": "Lv 46–58",
+  "lo": 46,
+  "hi": 58,
+  "kind": "field"
+ },
+ "icefall": {
+  "id": "icefall",
+  "nTh": "ธารน้ำแข็งแตก",
+  "nEn": "Cracked Glacier",
+  "lv": "Lv 46–58",
+  "lo": 46,
+  "hi": 58,
+  "kind": "field"
+ },
+ "avalanche": {
+  "id": "avalanche",
+  "nTh": "สันเขาหิมะถล่ม",
+  "nEn": "Avalanche Ridge",
+  "lv": "Lv 46–58",
+  "lo": 46,
+  "hi": 58,
+  "kind": "field"
+ },
+ "silentfarm": {
+  "id": "silentfarm",
+  "nTh": "ไร่เงียบงัน",
+  "nEn": "Silent Farm",
+  "lv": "Lv 60–72",
+  "lo": 60,
+  "hi": 72,
+  "kind": "field"
+ },
+ "roadinn": {
+  "id": "roadinn",
+  "nTh": "โรงเตี๊ยมกลางทาง",
+  "nEn": "Roadside Inn",
+  "lv": "Lv 60–72",
+  "lo": 60,
+  "hi": 72,
+  "kind": "field"
+ },
+ "travelgrave": {
+  "id": "travelgrave",
+  "nTh": "สุสานคนเดินทาง",
+  "nEn": "Travelers' Graveyard",
+  "lv": "Lv 60–72",
+  "lo": 60,
+  "hi": 72,
+  "kind": "field"
+ },
+ "nightmarket": {
+  "id": "nightmarket",
+  "nTh": "ตลาดเช้าที่ไม่มีเช้า",
+  "nEn": "Market of No Morning",
+  "lv": "Lv 68–82",
+  "lo": 68,
+  "hi": 82,
+  "kind": "field"
+ },
+ "tannery": {
+  "id": "tannery",
+  "nTh": "ย่านโรงฟอกหนัง",
+  "nEn": "Tannery District",
+  "lv": "Lv 68–82",
+  "lo": 68,
+  "hi": 82,
+  "kind": "field"
+ },
+ "moat": {
+  "id": "moat",
+  "nTh": "คูเมืองน้ำนิ่ง",
+  "nEn": "Still Moat",
+  "lv": "Lv 68–82",
+  "lo": 68,
+  "hi": 82,
+  "kind": "field"
+ },
+ "sluicegate": {
+  "id": "sluicegate",
+  "nTh": "ประตูน้ำเก่า",
+  "nEn": "Old Sluice Gate",
+  "lv": "Lv 74–86",
+  "lo": 74,
+  "hi": 86,
+  "kind": "field"
+ },
+ "warehouses": {
+  "id": "warehouses",
+  "nTh": "ย่านโกดังริมน้ำ",
+  "nEn": "Waterfront Warehouses",
+  "lv": "Lv 74–86",
+  "lo": 74,
+  "hi": 86,
+  "kind": "field"
+ },
+ "shipyard": {
+  "id": "shipyard",
+  "nTh": "อู่ต่อเรือร้าง",
+  "nEn": "Abandoned Shipyard",
+  "lv": "Lv 74–86",
+  "lo": 74,
+  "hi": 86,
+  "kind": "field"
+ },
+ "whitestatues": {
+  "id": "whitestatues",
+  "nTh": "สวนรูปปั้นขาว",
+  "nEn": "White Statue Garden",
+  "lv": "Lv 92–99",
+  "lo": 92,
+  "hi": 99,
+  "kind": "field"
+ },
+ "clocksquare": {
+  "id": "clocksquare",
+  "nTh": "ลานหอนาฬิกา",
+  "nEn": "Clock Tower Square",
+  "lv": "Lv 92–99",
+  "lo": 92,
+  "hi": 99,
+  "kind": "field"
+ },
+ "rooftops": {
+  "id": "rooftops",
+  "nTh": "หลังคาเมือง",
+  "nEn": "City Rooftops",
+  "lv": "Lv 92–99",
+  "lo": 92,
+  "hi": 99,
+  "kind": "field"
+ },
+ "melonfield": {
+  "id": "melonfield",
+  "nTh": "ไร่แตงโมใต้จันทร์",
+  "nEn": "Moonlit Melon Patch",
+  "lv": "Lv 3–10",
+  "lo": 3,
+  "hi": 10,
+  "kind": "field"
+ },
+ "windpump": {
+  "id": "windpump",
+  "nTh": "ลานกังหันสูบน้ำ",
+  "nEn": "Pump Windmill Yard",
+  "lv": "Lv 3–10",
+  "lo": 3,
+  "hi": 10,
+  "kind": "field"
+ },
+ "curinghouse": {
+  "id": "curinghouse",
+  "nTh": "โรงบ่มฟักทองร้าง",
+  "nEn": "Abandoned Pumpkin Cellar",
+  "lv": "Lv 3–10",
+  "lo": 3,
+  "hi": 10,
+  "kind": "field"
+ },
+ "appleslope": {
+  "id": "appleslope",
+  "nTh": "เนินแอปเปิลป่า",
+  "nEn": "Wild Apple Hill",
+  "lv": "Lv 8–18",
+  "lo": 8,
+  "hi": 18,
+  "kind": "field"
+ },
+ "dandelion": {
+  "id": "dandelion",
+  "nTh": "ทุ่งดอกแดนดิไลออนยักษ์",
+  "nEn": "Giant Dandelion Field",
+  "lv": "Lv 8–18",
+  "lo": 8,
+  "hi": 18,
+  "kind": "field"
+ },
+ "apiary": {
+  "id": "apiary",
+  "nTh": "สวนรังผึ้งร้าง",
+  "nEn": "Abandoned Apiary",
+  "lv": "Lv 8–18",
+  "lo": 8,
+  "hi": 18,
+  "kind": "field"
+ },
+ "threshing": {
+  "id": "threshing",
+  "nTh": "ลานนวดข้าวร้าง",
+  "nEn": "Abandoned Threshing Yard",
+  "lv": "Lv 10–18",
+  "lo": 10,
+  "hi": 18,
+  "kind": "field"
+ },
+ "beaverdam": {
+  "id": "beaverdam",
+  "nTh": "เขื่อนบีเวอร์ร้าง",
+  "nEn": "Abandoned Beaver Dam",
+  "lv": "Lv 12–24",
+  "lo": 12,
+  "hi": 24,
+  "kind": "field"
+ },
+ "reedmaze": {
+  "id": "reedmaze",
+  "nTh": "ดงกกท่วมหัว",
+  "nEn": "Head-High Reed Thicket",
+  "lv": "Lv 12–24",
+  "lo": 12,
+  "hi": 24,
+  "kind": "field"
+ },
+ "eelhut": {
+  "id": "eelhut",
+  "nTh": "กระท่อมรมควันปลาไหล",
+  "nEn": "Eel Smokehouse",
+  "lv": "Lv 12–24",
+  "lo": 12,
+  "hi": 24,
+  "kind": "field"
+ },
+ "thornrose": {
+  "id": "thornrose",
+  "nTh": "เนินกุหลาบหนาม",
+  "nEn": "Thornrose Hill",
+  "lv": "Lv 14–22",
+  "lo": 14,
+  "hi": 22,
+  "kind": "field"
+ },
+ "diggervillage": {
+  "id": "diggervillage",
+  "nTh": "หมู่บ้านคนขุดหลุม",
+  "nEn": "Diggers' Village",
+  "lv": "Lv 18–32",
+  "lo": 18,
+  "hi": 32,
+  "kind": "field"
+ },
+ "wreathfield": {
+  "id": "wreathfield",
+  "nTh": "ทุ่งพวงหรีดแห้ง",
+  "nEn": "Dried Wreath Field",
+  "lv": "Lv 18–32",
+  "lo": 18,
+  "hi": 32,
+  "kind": "field"
+ },
+ "giantbones": {
+  "id": "giantbones",
+  "nTh": "หุบซี่โครงยักษ์",
+  "nEn": "Giant Ribs Gorge",
+  "lv": "Lv 18–32",
+  "lo": 18,
+  "hi": 32,
+  "kind": "field"
+ },
+ "logdrive": {
+  "id": "logdrive",
+  "nTh": "ลำธารซุงติด",
+  "nEn": "Logjam Creek",
+  "lv": "Lv 20–28",
+  "lo": 20,
+  "hi": 28,
+  "kind": "field"
+ },
+ "springcave": {
+  "id": "springcave",
+  "nTh": "ถ้ำตาน้ำ",
+  "nEn": "Spring Cave",
+  "lv": "Lv 20–28",
+  "lo": 20,
+  "hi": 28,
+  "kind": "field"
+ },
+ "acorngrove": {
+  "id": "acorngrove",
+  "nTh": "ป่าโอ๊กยักษ์",
+  "nEn": "Giant Oak Forest",
+  "lv": "Lv 24–40",
+  "lo": 24,
+  "hi": 40,
+  "kind": "field"
+ },
+ "hunterlodge": {
+  "id": "hunterlodge",
+  "nTh": "กระท่อมพรานร้าง",
+  "nEn": "Abandoned Hunter's Cabin",
+  "lv": "Lv 24–40",
+  "lo": 24,
+  "hi": 40,
+  "kind": "field"
+ },
+ "moonwell": {
+  "id": "moonwell",
+  "nTh": "บ่อน้ำจันทร์กลางป่า",
+  "nEn": "Forest Moon Spring",
+  "lv": "Lv 24–40",
+  "lo": 24,
+  "hi": 40,
+  "kind": "field"
+ },
+ "cascades": {
+  "id": "cascades",
+  "nTh": "น้ำตกขั้นบันได",
+  "nEn": "Stepped Falls",
+  "lv": "Lv 26–34",
+  "lo": 26,
+  "hi": 34,
+  "kind": "field"
+ },
+ "behindfalls": {
+  "id": "behindfalls",
+  "nTh": "ถ้ำหลังม่านน้ำ",
+  "nEn": "Cave Behind the Falls",
+  "lv": "Lv 26–34",
+  "lo": 26,
+  "hi": 34,
+  "kind": "field"
+ },
+ "fallstop": {
+  "id": "fallstop",
+  "nTh": "ยอดน้ำตกหมอกลอย",
+  "nEn": "Mistcap Falls Summit",
+  "lv": "Lv 26–34",
+  "lo": 26,
+  "hi": 34,
+  "kind": "field"
+ },
+ "keeperhouse": {
+  "id": "keeperhouse",
+  "nTh": "บ้านผู้เฝ้าสุสาน",
+  "nEn": "Gravekeeper's House",
+  "lv": "Lv 28–38",
+  "lo": 28,
+  "hi": 38,
+  "kind": "field"
+ },
+ "glowpool": {
+  "id": "glowpool",
+  "nTh": "สระรากเห็ดเรืองแสง",
+  "nEn": "Glowshroom Root Pond",
+  "lv": "Lv 36–46",
+  "lo": 36,
+  "hi": 46,
+  "kind": "field"
+ },
+ "heathmoor": {
+  "id": "heathmoor",
+  "nTh": "ทุ่งเฮเทอร์ม่วง",
+  "nEn": "Purple Heather Moor",
+  "lv": "Lv 36–50",
+  "lo": 36,
+  "hi": 50,
+  "kind": "field"
+ },
+ "howlpass": {
+  "id": "howlpass",
+  "nTh": "ช่องเขาเสาหินหวีด",
+  "nEn": "Whistling Pillar Pass",
+  "lv": "Lv 36–50",
+  "lo": 36,
+  "hi": 50,
+  "kind": "field"
+ },
+ "cliffmill": {
+  "id": "cliffmill",
+  "nTh": "กังหันลมร้างริมผา",
+  "nEn": "Abandoned Cliffside Windmill",
+  "lv": "Lv 36–50",
+  "lo": 36,
+  "hi": 50,
+  "kind": "field"
+ },
+ "chainisles": {
+  "id": "chainisles",
+  "nTh": "เกาะลอยล่ามโซ่",
+  "nEn": "Chained Floating Isle",
+  "lv": "Lv 44–54",
+  "lo": 44,
+  "hi": 54,
+  "kind": "field"
+ },
+ "hotsprings": {
+  "id": "hotsprings",
+  "nTh": "บ่อน้ำร้อนดึกดำบรรพ์",
+  "nEn": "Primeval Hot Springs",
+  "lv": "Lv 72–92",
+  "lo": 72,
+  "hi": 92,
+  "kind": "field"
+ },
+ "ammonbeach": {
+  "id": "ammonbeach",
+  "nTh": "หาดซากแอมโมไนต์",
+  "nEn": "Ammonite Fossil Beach",
+  "lv": "Lv 88–98",
+  "lo": 88,
+  "hi": 98,
+  "kind": "field"
+ },
+ "pteronest": {
+  "id": "pteronest",
+  "nTh": "ผารังเทอโรซอร์",
+  "nEn": "Pterosaur Roost Cliff",
+  "lv": "Lv 88–98",
+  "lo": 88,
+  "hi": 98,
+  "kind": "field"
+ },
+ "amberwood": {
+  "id": "amberwood",
+  "nTh": "ป่ายางอำพัน",
+  "nEn": "Amber Sap Forest",
+  "lv": "Lv 88–98",
+  "lo": 88,
+  "hi": 98,
+  "kind": "field"
+ },
+ "bubblepits": {
+  "id": "bubblepits",
+  "nTh": "บ่อโคลนพิษเดือด",
+  "nEn": "Boiling Poison Mudpots",
+  "lv": "Lv 48–62",
+  "lo": 48,
+  "hi": 62,
+  "kind": "field"
+ },
+ "cagetrees": {
+  "id": "cagetrees",
+  "nTh": "ดงต้นไม้แขวนกรง",
+  "nEn": "Caged Hanging Trees",
+  "lv": "Lv 48–62",
+  "lo": 48,
+  "hi": 62,
+  "kind": "field"
+ },
+ "goldsluice": {
+  "id": "goldsluice",
+  "nTh": "รางร่อนทองร้าง",
+  "nEn": "Abandoned Gold Sluice",
+  "lv": "Lv 55–78",
+  "lo": 55,
+  "hi": 78,
+  "kind": "field"
+ },
+ "dustgulch": {
+  "id": "dustgulch",
+  "nTh": "หุบเสาหินทราย",
+  "nEn": "Sandstone Pillar Gorge",
+  "lv": "Lv 55–78",
+  "lo": 55,
+  "hi": 78,
+  "kind": "field"
+ },
+ "pitcherfield": {
+  "id": "pitcherfield",
+  "nTh": "ทุ่งพืชกินแมลงยักษ์",
+  "nEn": "Giant Carnivorous Plant Field",
+  "lv": "Lv 56–66",
+  "lo": 56,
+  "hi": 66,
+  "kind": "field"
+ },
+ "cocoonwood": {
+  "id": "cocoonwood",
+  "nTh": "ป่ารังไหมพิษ",
+  "nEn": "Poison Cocoon Forest",
+  "lv": "Lv 56–66",
+  "lo": 56,
+  "hi": 66,
+  "kind": "field"
+ },
+ "floodedmine": {
+  "id": "floodedmine",
+  "nTh": "ห้องสูบน้ำเหมืองท่วม",
+  "nEn": "Flooded Mine Pump Room",
+  "lv": "Lv 62–72",
+  "lo": 62,
+  "hi": 72,
+  "kind": "field"
+ },
+ "geodehall": {
+  "id": "geodehall",
+  "nTh": "โถงหินจีโอด",
+  "nEn": "Geode Hall",
+  "lv": "Lv 62–72",
+  "lo": 62,
+  "hi": 72,
+  "kind": "field"
+ },
+ "minerscamp": {
+  "id": "minerscamp",
+  "nTh": "ค่ายคนงานใต้ดิน",
+  "nEn": "Underground Workers' Camp",
+  "lv": "Lv 62–72",
+  "lo": 62,
+  "hi": 72,
+  "kind": "field"
+ },
+ "dryoasis": {
+  "id": "dryoasis",
+  "nTh": "โอเอซิสแห้งขอด",
+  "nEn": "Dried-Up Oasis",
+  "lv": "Lv 70–80",
+  "lo": 70,
+  "hi": 80,
+  "kind": "field"
+ },
+ "antlionpits": {
+  "id": "antlionpits",
+  "nTh": "ทุ่งหลุมแมลงช้าง",
+  "nEn": "Antlion Pit Field",
+  "lv": "Lv 70–80",
+  "lo": 70,
+  "hi": 80,
+  "kind": "field"
+ },
+ "raiderfort": {
+  "id": "raiderfort",
+  "nTh": "ป้อมโจรทะเลทรายร้าง",
+  "nEn": "Abandoned Desert Bandit Fort",
+  "lv": "Lv 70–80",
+  "lo": 70,
+  "hi": 80,
+  "kind": "field"
+ },
+ "puppetroom": {
+  "id": "puppetroom",
+  "nTh": "ห้องหุ่นไม้",
+  "nEn": "Puppet Room",
+  "lv": "Starting Point",
+  "lo": 0,
+  "hi": 0,
+  "kind": "field"
+ },
+ "homefarm": {
+  "id": "homefarm",
+  "nTh": "ฟาร์มหิ่งห้อย",
+  "nEn": "Firefly Farm",
+  "lv": "Safe · our farm",
+  "lo": 0,
+  "hi": 0,
+  "kind": "safe"
+ },
+ "pvp_lake": {
+  "id": "pvp_lake",
+  "nTh": "เวทีประลองกลางทะเลสาบ",
+  "nEn": "Lake Arena",
+  "lv": "Arena · PvP",
+  "lo": 0,
+  "hi": 0,
+  "kind": "safe"
+ },
+ "flesh": {
+  "id": "flesh",
+  "nTh": "โพรงเนื้อหนาม",
+  "nEn": "Thorn Flesh Burrow",
+  "lv": "Lv 90–98 · Boss Lv 99",
+  "lo": 90,
+  "hi": 98,
+  "kind": "field"
+ },
+ "gw_roots": {
+  "id": "gw_roots",
+  "nTh": "ลานรากชิงไฟ",
+  "nEn": "Rootfire Yard",
+  "lv": "Battle for the Campfire · Guild Lands",
+  "lo": 0,
+  "hi": 0,
+  "kind": "safe"
+ },
+ "gw_ruin": {
+  "id": "gw_ruin",
+  "nTh": "ค่ายนักเดินทางร้าง",
+  "nEn": "Abandoned Travelers' Camp",
+  "lv": "Battle for the Campfire · Guild Lands",
+  "lo": 0,
+  "hi": 0,
+  "kind": "safe"
+ },
+ "gw_ash": {
+  "id": "gw_ash",
+  "nTh": "หุบเขาเถ้า",
+  "nEn": "Ash Valley",
+  "lv": "Battle for the Campfire · Guild Lands",
+  "lo": 0,
+  "hi": 0,
+  "kind": "safe"
+ },
+ "gw_ice": {
+  "id": "gw_ice",
+  "nTh": "ทะเลสาบน้ำแข็ง",
+  "nEn": "Frozen Lake",
+  "lv": "Battle for the Campfire · Guild Lands",
+  "lo": 0,
+  "hi": 0,
+  "kind": "safe"
+ },
+ "quarry1": {
+  "id": "quarry1",
+  "nTh": "เหมืองหินริมทุ่ง ชั้น 1",
+  "nEn": "Fieldside Quarry F1",
+  "lv": "Lv 5–12 · Mining Lv 1+",
+  "lo": 5,
+  "hi": 12,
+  "kind": "dungeon"
+ },
+ "quarry2": {
+  "id": "quarry2",
+  "nTh": "เหมืองหินริมทุ่ง ชั้น 2",
+  "nEn": "Fieldside Quarry F2",
+  "lv": "Lv 12–18 · Mining Lv 3+",
+  "lo": 12,
+  "hi": 18,
+  "kind": "dungeon"
+ },
+ "quarry3": {
+  "id": "quarry3",
+  "nTh": "เหมืองหินริมทุ่ง ชั้น 3",
+  "nEn": "Fieldside Quarry F3",
+  "lv": "Lv 18–25 · Mining Lv 6+",
+  "lo": 18,
+  "hi": 25,
+  "kind": "dungeon"
+ },
+ "silver1": {
+  "id": "silver1",
+  "nTh": "ปล่องเงินลึก ชั้น B4",
+  "nEn": "Deep Silver Shaft B4",
+  "lv": "Lv 50–56 · Mining Lv 13+",
+  "lo": 50,
+  "hi": 56,
+  "kind": "dungeon"
+ },
+ "silver2": {
+  "id": "silver2",
+  "nTh": "ปล่องเงินลึก ชั้น B5",
+  "nEn": "Deep Silver Shaft B5",
+  "lv": "Lv 56–62 · Mining Lv 16+ · Dark",
+  "lo": 56,
+  "hi": 62,
+  "kind": "dungeon"
+ },
+ "meteor1": {
+  "id": "meteor1",
+  "nTh": "ปล่องดาวตก ชั้น 1",
+  "nEn": "Meteor Shaft F1",
+  "lv": "Lv 60–66 · Mining Lv 18+",
+  "lo": 60,
+  "hi": 66,
+  "kind": "dungeon"
+ },
+ "meteor2": {
+  "id": "meteor2",
+  "nTh": "ปล่องดาวตก ชั้น 2",
+  "nEn": "Meteor Shaft F2",
+  "lv": "Lv 66–72 · Mining Lv 20+",
+  "lo": 66,
+  "hi": 72,
+  "kind": "dungeon"
+ },
+ "meteor3": {
+  "id": "meteor3",
+  "nTh": "ปล่องดาวตก ชั้น 3",
+  "nEn": "Meteor Shaft F3",
+  "lv": "Lv 72–78 · Mining Lv 23+",
+  "lo": 72,
+  "hi": 78,
+  "kind": "dungeon"
+ },
+ "meteor4": {
+  "id": "meteor4",
+  "nTh": "ปล่องดาวตก ชั้น 4",
+  "nEn": "Meteor Shaft F4",
+  "lv": "Lv 78–84 · Mining Lv 25+ · Dark",
+  "lo": 78,
+  "hi": 84,
+  "kind": "dungeon"
+ },
+ "meteor5": {
+  "id": "meteor5",
+  "nTh": "ปล่องดาวตก ชั้น 5",
+  "nEn": "Meteor Shaft F5",
+  "lv": "Lv 84–90 · Mining Lv 26+ · Dark",
+  "lo": 84,
+  "hi": 90,
+  "kind": "dungeon"
+ },
+ "meteor6": {
+  "id": "meteor6",
+  "nTh": "ปล่องดาวตก ชั้น 6",
+  "nEn": "Meteor Shaft F6",
+  "lv": "Lv 90–95 · Mining Lv 27+ · Dark",
+  "lo": 90,
+  "hi": 95,
+  "kind": "dungeon"
+ },
+ "meteor7": {
+  "id": "meteor7",
+  "nTh": "ปล่องดาวตก ชั้น 7",
+  "nEn": "Meteor Shaft F7",
+  "lv": "Lv 95–99 · Mining Lv 28+ · Dark",
+  "lo": 95,
+  "hi": 99,
+  "kind": "dungeon"
+ }
+}
